@@ -49,4 +49,13 @@ Para la generación de diagramas se utilizó la herramienta Altova UModel Enterp
 
 ![Habana Club](https://github.com/yoelc745/Documentacion/assets/150778531/c005d9b0-1ed8-45b1-bc87-29792dc178a3)
 
+**Diagrama de secuencia:** muestra la secuencia de mensajes pasados ​​entre objetos . Los diagramas de secuencia también pueden mostrar las estructuras de control entre objetos.
+
+![SequenceDiagram Disconnect](https://github.com/yoelc745/Documentacion/assets/150778531/ea21db64-af64-46ee-9d87-61b5bc4ea7f9)
+
+![SequenceDiagram ComprobarConexion](https://github.com/yoelc745/Documentacion/assets/150778531/fc6949de-e47e-4a59-8f9e-5b2561404aa7)
+
+![SequenceDiagram BasculaProcess](https://github.com/yoelc745/Documentacion/assets/150778531/95868814-64dd-4196-8bec-4d83a8b21e8d)
+
+![SequenceDiagram Consola](https://github.com/yoelc745/Documentacion/assets/150778531/79ace27e-44d4-429f-984d-4befbb958e1e)
 
