@@ -22,7 +22,9 @@ Para la generación de diagramas se utilizó la herramienta Altova UModel Enterp
 
 **Diagrama de clases:** Este diagrama traza claramente la estructura del sistema al modelar sus clases, atributos, operaciones y relaciones entre objetos.
 
-![Class](https://github.com/yoelc745/Documentacion/assets/150778531/aa13f9b1-2e5e-4a8f-9a55-82fd986edead)
+![APp](https://github.com/yoelc745/Documentacion/assets/150778531/bd512ae6-efbc-4ac1-805f-9a5e1d60e042)
+
+![Zone](https://github.com/yoelc745/Documentacion/assets/150778531/52a39093-a81a-49d9-8a5f-eda0ec5a03c5)
 
 **Diagrama de flujo:** Es la representación gráfica del proceso, presentando el modo en que los datos fluyen en el sistema. Se representan todos los pasos, las secuencias y las decisiones del proceso o flujo de trabajo
 
