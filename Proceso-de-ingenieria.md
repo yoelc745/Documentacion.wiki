@@ -43,7 +43,7 @@ Para la generación de diagramas se utilizó la herramienta Altova UModel Enterp
 
 **Diagrama de componentes:** describe la organización y el cableado de los componentes físicos de un sistema.
 
-![Coponentes-HCI](https://github.com/yoelc745/Documentacion/assets/150778531/67e0d067-b7a4-4f8e-a4c9-fed5c59789c8)
+![Coponentes-HCI](https://github.com/yoelc745/Documentacion/assets/150778531/320a111b-8c7e-4cad-aecf-05ac766cca69)
 
 **Diagrama de casos de uso:** Permiten visualizar los diferentes tipos de roles en un sistema y cómo esos roles interactúan con el sistema.
 
