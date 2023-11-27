@@ -47,6 +47,6 @@ Para la generación de diagramas se utilizó la herramienta Altova UModel Enterp
 
 **Diagrama de casos de uso:** Permiten visualizar los diferentes tipos de roles en un sistema y cómo esos roles interactúan con el sistema.
 
-![Habana Club](https://github.com/yoelc745/Documentacion/assets/150778531/4536261a-59dd-4ec6-a03e-94dc3952f263)
+![Habana Club](https://github.com/yoelc745/Documentacion/assets/150778531/c005d9b0-1ed8-45b1-bc87-29792dc178a3)
 
 
