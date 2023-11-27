@@ -38,3 +38,7 @@ Para la generación de diagramas se utilizó la herramienta Altova UModel Enterp
 ![Ekinconfig-ER](https://github.com/yoelc745/Documentacion/assets/150778531/153ccba4-de26-494d-bf58-08e022da8a0a)
 
 ![EkinData](https://github.com/yoelc745/Documentacion/assets/150778531/bd15138d-9920-4890-a549-443d30857de0)
+
+**Diagrama de componentes:** describe la organización y el cableado de los componentes físicos de un sistema.
+
+![Coponentes-HCI](https://github.com/yoelc745/Documentacion/assets/150778531/ed617567-7835-4d5e-abf0-6422cbb0c77c)
