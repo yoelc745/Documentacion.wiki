@@ -56,11 +56,13 @@ En resumen, el diagrama de componentes es una herramienta importante que ayuda a
 
 **Diagrama de casos de uso:** Permiten visualizar los diferentes tipos de roles en un sistema y cómo esos roles interactúan con el sistema.
 
-
+En resumen, el diagrama de casos de uso es una herramienta importante que ayuda a los miembros del equipo a entender quiénes son los usuarios del sistema, qué funcionalidades debe tener el sistema para satisfacer sus necesidades, cómo interactúan los usuarios con el sistema y cómo se relacionan las diferentes funcionalidades del sistema con los usuarios.
 
 ![Habana Club](https://github.com/yoelc745/Documentacion/assets/150778531/c005d9b0-1ed8-45b1-bc87-29792dc178a3)
 
 **Diagrama de secuencia:** muestra la secuencia de mensajes pasados ​​entre objetos . Los diagramas de secuencia también pueden mostrar las estructuras de control entre objetos.
+
+En resumen, el diagrama de secuencia es una herramienta importante que ayuda a los miembros del equipo a entender la secuencia de eventos, el flujo de datos, los objetos involucrados y cómo se produce la interacción entre ellos en un sistema.
 
 ![SequenceDiagram Disconnect](https://github.com/yoelc745/Documentacion/assets/150778531/ea21db64-af64-46ee-9d87-61b5bc4ea7f9)
 
