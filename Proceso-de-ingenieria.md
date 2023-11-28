@@ -25,10 +25,13 @@ Para la generación de diagramas se utilizó la herramienta Altova UModel Enterp
 El diagrama de clases es una herramienta importante en el diseño de software orientado a objetos que ayuda a los desarrolladores a entender la estructura del sistema, definir su estructura, comunicarse de manera efectiva y servir como base para la implementación del sistema.
 
 ![APp](https://github.com/yoelc745/Documentacion/assets/150778531/bd512ae6-efbc-4ac1-805f-9a5e1d60e042)
+_Diagramas de clases/ Havana App_
 
 ![Zone](https://github.com/yoelc745/Documentacion/assets/150778531/52a39093-a81a-49d9-8a5f-eda0ec5a03c5)
 
-**Diagrama de flujo:** Es la representación gráfica del proceso, presentando el modo en que los datos fluyen en el sistema. Se representan todos los pasos, las secuencias y las decisiones del proceso o flujo de trabajo
+**Diagrama de flujo:** Es la representación gráfica del proceso, presentando el modo en que los datos fluyen en el sistema. Se representan todos los pasos, las secuencias y las decisiones del proceso o flujo de trabajo.
+
+El diagrama de flujo de un proyecto es una herramienta importante que ayuda a los miembros del equipo a entender las diferentes etapas y actividades que conforman un proyecto, establecer la secuencia de actividades, identificar las dependencias entre ellas y facilitar la planificación y el control del proyecto.
 
 ![DiagramaLogicaSalidaSecuencial1 1 0-1](https://github.com/yoelc745/Documentacion/assets/150778531/6488be83-4636-4ecd-855c-6bf0a531e8cf)
 
@@ -39,15 +42,21 @@ El diagrama de clases es una herramienta importante en el diseño de software or
 
 **Diagrama entidad-relación:** Es un tipo de diagrama de flujo que ilustra cómo las "entidades", se relacionan entre sí dentro del sistema.
 
+El diagrama entidad relación de un proyecto es una herramienta importante que ayuda a los miembros del equipo a entender las diferentes entidades que conforman el sistema, establecer las relaciones entre ellas, identificar las dependencias entre ellas y facilitar la comprensión y la comunicación del proyecto.
+
 ![Ekinconfig-ER](https://github.com/yoelc745/Documentacion/assets/150778531/153ccba4-de26-494d-bf58-08e022da8a0a)
 
 ![EkinData](https://github.com/yoelc745/Documentacion/assets/150778531/bd15138d-9920-4890-a549-443d30857de0)
 
 **Diagrama de componentes:** describe la organización y el cableado de los componentes físicos de un sistema.
 
+En resumen, el diagrama de componentes es una herramienta importante que ayuda a los miembros del equipo a entender los diferentes componentes que conforman el sistema, establecer las relaciones entre ellos, identificar las dependencias entre ellos y facilitar la comprensión y la comunicación del proyecto.
+
 ![Coponentes-HCI](https://github.com/yoelc745/Documentacion/assets/150778531/320a111b-8c7e-4cad-aecf-05ac766cca69)
 
 **Diagrama de casos de uso:** Permiten visualizar los diferentes tipos de roles en un sistema y cómo esos roles interactúan con el sistema.
+
+
 
 ![Habana Club](https://github.com/yoelc745/Documentacion/assets/150778531/c005d9b0-1ed8-45b1-bc87-29792dc178a3)
 
