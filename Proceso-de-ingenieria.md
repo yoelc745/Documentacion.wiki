@@ -76,3 +76,4 @@ En resumen, el diagrama de secuencia es una herramienta importante que ayuda a l
 
 En resumen, el diagrama de actividades es una herramienta importante que ayuda a los miembros del equipo a entender las actividades, el orden en que se realizan, las decisiones que se toman, los recursos necesarios y cómo se puede optimizar el proceso.
 
+![ActivityDiagram1](https://github.com/yoelc745/Documentacion/assets/150778531/9d6848f3-c18e-4350-986a-08ff2d3b697b)
