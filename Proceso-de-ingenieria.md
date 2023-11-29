@@ -33,11 +33,11 @@ El diagrama de clases es una herramienta importante en el diseño de software or
 
 El diagrama de flujo de un proyecto es una herramienta importante que ayuda a los miembros del equipo a entender las diferentes etapas y actividades que conforman un proyecto, establecer la secuencia de actividades, identificar las dependencias entre ellas y facilitar la planificación y el control del proyecto.
 
+![LogicaEntradaSecuencial_1 1 0-1](https://github.com/yoelc745/Documentacion/assets/150778531/9a7c1cb7-5bb5-46ab-adbc-ccf7193651c4)
+
 ![DiagramaLogicaSalidaSecuencial1 1 0-1](https://github.com/yoelc745/Documentacion/assets/150778531/6488be83-4636-4ecd-855c-6bf0a531e8cf)
 
 ![DiagramaLogicaTransfer1 0 0-1](https://github.com/yoelc745/Documentacion/assets/150778531/ab6daba3-7bd9-4f20-ad6a-f4eff0193018)
-
-![LogicaEntradaSecuencial_1 1 0-1](https://github.com/yoelc745/Documentacion/assets/150778531/9a7c1cb7-5bb5-46ab-adbc-ccf7193651c4)
 
 
 **Diagrama entidad-relación:** Es un tipo de diagrama de flujo que ilustra cómo las "entidades", se relacionan entre sí dentro del sistema.
