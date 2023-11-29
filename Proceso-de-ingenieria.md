@@ -25,7 +25,7 @@ Para la generación de diagramas se utilizó la herramienta Altova UModel Enterp
 El diagrama de clases es una herramienta importante en el diseño de software orientado a objetos que ayuda a los desarrolladores a entender la estructura del sistema, definir su estructura, comunicarse de manera efectiva y servir como base para la implementación del sistema.
 
 ![APp](https://github.com/yoelc745/Documentacion/assets/150778531/bd512ae6-efbc-4ac1-805f-9a5e1d60e042)
-_Diagramas de clases/ Havana App_
+#### _Diagramas de clases/ Havana App_
 
 ![Zone](https://github.com/yoelc745/Documentacion/assets/150778531/52a39093-a81a-49d9-8a5f-eda0ec5a03c5)
 
