@@ -72,3 +72,7 @@ En resumen, el diagrama de secuencia es una herramienta importante que ayuda a l
 
 ![SequenceDiagram Consola](https://github.com/yoelc745/Documentacion/assets/150778531/79ace27e-44d4-429f-984d-4befbb958e1e)
 
+**Diagrama de actividades: ** El diagrama de actividades es otra herramienta utilizada en el diseño de software para representar el flujo de actividades en un proceso.
+
+En resumen, el diagrama de actividades es una herramienta importante que ayuda a los miembros del equipo a entender las actividades, el orden en que se realizan, las decisiones que se toman, los recursos necesarios y cómo se puede optimizar el proceso.
+
