@@ -64,13 +64,14 @@ En resumen, el diagrama de casos de uso es una herramienta importante que ayuda 
 
 En resumen, el diagrama de secuencia es una herramienta importante que ayuda a los miembros del equipo a entender la secuencia de eventos, el flujo de datos, los objetos involucrados y cómo se produce la interacción entre ellos en un sistema.
 
-![SequenceDiagram Disconnect](https://github.com/yoelc745/Documentacion/assets/150778531/ea21db64-af64-46ee-9d87-61b5bc4ea7f9)
-
-![SequenceDiagram ComprobarConexion](https://github.com/yoelc745/Documentacion/assets/150778531/fc6949de-e47e-4a59-8f9e-5b2561404aa7)
-
 ![SequenceDiagram BasculaProcess](https://github.com/yoelc745/Documentacion/assets/150778531/95868814-64dd-4196-8bec-4d83a8b21e8d)
 
 ![SequenceDiagram Consola](https://github.com/yoelc745/Documentacion/assets/150778531/79ace27e-44d4-429f-984d-4befbb958e1e)
+
+![SequenceDiagram ZonaLinea](https://github.com/yoelc745/Documentacion/assets/150778531/1c542039-36ce-4dd4-a537-2355f71417c8)
+
+![SequenceDiagram WriteVariable](https://github.com/yoelc745/Documentacion/assets/150778531/fc92e63c-9d4f-41da-86a8-5a1bb675d9e3)
+
 
 **Diagrama de actividades: ** El diagrama de actividades es otra herramienta utilizada en el diseño de software para representar el flujo de actividades en un proceso.
 
