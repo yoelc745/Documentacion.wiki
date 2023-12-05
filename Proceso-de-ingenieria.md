@@ -65,7 +65,7 @@ _EkinData_
 
 En resumen, el diagrama de componentes es una herramienta importante que ayuda a los miembros del equipo a entender los diferentes componentes que conforman el sistema, establecer las relaciones entre ellos, identificar las dependencias entre ellos y facilitar la comprensión y la comunicación del proyecto.
 
-![Coponentes-HCI](https://github.com/yoelc745/Documentacion/assets/150778531/320a111b-8c7e-4cad-aecf-05ac766cca69)
+![Coponentes drawio](https://github.com/yoelc745/Documentacion/assets/150778531/08c63023-d53f-4685-8357-57bec727f70a)
 _HCI Componentes_
 
 **Diagrama de casos de uso:** Permiten visualizar los diferentes tipos de roles en un sistema y cómo esos roles interactúan con el sistema.
