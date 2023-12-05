@@ -27,14 +27,16 @@ Para la generación de diagramas se utilizó la herramienta Altova UModel Enterp
 
 El diagrama de clases es una herramienta importante en el diseño de software orientado a objetos que ayuda a los desarrolladores a entender la estructura del sistema, definir su estructura, comunicarse de manera efectiva y servir como base para la implementación del sistema.
 
-![ClassDiagram1_1](https://github.com/yoelc745/Documentacion/assets/150778531/835c5c7e-0682-4cf5-bf68-d1937edebb77)
-_Diagramas de clases/ PLC_
-
-![APp](https://github.com/yoelc745/Documentacion/assets/150778531/6a2ca498-fcba-46fb-a0d5-f4afa804d4d9)
+![APp](https://github.com/yoelc745/Documentacion/assets/150778531/6772099d-4977-46f8-9e6c-af9535704e2f)
 _Diagramas de clases/ Havana App_
 
-![Zone](https://github.com/yoelc745/Documentacion/assets/150778531/52a39093-a81a-49d9-8a5f-eda0ec5a03c5)
+![Zona](https://github.com/yoelc745/Documentacion/assets/150778531/33eda5e8-0989-4f37-85f0-c8351d8995d4)
 _Diagramas de clases/ Zonas_
+
+![Visor](https://github.com/yoelc745/Documentacion/assets/150778531/1144f0b9-c5a4-4555-b1ae-ade47e3387cd)
+
+_Diagramas de clases/ Visor_
+
 
 **Diagrama de flujo:** Es la representación gráfica del proceso, presentando el modo en que los datos fluyen en el sistema. Se representan todos los pasos, las secuencias y las decisiones del proceso o flujo de trabajo.
 
