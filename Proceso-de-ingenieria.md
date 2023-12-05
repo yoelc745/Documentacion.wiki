@@ -55,11 +55,8 @@ _Tranfer_
 
 El diagrama entidad relación de un proyecto es una herramienta importante que ayuda a los miembros del equipo a entender las diferentes entidades que conforman el sistema, establecer las relaciones entre ellas, identificar las dependencias entre ellas y facilitar la comprensión y la comunicación del proyecto.
 
-![Ekinconfig-ER](https://github.com/yoelc745/Documentacion/assets/150778531/153ccba4-de26-494d-bf58-08e022da8a0a)
-_EkinConfig_
-
-![EkinData](https://github.com/yoelc745/Documentacion/assets/150778531/bd15138d-9920-4890-a549-443d30857de0)
-_EkinData_
+![ER](https://github.com/yoelc745/Documentacion/assets/150778531/2aa9762a-d7de-4a35-894a-b0234718e959)
+_Diagramas/ Entidad Relacion_
 
 **Diagrama de componentes:** describe la organización y el cableado de los componentes físicos de un sistema.
 
