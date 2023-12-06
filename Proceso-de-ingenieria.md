@@ -94,3 +94,10 @@ En resumen, el diagrama de actividades es una herramienta importante que ayuda a
 
 ![Actividad-HCI](https://github.com/yoelc745/Documentacion/assets/150778531/e3ef8a6c-e7c6-4361-a5fe-55e76964db04)
 _HCI Proceso de Linea_
+
+
+## 3. Documentación técnica - Especificación API
+
+## Aspectos relevantes
+
+## Herramientas
