@@ -92,7 +92,7 @@ _Lógica PLC_
 
 En resumen, el diagrama de actividades es una herramienta importante que ayuda a los miembros del equipo a entender las actividades, el orden en que se realizan, las decisiones que se toman, los recursos necesarios y cómo se puede optimizar el proceso.
 
-![Activity-HCI](https://github.com/yoelc745/Documentacion/assets/150778531/f2799cae-0805-4f92-a85c-c7caab0a4dd0)
+![Activity-HCI](https://github.com/yoelc745/Documentacion/assets/150778531/68a6f091-16a5-40b3-b73b-53225935e0b1)
 _HCI Proceso de Linea_
 
 
