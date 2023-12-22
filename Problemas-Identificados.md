@@ -21,7 +21,7 @@ pueden ocurrir errores de sincronización entre los dispositivos, siendo necesar
 reiniciar el sistema del Tablet.
 
 
-## Deficiencias y posibles mejoras aplicación APP Línea Llenado-Vaciado
+## Deficiencias aplicación APP Línea Llenado-Vaciado
 
 ### Deficiencias detectadas
 Luego de la revisión y pruebas de la aplicación App Línea de Llenado Vaciado se detectaron un
