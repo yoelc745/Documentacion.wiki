@@ -164,7 +164,7 @@ Actualmente, el código del proyecto está salpicado de características a medio
 
 El proyecto está implementado usando la versión 4.8 del .NET Framework. El estado del arte de la tecnología actual está muy por delante de esa versión, y una posible mejora del proyecto sería actualizar este proyecto a los estándares actuales. Nota: esto podría implicar una refactorización de gran envergadura de todo el proyecto.
 
-#### Resolución de no conformidades existentes.
+- Resolución de no conformidades existentes.
 
 El proyecto tiene definidas actualmente un grupo de no conformidades que atentan contra el buen funcionamiento del proceso de adquisición y almacenamiento de datos. La resolución puntual de éstas no conformidades constituye una mejora potencial. Dichas resoluciones pueden variar en complejidad, pudiendo requerir grandes modificaciones a la arquitectura del proyecto. La evaluación de dichas complejidades se escapa al ámbito de este documento, y deben ser valoradas puntalmente.
 
