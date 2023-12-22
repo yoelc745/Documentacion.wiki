@@ -98,6 +98,8 @@ _HCI Proceso de Linea_
 
 ## 3. Documentación técnica - Especificación API
 
+https://github.com/yoelc745/Documentacion/tree/main/hci-llenado-vaciado-libs
+
 ## Aspectos relevantes
 
 ## Herramientas
