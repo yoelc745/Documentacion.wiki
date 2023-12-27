@@ -1,1 +1,0 @@
-## Aplicaición del Tablet
