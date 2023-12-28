@@ -22,12 +22,12 @@ Nuget.org: Es el administrador de paquetes para . NETO . Permite a los desarroll
 
 ### 2.2 Herramientas Utilizadas
 
-#### 2.2.1 Edicion y revision de codigo
+#### 2.2.1 Edición y revision de código
 
-Para la edicion y identificaciond el codigo se utilizo Visual Studio Ultimate Esition del año 2022.
+Para la edición e identificacion del código se utilizó Visual Studio Ultimate Edition del año 2022.
 Visual Studio es mucho más que un editor de código. Es un entorno de desarrollo integrado (IDE) con numerosas características que dan respaldo a muchos aspectos del desarrollo de software. El IDE de Visual Studio se puede usar para editar, depurar y compilar código y, después, publicar una aplicación.
 
-#### 2.2.2 Documentacion del codigo
+#### 2.2.2 Documentación del código
 
 #### DocFX
 DocFX es un generador de sitios estáticos de código abierto que puede generar documentación a partir del código fuente, así como de archivos Markdown.
