@@ -22,7 +22,7 @@ Nuget.org: Es el administrador de paquetes para . NETO . Permite a los desarroll
 
 ### 2.2 Herramientas Utilizadas
 
-#### 2.2.1 Edición y revision de código
+#### 2.2.1 Edición y revisión de código
 
 Para la edición e identificacion del código se utilizó Visual Studio Ultimate Edition del año 2022.
 Visual Studio es mucho más que un editor de código. Es un entorno de desarrollo integrado (IDE) con numerosas características que dan respaldo a muchos aspectos del desarrollo de software. El IDE de Visual Studio se puede usar para editar, depurar y compilar código y, después, publicar una aplicación.
