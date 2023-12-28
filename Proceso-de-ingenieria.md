@@ -31,7 +31,6 @@ Visual Studio es mucho más que un editor de código. Es un entorno de desarroll
 
 #### DocFX
 DocFX es un generador de sitios estáticos de código abierto que puede generar documentación a partir del código fuente, así como de archivos Markdown.
-Docfx se puede utilizar como generador de sitios estáticos, pero el valor real de la herramienta está en reunir páginas de documentación estática y documentación de API .NET. Docfx admite proyectos de C# y VB (aunque actualmente la salida de la herramienta se limita a la sintaxis de C#) y se basa en la sintaxis de comentarios XML establecida desde hace mucho tiempo para C# (y de manera similar para VB).
 
 #### 2.2.3 Modelado de datos
 
