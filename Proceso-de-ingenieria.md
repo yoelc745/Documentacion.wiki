@@ -19,7 +19,21 @@ Nuget.org: Es el administrador de paquetes para . NETO . Permite a los desarroll
 
 ### 2.2 Herramientas Utilizadas
 
-Para la generación de diagramas se utilizó la herramienta Altova UModel Enterprise Edition version 2024.
+#### 2.2.1 Edicion y revision de codigo
+
+Para la edicion y identificaciond el codigo se utilizo Visual Studio Ultimate Esition del año 2022.
+Visual Studio es mucho más que un editor de código. Es un entorno de desarrollo integrado (IDE) con numerosas características que dan respaldo a muchos aspectos del desarrollo de software. El IDE de Visual Studio se puede usar para editar, depurar y compilar código y, después, publicar una aplicación.
+
+#### 2.2.2 Documentacion del codigo
+
+#### DocFX
+DocFX es un generador de sitios estáticos de código abierto que puede generar documentación a partir del código fuente, así como de archivos Markdown.
+Docfx se puede utilizar como generador de sitios estáticos, pero el valor real de la herramienta está en reunir páginas de documentación estática y documentación de API .NET. Docfx admite proyectos de C# y VB (aunque actualmente la salida de la herramienta se limita a la sintaxis de C#) y se basa en la [sintaxis de comentarios XML](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/xmldoc/) establecida desde hace mucho tiempo para C# (y [de manera similar para VB](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/program-structure/documenting-your-code-with-xml) ).
+
+#### 2.2.3 Modelado de datos
+
+Para la generación de diagramas se utilizaron herramientas como Altova UModel Enterprise Edition version 2024, Visual Studio Ultimate 2022, Visual Parading version web, Draw.io versiona colaborativa.
+En resumen, el objetivo principal de las herramientas de diseño UML es proporcionar una forma estandarizada y visualmente clara de representar modelos de software, lo que ayuda a los equipos de desarrollo a trabajar en conjunto, acelerar el proceso de desarrollo, reducir errores y diseñar software fácil de entender, mantener y modificar en el futuro.
 
 ### 2.3 Diagramas 
 
@@ -183,16 +197,3 @@ Luego de la revisión y pruebas de la aplicación App Línea de Llenado Vaciado 
 - Cuando la aplicación luego de iniciada y en funcionamiento pierde la conexión con la base de datos, la línea continúa su funcionamiento y la aplicación no muestra un mensaje indicando lo sucedido. Actualmente solamente se guardan en los ficheros de logs un conjunto de excepciones correspondientes a los intentos de conexión con la base de datos. Los registros correspondientes a los pallets se pierden (no son registrados en la base de datos).
 - Existe la posibilidad de duplicidad de registros. Aunque se ha definido un margen de 50 kg de diferencia entre los registros de un pallet para que este no se registre de forma duplicada se puede dar el caso de que un pallet se atraviese en la línea y que el sistema realice varias pesadas que superan los 50kg de diferencia entre ellas y por ende ese pallet se registra de forma reiterada en la base de datos.
 - Cuando la electricidad en la planta de llenado / vaciado falla, ocurre una desincronización entre la línea (pesas y PLC) y la aplicación de la línea (App desarrollada por EKINSA). Luego de restablecida la electricidad se requiere de la acción manual de los operarios para reiniciar las pesas, el PLC y la aplicación de la línea. En ocasiones este procedimiento puede tardar algunos minutos, pues es necesario realizarlo varias veces si no se logra una sincronización correcta. Es necesario analizar este proceso de sincronización de los artefactos presentes en aras de conseguir una optimización del proceso y la posibilidad de simplificarlo.
-
-
-## 5. Herramientas
-
-### 5.1 Edicion y revision de codigo
-
-### 5.2 Documentacion del codigo
-
-#### DOCFX
-DocFX es un generador de sitios estáticos de código abierto que puede generar documentación a partir del código fuente, así como de archivos Markdown.
-Docfx se puede utilizar como generador de sitios estáticos, pero el valor real de la herramienta está en reunir páginas de documentación estática y documentación de API .NET. Docfx admite proyectos de C# y VB (aunque actualmente la salida de la herramienta se limita a la sintaxis de C#) y se basa en la [sintaxis de comentarios XML](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/xmldoc/) establecida desde hace mucho tiempo para C# (y [de manera similar para VB](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/program-structure/documenting-your-code-with-xml) ).
-
-### 5.3 Modelado de datos
