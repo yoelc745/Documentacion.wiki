@@ -27,12 +27,7 @@ Nuget.org: Es el administrador de paquetes para . NETO . Permite a los desarroll
 Para la edición e identificación del código se utilizó Visual Studio 2022.
 Visual Studio es mucho más que un editor de código. Es un entorno de desarrollo integrado (IDE) con numerosas características que dan respaldo a muchos aspectos del desarrollo de software. El IDE de Visual Studio se puede usar para editar, depurar y compilar código y, después, publicar una aplicación.
 
-#### 2.2.2 Documentación del código
-
-#### DocFX
-DocFX es un generador de sitios estáticos de código abierto que puede generar documentación a partir del código fuente, así como de archivos Markdown.
-
-#### 2.2.3 Modelado de datos
+#### 2.2.2 Modelado de datos
 
 Para la generación de diagramas se utilizaron herramientas como Altova UModel Enterprise Edition versión 2024, Visual Studio Ultimate 2022, Visual Parading versión web, Draw.io versión colaborativa.
 
