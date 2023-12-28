@@ -33,6 +33,7 @@ Docfx se puede utilizar como generador de sitios estáticos, pero el valor real 
 #### 2.2.3 Modelado de datos
 
 Para la generación de diagramas se utilizaron herramientas como Altova UModel Enterprise Edition version 2024, Visual Studio Ultimate 2022, Visual Parading version web, Draw.io versiona colaborativa.
+
 En resumen, el objetivo principal de las herramientas de diseño UML es proporcionar una forma estandarizada y visualmente clara de representar modelos de software, lo que ayuda a los equipos de desarrollo a trabajar en conjunto, acelerar el proceso de desarrollo, reducir errores y diseñar software fácil de entender, mantener y modificar en el futuro.
 
 ### 2.3 Diagramas 
