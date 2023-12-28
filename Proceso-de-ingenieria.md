@@ -100,11 +100,14 @@ _HCI Proceso de Linea_
 
 https://github.com/yoelc745/Documentacion/tree/main/hci-llenado-vaciado-libs
 
-## 4. Mejoras identificadas
+
+## 4. Aspectos relevantes
+
+### 4.1 Mejoras identificadas
 
 ### Mejoras identificadas por equipo de HCI
 
-### Posibles mejoras aplicación APP Línea Llenado-Vaciado 
+#### Posibles mejoras aplicación APP Línea Llenado-Vaciado 
 
 - Cuando se desea realizar un cambio de lotes es necesario vaciar la línea completa para
 poder realizar el cambio de lote. Se podría buscar una alternativa que permita realizar
@@ -132,7 +135,7 @@ funcionalidad en la aplicación del Tablet que permita de forma manual incorpora
 registro a la base de datos.
 
 
-### Posibles mejoras aplicación HavanaTablet 
+#### Posibles mejoras aplicación HavanaTablet 
 
 - En la opción “Regrabar Tag”, al leer la información del Tag, los campos: lote, fecha y
 peso deben ser editables para poder introducir o modificar los valores de búsqueda del
@@ -169,6 +172,5 @@ El proyecto está implementado usando la versión 4.8 del .NET Framework. El est
 El proyecto tiene definidas actualmente un grupo de no conformidades que atentan contra el buen funcionamiento del proceso de adquisición y almacenamiento de datos. La resolución puntual de éstas no conformidades constituye una mejora potencial. Dichas resoluciones pueden variar en complejidad, pudiendo requerir grandes modificaciones a la arquitectura del proyecto. La evaluación de dichas complejidades se escapa al ámbito de este documento, y deben ser valoradas puntalmente.
 
 
-## 5. Aspectos relevantes
 
 ## 6. Herramientas
