@@ -192,4 +192,14 @@ Luego de la revisión y pruebas de la aplicación App Línea de Llenado Vaciado 
 - Cuando la electricidad en la planta de llenado / vaciado falla, ocurre una desincronización entre la línea (pesas y PLC) y la aplicación de la línea (App desarrollada por EKINSA). Luego de restablecida la electricidad se requiere de la acción manual de los operarios para reiniciar las pesas, el PLC y la aplicación de la línea. En ocasiones este procedimiento puede tardar algunos minutos, pues es necesario realizarlo varias veces si no se logra una sincronización correcta. Es necesario analizar este proceso de sincronización de los artefactos presentes en aras de conseguir una optimización del proceso y la posibilidad de simplificarlo.
 
 
-## 6. Herramientas
+## 5. Herramientas
+
+### 5.1 Edicion y revision de codigo
+
+### 5.2 Documentacion del codigo
+
+#### DOCFX
+DocFX es un generador de sitios estáticos de código abierto que puede generar documentación a partir del código fuente, así como de archivos Markdown.
+Docfx se puede utilizar como generador de sitios estáticos, pero el valor real de la herramienta está en reunir páginas de documentación estática y documentación de API .NET. Docfx admite proyectos de C# y VB (aunque actualmente la salida de la herramienta se limita a la sintaxis de C#) y se basa en la [sintaxis de comentarios XML](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/xmldoc/) establecida desde hace mucho tiempo para C# (y [de manera similar para VB](https://learn.microsoft.com/en-us/dotnet/visual-basic/programming-guide/program-structure/documenting-your-code-with-xml) ).
+
+### 5.3 Modelado de datos
