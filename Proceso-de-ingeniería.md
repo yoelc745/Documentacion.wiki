@@ -21,6 +21,17 @@ Bibliotecas de terceros
 
 - Nuget.org: Es el administrador de paquetes para .NET. Permite a los desarrolladores crear, compartir y consumir archivos útiles. Bibliotecas NET. Las herramientas cliente de NuGet brindan la capacidad de producir y consumir estas bibliotecas como "paquetes".
 
+| Biblioteca | Versión utilizada | Proyecto en el que se utiliza |
+| :--------: | :---------------: | :---------------------------: |
+| DbDataReaderMapper| 1.1.0    |   SQLHandler |
+| DevExpress.Wpf  | 22.1.5   |   Zonas |
+| log4net | 22.0.12   |   HavanaApp, PLC, SQLHandler, Zonas, Utiles |
+| MaiKit  | 2.11.1   |   SMTPClient |
+| MimeKit  | 2.11.0   |   SMTPClient |
+| OxyPlot.Core  | 2.0.0   |   Zonas |
+| OxyPlot.WPF  | 2.0.0   |   Zonas |
+| Portable.BouncyCastle | 1.8.10   |   SMTPClient |
+
 ### 2.2 Herramientas Utilizadas
 
 #### 2.2.1 Edición y revisión de código
