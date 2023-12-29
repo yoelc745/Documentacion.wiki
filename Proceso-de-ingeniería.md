@@ -17,15 +17,16 @@ Framework
 
 Bibliotecas de terceros
 
-- DevExpress: Es una herramienta que ofrece a los desarrolladores de aplicaciones una de las suites más completas de componentes de interfaz de usuario (UI) en todas las plataformas . NET tales como Windows Forms, MVC, ASP.NET, Silverlight y Windows XAML.
-Nuget.org: Es el administrador de paquetes para . NETO . Permite a los desarrolladores crear, compartir y consumir archivos útiles. Bibliotecas NET. Las herramientas cliente de NuGet brindan la capacidad de producir y consumir estas bibliotecas como "paquetes".
+- DevExpress: Es una herramienta que ofrece a los desarrolladores de aplicaciones una de las suites más completas de componentes de interfaz de usuario (UI) en todas las plataformas. NET tales como Windows Forms, MVC, ASP.NET, Silverlight y Windows XAML.
+
+- Nuget.org: Es el administrador de paquetes para .NET. Permite a los desarrolladores crear, compartir y consumir archivos útiles. Bibliotecas NET. Las herramientas cliente de NuGet brindan la capacidad de producir y consumir estas bibliotecas como "paquetes".
 
 ### 2.2 Herramientas Utilizadas
 
 #### 2.2.1 Edición y revisión de código
 
 Para la edición e identificación del código se utilizó Visual Studio 2022.
-Visual Studio es mucho más que un editor de código. Es un entorno de desarrollo integrado (IDE) con numerosas características que dan respaldo a muchos aspectos del desarrollo de software. El IDE de Visual Studio se puede usar para editar, depurar y compilar código y, después, publicar una aplicación.
+Las principales características de Visual Studio son su multiplataforma, lenguajes de programación, integración con herramientas de desarrollo, depuración avanzada, diseño visual, pruebas automatizadas e integración con la nube.
 
 #### 2.2.2 Modelado de datos
 
@@ -178,7 +179,7 @@ similar sucede en la opción “Sustituir Tag/Escanear RFID”.
 botones de los campos de texto. Se debería diferenciar los componentes de la pantalla
 para que los mismos sean perfectamente identificables por el usuario.
 
-### Sugerencias de mejoras para el proyecto Havana Club por Avnagenio
+### Sugerencias de mejoras para el proyecto Havana Club por Avangenio
 
 - Centralización y reorganización de las dependencias del proyecto.
 
