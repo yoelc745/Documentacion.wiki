@@ -31,6 +31,11 @@ Bibliotecas de terceros
 | OxyPlot.Core  | 2.0.0   |   Zonas |
 | OxyPlot.WPF  | 2.0.0   |   Zonas |
 | Portable.BouncyCastle | 1.8.10   |   SMTPClient |
+| S7netplus | 0.13.0  |   PLC |
+| Sharp7 | 1.1.75   |   PLC |
+| SonarAnalyzer.CSharp | 8.55.0.65544   |   Lector FEIGCOM, ControlConsola |
+| BrotliSharpLib | 0.3.3  |   Lector FEIGCOM |
+| SqlDataReaderMapper | 1.0.5  |   SQLHandler |
 
 ### 2.2 Herramientas Utilizadas
 
