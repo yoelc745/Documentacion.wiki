@@ -1,1 +1,1 @@
-![images](https://github.com/yoelc745/Documentacion/assets/150778531/7eb53976-6260-47c4-a2f2-c04751f8c67d)
+![Havana Club](https://github.com/yoelc745/Documentacion/assets/150778531/4d634678-aadd-4af6-821d-9728699ef08d)
