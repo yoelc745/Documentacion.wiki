@@ -1015,13 +1015,13 @@ Define una clase que representa una excepción personalizada que se produce cuan
 public class ErrorWritingTagException : Exception, ISerializable, _Exception
 ```
 
-#### Inheritance
+**Inheritance**
 
 [object](https://learn.microsoft.com/dotnet/api/system.object) ← 
 [Exception](https://learn.microsoft.com/dotnet/api/system.exception) ← 
 [ErrorWritingTagException](LectorFEIG.ErrorWritingTagException.md)
 
-#### Implements
+**Implements**
 
 [ISerializable](https://learn.microsoft.com/dotnet/api/system.runtime.serialization.iserializable), 
 [\_Exception](https://learn.microsoft.com/dotnet/api/system.runtime.interopservices.\_exception)
