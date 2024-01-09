@@ -365,7 +365,7 @@ public static byte[] ZERO
 Control de usuario que representa un botón personalizado con propiedades de texto y color configurables.
 
 
-# <a id="BotonHexagonal_Boton"></a> Class Boton
+## <a id="BotonHexagonal_Boton"></a> Class Boton
 
 Namespace: [BotonHexagonal](BotonHexagonal.md)  
 Assembly: BotonHexagonal.dll  
