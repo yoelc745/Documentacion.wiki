@@ -358,7 +358,7 @@ public static byte[] ZERO
 
 # <a id="BotonHexagonal"></a> Namespace BotonHexagonal
 
-### Classes
+**Classes**
 
  [Boton](BotonHexagonal.Boton.md)
 
@@ -376,7 +376,7 @@ Control de usuario que representa un botón personalizado con propiedades de tex
 public class Boton : UserControl, IAnimatable, IFrameworkInputElement, IInputElement, ISupportInitialize, IQueryAmbient, IAddChild
 ```
 
-#### Inheritance
+**Inheritance**
 
 [object](https://learn.microsoft.com/dotnet/api/system.object) ← 
 [DispatcherObject](https://learn.microsoft.com/dotnet/api/system.windows.threading.dispatcherobject) ← 
@@ -389,7 +389,7 @@ public class Boton : UserControl, IAnimatable, IFrameworkInputElement, IInputEle
 [UserControl](https://learn.microsoft.com/dotnet/api/system.windows.controls.usercontrol) ← 
 [Boton](BotonHexagonal.Boton.md)
 
-#### Implements
+**Implements**
 
 [IAnimatable](https://learn.microsoft.com/dotnet/api/system.windows.media.animation.ianimatable), 
 [IFrameworkInputElement](https://learn.microsoft.com/dotnet/api/system.windows.iframeworkinputelement), 
