@@ -9,7 +9,7 @@ Componente que crea la consola para ir mostrando mensajes de estado.
 public class Consola : UserControl, IAnimatable, IFrameworkInputElement, IInputElement, ISupportInitialize, IQueryAmbient, IAddChild
 ```
 
-#### Inheritance
+**Inheritance**
 
 [object](https://learn.microsoft.com/dotnet/api/system.object) ← 
 [DispatcherObject](https://learn.microsoft.com/dotnet/api/system.windows.threading.dispatcherobject) ← 
@@ -22,7 +22,7 @@ public class Consola : UserControl, IAnimatable, IFrameworkInputElement, IInputE
 [UserControl](https://learn.microsoft.com/dotnet/api/system.windows.controls.usercontrol) ← 
 [Consola](ControlConsola.Consola.md)
 
-#### Implements
+**Implements**
 
 [IAnimatable](https://learn.microsoft.com/dotnet/api/system.windows.media.animation.ianimatable), 
 [IFrameworkInputElement](https://learn.microsoft.com/dotnet/api/system.windows.iframeworkinputelement), 
@@ -699,13 +699,13 @@ Añade un nuevo mensaje al pool para mostrar.
 public void AddLogMessage(string message)
 ```
 
-#### Parameters
+**Parameters**
 
 `message` [string](https://learn.microsoft.com/dotnet/api/system.string)
 
 Mensaje para añadir al pool.
 
-### <a id="ControlConsola_Consola_ClearConsole"></a> ClearConsole\(\)
+**<a id="ControlConsola_Consola_ClearConsole"></a> ClearConsole\(\)**
 
 Limpia la consola eliminando todos los elementos del control GridConsola y actualizándolo.
 
@@ -713,7 +713,7 @@ Limpia la consola eliminando todos los elementos del control GridConsola y actua
 public void ClearConsole()
 ```
 
-### <a id="ControlConsola_Consola_SetDarkMode"></a> SetDarkMode\(\)
+**<a id="ControlConsola_Consola_SetDarkMode"></a> SetDarkMode\(\)**
 
 Cambia la consola a modo oscuro.
 
@@ -721,7 +721,7 @@ Cambia la consola a modo oscuro.
 public void SetDarkMode()
 ```
 
-### <a id="ControlConsola_Consola_StartConsola"></a> StartConsola\(\)
+**<a id="ControlConsola_Consola_StartConsola"></a> StartConsola\(\)**
 
 Empieza a mostrar mensajes en la consola.
 
