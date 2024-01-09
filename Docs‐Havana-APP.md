@@ -15,7 +15,7 @@ Estructura que alberga los comandos disponibles para la báscula (pag 55).
 
 
 
-# <a id="Basculas_Bascula"></a> Class Bascula
+## <a id="Basculas_Bascula"></a> Class Bascula
 
 Namespace: [Basculas](Basculas.md)  
 Assembly: Bascula.dll  
@@ -268,7 +268,7 @@ public event EventHandler<bool> SalidaPeso
 
 
 
-# <a id="Basculas_Bascula_Comandos"></a> Struct Bascula.Comandos
+## <a id="Basculas_Bascula_Comandos"></a> Struct Bascula.Comandos
 
 Namespace: [Basculas](Basculas.md)  
 Assembly: Bascula.dll  
