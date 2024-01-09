@@ -1,3 +1,4 @@
+[[_TOC_]]
 # <a id="ControlConsola_Consola"></a> Class Consola
 
 Namespace: [ControlConsola](ControlConsola.md)  
