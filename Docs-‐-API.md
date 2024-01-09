@@ -679,7 +679,7 @@ public class Consola : UserControl, IAnimatable, IFrameworkInputElement, IInputE
 [object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone)
 </details>
 
-**Constructors**
+## Constructors
 
 **<a id="ControlConsola_Consola__ctor"></a> Consola\(\)**
 
