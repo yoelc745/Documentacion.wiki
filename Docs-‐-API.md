@@ -3263,7 +3263,7 @@ Clase que alberga el lector de archivos de configuración.
 
 
 
-# <a id="LectorINI_INIFileNotFound"></a> Class INIFileNotFound
+## <a id="LectorINI_INIFileNotFound"></a> Class INIFileNotFound
 
 Namespace: [LectorINI](LectorINI.md)  
 Assembly: LectorINI.dll  
