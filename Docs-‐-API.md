@@ -811,7 +811,7 @@ Inicializa una nueva instancia de la clase DuplicatedTagException con un mensaje
 public DuplicatedTagException(string message, Exception inner)
 ```
 
-#### Parameters
+**Parameters**
 
 `message` [string](https://learn.microsoft.com/dotnet/api/system.string)
 
