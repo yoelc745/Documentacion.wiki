@@ -3783,7 +3783,7 @@ public class RegrabarTag : Window, IAnimatable, IFrameworkInputElement, IInputEl
 [Window](https://learn.microsoft.com/dotnet/api/system.windows.window) ← 
 [RegrabarTag](HavanaTablet.RegrabarTag.md)
 
-#### Implements
+**Implements**
 
 [IAnimatable](https://learn.microsoft.com/dotnet/api/system.windows.media.animation.ianimatable), 
 [IFrameworkInputElement](https://learn.microsoft.com/dotnet/api/system.windows.iframeworkinputelement), 
