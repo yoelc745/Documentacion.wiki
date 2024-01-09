@@ -1169,7 +1169,7 @@ public BackupBBDD()
 ```
 
 
-# <a id="HavanaApp_CrearParte"></a> Class CrearParte
+## <a id="HavanaApp_CrearParte"></a> Class CrearParte
 
 Namespace: [HavanaApp](HavanaApp.md)  
 Assembly: HavanaApp.dll  
