@@ -334,7 +334,7 @@ Descompone un array en sus cuatro primeros elementos y el resto de los elementos
 public static void Deconstruct<T>(this T[] array, out T first, out T second, out T third, out T fourth, out T[] rest)
 ```
 
-#### Parameters
+**Parameters**
 
 `array` T\[\]
 
@@ -374,7 +374,7 @@ Descompone un array en sus cinco primeros elementos y el resto de los elementos 
 public static void Deconstruct<T>(this T[] array, out T first, out T second, out T third, out T fourth, out T fifth, out T[] rest)
 ```
 
-#### Parameters
+**Parameters**
 
 `array` T\[\]
 
