@@ -1170,3 +1170,2074 @@ El mensaje que describe el error.
 La excepción que es la causa de la excepción actual, o una referencia nula si no se especifica ninguna excepción internal.
 
 
+
+## <a id="LectorFEIG_LectorCOM"></a> Class LectorCOM
+
+Namespace: [LectorFEIG](LectorFEIG.md)  
+Assembly: LectorFEIGCOM.dll  
+
+Representa una clase que provee métodos para leer y escribir datos desde y hacia un puerto COM.
+
+```csharp
+public class LectorCOM
+```
+
+**Inheritance**
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[LectorCOM](LectorFEIG.LectorCOM.md)
+
+**Inherited Members**
+
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
+[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
+[object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone)
+
+## Remarks
+
+Esta clase usa la clase System.IO.Ports.SerialPort para comunicarse con el puerto COM.
+
+**Constructors**
+
+***<a id="LectorFEIG_LectorCOM__ctor"></a> LectorCOM\(\)***
+
+Inicializa una nueva instancia de la clase LectorCOM.
+
+```csharp
+public LectorCOM()
+```
+
+**Remarks**
+
+Este constructor agrega un manejador de excepciones no controladas al dominio actual de la aplicación y crea un temporizador para verificar el estado de conexión del lector cada segundo.
+
+**Fields**
+
+***<a id="LectorFEIG_LectorCOM_IdsRfid"></a> IdsRfid***
+
+Almacena los identificadores únicos de las etiquetas RFID que han sido leídas por el lector.
+
+```csharp
+public HashSet<string> IdsRfid
+```
+
+**Field Value**
+
+ [HashSet](https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
+
+***<a id="LectorFEIG_LectorCOM_isConnected"></a> isConnected***
+
+Indica si el lector está conectado al puerto COM o no.
+
+```csharp
+public bool isConnected
+```
+
+**Field Value**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+***<a id="LectorFEIG_LectorCOM_reader"></a> reader***
+
+Representa una instancia de la clase ReaderModule que provee métodos para interactuar con el lector FEIG.
+
+```csharp
+public ReaderModule reader
+```
+
+**Field Value**
+
+ ReaderModule
+
+**Methods**
+
+***<a id="LectorFEIG_LectorCOM_AsyncClearTransponderData"></a> AsyncClearTransponderData\(\)***
+
+Borra los datos del transpondedor RFID que se encuentra en el campo del lector de forma asíncrona.
+
+```csharp
+public Task<bool> AsyncClearTransponderData()
+```
+
+**Returns**
+
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[bool](https://learn.microsoft.com/dotnet/api/system.boolean)\>
+
+Una tarea que representa la operación de borrado y que contiene un valor booleano que indica si el borrado fue exitoso o no.
+
+***<a id="LectorFEIG_LectorCOM_AsyncReadDatosTransponder"></a> AsyncReadDatosTransponder\(\)***
+
+Lee los datos del transponder RFID que se encuentra en el campo del lector de forma asíncrona.
+
+```csharp
+public Task<string> AsyncReadDatosTransponder()
+```
+
+**Returns**
+
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
+
+Una tarea que representa la operación de lectura y que contiene una cadena con los datos del transponder en formato UTF-8.
+
+***<a id="LectorFEIG_LectorCOM_AsyncReadInventory"></a> AsyncReadInventory\(\)***
+
+Lee el inventario de los transponders RFID que se encuentran en el campo del lector de forma asíncrona.
+
+```csharp
+public Task<HashSet<string>> AsyncReadInventory()
+```
+
+**Returns**
+
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[HashSet](https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>\>
+
+Una tarea que representa la operación de lectura y que contiene un conjunto de cadenas con los identificadores de los transponders.
+
+***<a id="LectorFEIG_LectorCOM_AsyncWriteDatosTransponder_System_String_"></a> AsyncWriteDatosTransponder\(string\)***
+
+Escribe los datos en el transpondedor RFID que se encuentra en el campo del lector de forma asíncrona.
+
+```csharp
+public Task<bool> AsyncWriteDatosTransponder(string Message)
+```
+
+**Parameters**
+
+`Message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El mensaje que se escribirá en el transpondedor.
+
+**Returns**
+
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[bool](https://learn.microsoft.com/dotnet/api/system.boolean)\>
+
+Una tarea que representa la operación de escritura y que contiene un valor booleano que indica si la escritura fue exitosa o no.
+
+***<a id="LectorFEIG_LectorCOM_ClearTransponderData"></a> ClearTransponderData\(\)***
+
+Borra los datos del transpondedor RFID que se encuentra en el campo del lector.
+
+```csharp
+public bool ClearTransponderData()
+```
+
+**Returns**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+Un valor booleano que indica si el borrado fue exitoso o no.
+
+**Exceptions**
+
+ [ErrorWritingTagException](LectorFEIG.ErrorWritingTagException.md)
+
+Se produce si ocurre un error al escribir en el transpondedor.
+
+***<a id="LectorFEIG_LectorCOM_CombineByteArrays_System_Byte___System_Byte___"></a> CombineByteArrays\(byte\[\], byte\[\]\)***
+
+Combina dos matrices de bytes en una sola matriz de bytes.
+
+```csharp
+public byte[] CombineByteArrays(byte[] First, byte[] Second)
+```
+
+**Parameters**
+
+`First` [byte](https://learn.microsoft.com/dotnet/api/system.byte)\[\]
+
+La primera matriz de bytes.
+
+`Second` [byte](https://learn.microsoft.com/dotnet/api/system.byte)\[\]
+
+La segunda matriz de bytes.
+
+**Returns**
+
+ [byte](https://learn.microsoft.com/dotnet/api/system.byte)\[\]
+
+Una matriz de bytes que contiene los elementos de las dos matrices de bytes originales.
+
+***<a id="LectorFEIG_LectorCOM_Connect_System_String_System_String_System_Int32_"></a> Connect\(string, string, int\)***
+
+Conecta el lector al puerto COM especificado con el marco y la velocidad de transmisión dados.
+
+```csharp
+[HandleProcessCorruptedStateExceptions]
+public void Connect(string COMPort, string Frame, int BaudRate = 115200)
+```
+
+**Parameters**
+
+`COMPort` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El nombre del puerto COM al que se conectará el lector.
+
+`Frame` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El marco de datos que se usará para la comunicación.
+
+`BaudRate` [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+La velocidad de transmisión en bits por segundo. El valor predeterminado es 115200.
+
+**Exceptions**
+
+ [ErrorConnectingException](LectorFEIG.ErrorConnectingException.md)
+
+Se produce si no se puede conectar al lector después de cinco intentos.
+
+***<a id="LectorFEIG_LectorCOM_Disconnect"></a> Disconnect\(\)***
+
+Desconecta el lector del puerto COM.
+
+```csharp
+public void Disconnect()
+```
+
+***<a id="LectorFEIG_LectorCOM_GetError"></a> GetError\(\)***
+
+Devuelve el último texto de estado de error del lector.
+
+```csharp
+public string GetError()
+```
+
+**Returns**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+Una cadena que contiene el último texto de estado de error del lector.
+
+***<a id="LectorFEIG_LectorCOM_GetInfo"></a> GetInfo\(\)***
+
+Devuelve el ID del dispositivo del lector en formato hexadecimal.
+
+```csharp
+public string GetInfo()
+```
+
+**Returns**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+Una cadena que contiene el ID del dispositivo del lector en formato hexadecimal.
+
+***<a id="LectorFEIG_LectorCOM_GetStatus"></a> GetStatus\(\)***
+
+Devuelve el último texto de estado del lector.
+
+```csharp
+public string GetStatus()
+```
+
+**Returns**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+Una cadena que contiene el último texto de estado del lector.
+
+***<a id="LectorFEIG_LectorCOM_IsConnected"></a> IsConnected\(\)***
+
+Indica si el lector está conectado al puerto COM o no.
+
+```csharp
+public bool IsConnected()
+```
+
+**Returns**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+Un valor booleano que indica el estado de conexión del lector.
+
+***<a id="LectorFEIG_LectorCOM_LeerDatosTransponder"></a> LeerDatosTransponder\(\)***
+
+Lee los datos del transponder RFID que se encuentra en el campo del lector.
+
+```csharp
+public string LeerDatosTransponder()
+```
+
+**Returns**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+Una cadena que contiene los datos del transponder en formato UTF-8.
+
+***<a id="LectorFEIG_LectorCOM_LogFeig_System_String_System_String_"></a> LogFeig\(string, string\)***
+
+Registra un mensaje en un archivo con una marca de tiempo y un prefijo.
+
+```csharp
+public static void LogFeig(string FileName, string Message)
+```
+
+**Parameters**
+
+`FileName` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El nombre del archivo al que se agregará el mensaje.
+
+`Message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El mensaje a registrar.
+
+***<a id="LectorFEIG_LectorCOM_RFReset"></a> RFReset\(\)***
+
+Reinicia el módulo de radiofrecuencia del lector.
+
+```csharp
+public void RFReset()
+```
+
+***<a id="LectorFEIG_LectorCOM_ReadInventory"></a> ReadInventory\(\)***
+
+Lee el inventario de los transponders RFID que se encuentran en el campo del lector.
+
+```csharp
+public HashSet<string> ReadInventory()
+```
+
+**Returns**
+
+ [HashSet](https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
+
+Un conjunto de cadenas que contienen los identificadores de los transponders.
+
+***<a id="LectorFEIG_LectorCOM_ReadInventoryLegacy"></a> ReadInventoryLegacy\(\)***
+
+Lee el inventario de los transpondedores RFID que se encuentran en el campo del lector usando el método legacy.
+
+```csharp
+public void ReadInventoryLegacy()
+```
+
+***<a id="LectorFEIG_LectorCOM_StringToByteArray_System_String_"></a> StringToByteArray\(string\)***
+
+Convierte una cadena hexadecimal en una matriz de bytes.
+
+```csharp
+public static byte[] StringToByteArray(string hex)
+```
+
+**Parameters**
+
+`hex` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+La cadena hexadecimal que se convertirá.
+
+**Returns**
+
+ [byte](https://learn.microsoft.com/dotnet/api/system.byte)\[\]
+
+Una matriz de bytes que contiene los valores de los caracteres hexadecimales.
+
+***<a id="LectorFEIG_LectorCOM_WriteDatosTransponder_System_String_"></a> WriteDatosTransponder\(string\)***
+
+Escribe los datos en el transpondedor RFID que se encuentra en el campo del lector.
+
+```csharp
+public bool WriteDatosTransponder(string Message)
+```
+
+**Parameters**
+
+`Message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El mensaje que se escribirá en el transpondedor.
+
+**Returns**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+Un valor booleano que indica si la escritura fue exitosa o no.
+
+
+
+## <a id="LectorFEIG_LectorTCP"></a> Class LectorTCP
+
+Namespace: [LectorFEIG](LectorFEIG.md)  
+Assembly: LectorFEIGCOM.dll  
+
+Representa una clase que provee métodos para leer y escribir datos desde y hacia un puerto TCP.
+
+```csharp
+public class LectorTCP
+```
+
+**Inheritance**
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[LectorTCP](LectorFEIG.LectorTCP.md)
+
+**Inherited Members**
+
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
+[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
+[object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone)
+
+**Constructors**
+
+***<a id="LectorFEIG_LectorTCP__ctor"></a> LectorTCP\(\)***
+
+```csharp
+public LectorTCP()
+```
+
+***<a id="LectorFEIG_LectorTCP__ctor_System_Boolean_"></a> LectorTCP\(bool\)***
+
+Inicializa una nueva instancia de la clase LectorTCP con la opción de mantener la conexión activa.
+
+```csharp
+public LectorTCP(bool WithKeepAlive)
+```
+
+**Parameters**
+
+`WithKeepAlive` [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+Un valor booleano que indica si se enviará un comando de keep alive al lector cada segundo.
+
+**Remarks**
+
+Este constructor crea una instancia de la clase ReaderModule y asigna un manejador de eventos al temporizador KeepAlive.
+
+**Fields**
+
+***<a id="LectorFEIG_LectorTCP_AntennaAddress"></a> AntennaAddress***
+
+La dirección de la antena que se usará para la comunicación con el lector.
+
+```csharp
+public byte AntennaAddress
+```
+
+**Field Value**
+
+ [byte](https://learn.microsoft.com/dotnet/api/system.byte)
+
+***<a id="LectorFEIG_LectorTCP_DelayAntennas"></a> DelayAntennas***
+
+El tiempo de espera en milisegundos entre el cambio de antenas.
+
+```csharp
+public int DelayAntennas
+```
+
+**Field Value**
+
+ [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+***<a id="LectorFEIG_LectorTCP_InventarioAntenaDos"></a> InventarioAntenaDos***
+
+Almacena los identificadores de los transpondedores que han sido leídos por la antena dos del lector.
+
+```csharp
+public HashSet<string> InventarioAntenaDos
+```
+
+**Field Value**
+
+ [HashSet](https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
+
+***<a id="LectorFEIG_LectorTCP_InventarioAntenaUno"></a> InventarioAntenaUno***
+
+Almacena los identificadores de los transpondedores que han sido leídos por la antena uno del lector.
+
+```csharp
+public HashSet<string> InventarioAntenaUno
+```
+
+**Field Value**
+
+ [HashSet](https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
+
+***<a id="LectorFEIG_LectorTCP_InventoryTags"></a> InventoryTags***
+
+Almacena los identificadores de los transpondedores que han sido leídos por el lector.
+
+```csharp
+public HashSet<string> InventoryTags
+```
+
+**Field Value**
+
+ [HashSet](https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
+
+***<a id="LectorFEIG_LectorTCP_NumberOfAntennas"></a> NumberOfAntennas***
+
+El número de antenas que tiene el lector.
+
+```csharp
+public int NumberOfAntennas
+```
+
+**Field Value**
+
+ [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+***<a id="LectorFEIG_LectorTCP_PayloadAntenaDos"></a> PayloadAntenaDos***
+
+La carga útil en bytes para activar la antena dos del lector.
+
+```csharp
+public byte[] PayloadAntenaDos
+```
+
+**Field Value**
+
+ [byte](https://learn.microsoft.com/dotnet/api/system.byte)\[\]
+
+***<a id="LectorFEIG_LectorTCP_PayloadAntenaUno"></a> PayloadAntenaUno***
+
+La carga útil en bytes para activar la antena uno del lector.
+
+```csharp
+public byte[] PayloadAntenaUno
+```
+
+**Field Value**
+
+ [byte](https://learn.microsoft.com/dotnet/api/system.byte)\[\]
+
+***<a id="LectorFEIG_LectorTCP_TagBlockSize"></a> TagBlockSize***
+
+El tamaño de bloque en bytes para leer y escribir datos en los transpondedores.
+
+```csharp
+public ulong TagBlockSize
+```
+
+**Field Value**
+
+ [ulong](https://learn.microsoft.com/dotnet/api/system.uint64)
+
+***<a id="LectorFEIG_LectorTCP_reader"></a> reader***
+
+Representa una instancia de la clase ReaderModule que provee métodos para interactuar con el lector TCP.
+
+```csharp
+public ReaderModule reader
+```
+
+**Field Value**
+
+ ReaderModule
+
+**Methods**
+
+***<a id="LectorFEIG_LectorTCP_AsyncBRMMode"></a> AsyncBRMMode\(\)***
+
+Lee el inventario de los transpondedores RFID que se encuentran en el campo del lector usando el modo BRM (Buffer Read Mode) de forma asíncrona.
+
+```csharp
+public Task AsyncBRMMode()
+```
+
+**Returns**
+
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task)
+
+Una tarea que representa la operación de lectura.
+
+***<a id="LectorFEIG_LectorTCP_AsyncReadDataFromTag"></a> AsyncReadDataFromTag\(\)***
+
+Lee los datos del transpondedor RFID que se encuentra en el campo del lector de forma asíncrona.
+
+```csharp
+public Task<string> AsyncReadDataFromTag()
+```
+
+**Returns**
+
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
+
+Una tarea que representa la operación de lectura y que contiene una cadena con los datos del transpondedor.
+
+***<a id="LectorFEIG_LectorTCP_AsyncReadInventory"></a> AsyncReadInventory\(\)***
+
+Lee el inventario de los transpondedores RFID que se encuentran en el campo del lector de forma asíncrona.
+
+```csharp
+public Task AsyncReadInventory()
+```
+
+**Returns**
+
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task)
+
+Una tarea que representa la operación de lectura.
+
+***<a id="LectorFEIG_LectorTCP_AsyncWriteToTag_System_String_"></a> AsyncWriteToTag\(string\)***
+
+Escribe los datos en el transpondedor RFID que se encuentra en el campo del lector de forma asíncrona.
+
+```csharp
+public Task<bool> AsyncWriteToTag(string Message)
+```
+
+**Parameters**
+
+`Message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El mensaje que se escribirá en el transpondedor.
+
+**Returns**
+
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[bool](https://learn.microsoft.com/dotnet/api/system.boolean)\>
+
+Una tarea que representa la operación de escritura y que contiene un valor booleano que indica si la escritura fue exitosa o no.
+
+**Exceptions**
+
+ [TagIntegrityErrorException](LectorFEIG.TagIntegrityErrorException.md)
+
+Se produce si se intenta escribir más de 112 bytes en el transpondedor.
+
+ [ErrorWritingTagException](LectorFEIG.ErrorWritingTagException.md)
+
+Se produce si ocurre un error al escribir en el transpondedor.
+
+***<a id="LectorFEIG_LectorTCP_CheckAndDisconnect"></a> CheckAndDisconnect\(\)***
+
+Verifica si el lector está conectado al puerto TCP y lo desconecta en caso de que lo esté.
+
+```csharp
+public bool CheckAndDisconnect()
+```
+
+**Returns**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+Un valor booleano que indica si el lector fue desconectado o no.
+
+***<a id="LectorFEIG_LectorTCP_CheckAndReconnectIfDisconnected"></a> CheckAndReconnectIfDisconnected\(\)***
+
+Verifica si el lector está conectado al puerto TCP y lo reconecta en caso de que no lo esté.
+
+```csharp
+public bool CheckAndReconnectIfDisconnected()
+```
+
+**Returns**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+Un valor booleano que indica si el lector está conectado o no.
+
+***<a id="LectorFEIG_LectorTCP_ClearMUXBuffer"></a> ClearMUXBuffer\(\)***
+
+Limpia el búfer del multiplexor de antenas del lector.
+
+```csharp
+public void ClearMUXBuffer()
+```
+
+***<a id="LectorFEIG_LectorTCP_ClearTag"></a> ClearTag\(\)***
+
+Borra los datos del transpondedor RFID que se encuentra en el campo del lector de forma asíncrona.
+
+```csharp
+public Task ClearTag()
+```
+
+**Returns**
+
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task)
+
+Una tarea que representa la operación de borrado.
+
+**Exceptions**
+
+ [TagIntegrityErrorException](LectorFEIG.TagIntegrityErrorException.md)
+
+Se produce si se intenta escribir más de 112 bytes en el transpondedor.
+
+ [ErrorWritingTagException](LectorFEIG.ErrorWritingTagException.md)
+
+Se produce si ocurre un error al escribir en el transpondedor.
+
+***<a id="LectorFEIG_LectorTCP_CombineByteArrays_System_Byte___System_Byte___"></a> CombineByteArrays\(byte\[\], byte\[\]\)***
+
+Combina dos matrices de bytes en una sola matriz de bytes.
+
+```csharp
+public static byte[] CombineByteArrays(byte[] First, byte[] Second)
+```
+
+**Parameters**
+
+`First` [byte](https://learn.microsoft.com/dotnet/api/system.byte)\[\]
+
+La primera matriz de bytes.
+
+`Second` [byte](https://learn.microsoft.com/dotnet/api/system.byte)\[\]
+
+La segunda matriz de bytes.
+
+**Returns**
+
+ [byte](https://learn.microsoft.com/dotnet/api/system.byte)\[\]
+
+Una matriz de bytes que contiene los elementos de las dos matrices de bytes originales.
+
+***<a id="LectorFEIG_LectorTCP_Connect_System_String_System_Int32_"></a> Connect\(string, int\)***
+
+Conecta el lector al puerto TCP especificado.
+
+```csharp
+public bool Connect(string IP, int Port)
+```
+
+**Parameters**
+
+`IP` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+La dirección IP del lector.
+
+`Port` [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+El puerto TCP del lector.
+
+**Returns**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+Un valor booleano que indica si la conexión fue exitosa o no.
+
+***<a id="LectorFEIG_LectorTCP_Disconnect"></a> Disconnect\(\)***
+
+Desconecta el lector del puerto TCP.
+
+```csharp
+public void Disconnect()
+```
+
+***<a id="LectorFEIG_LectorTCP_EnableMUXMode_System_Int32_System_Int32_"></a> EnableMUXMode\(int, int\)***
+
+Habilita el modo multiplexor de antenas para el lector.
+
+```csharp
+public void EnableMUXMode(int AntennasNumber, int DelayBetweenAntennas)
+```
+
+**Parameters**
+
+`AntennasNumber` [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+El número de antenas que tiene el lector.
+
+`DelayBetweenAntennas` [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+El tiempo de espera en milisegundos entre el cambio de antenas.
+
+***<a id="LectorFEIG_LectorTCP_GetDataFromTag_System_String_"></a> GetDataFromTag\(string\)***
+
+Obtiene los datos del transpondedor RFID que tiene el identificador dado.
+
+```csharp
+public string GetDataFromTag(string IDD)
+```
+
+**Parameters**
+
+`IDD` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El identificador del transpondedor.
+
+**Returns**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+Una cadena que contiene los datos del transpondedor.
+
+***<a id="LectorFEIG_LectorTCP_GetErrorCode"></a> GetErrorCode\(\)***
+
+Devuelve el último texto de estado de error del lector.
+
+```csharp
+public string GetErrorCode()
+```
+
+**Returns**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+Una cadena que contiene el último texto de estado de error del lector.
+
+***<a id="LectorFEIG_LectorTCP_GetStatus"></a> GetStatus\(\)***
+
+Devuelve el último texto de estado del lector.
+
+```csharp
+public string GetStatus()
+```
+
+**Returns**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+Una cadena que contiene el último texto de estado del lector.
+
+***<a id="LectorFEIG_LectorTCP_IsConnected"></a> IsConnected\(\)***
+
+Indica si el lector está conectado al puerto TCP o no.
+
+```csharp
+public bool IsConnected()
+```
+
+**Returns**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+Un valor booleano que indica el estado de conexión del lector.
+
+***<a id="LectorFEIG_LectorTCP_OnAntenaReconectada_System_Boolean_"></a> OnAntenaReconectada\(bool\)***
+
+```csharp
+protected virtual void OnAntenaReconectada(bool Reconectada)
+```
+
+**Parameters**
+
+`Reconectada` [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+***<a id="LectorFEIG_LectorTCP_OnTransponderReconocido_System_Collections_Generic_HashSet_System_String__"></a> OnTransponderReconocido\(HashSet<string\>\)***
+
+```csharp
+protected virtual void OnTransponderReconocido(HashSet<string> Transponder)
+```
+
+**Parameters**
+
+`Transponder` [HashSet](https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
+
+***<a id="LectorFEIG_LectorTCP_ReadInventory_System_Boolean_"></a> ReadInventory\(bool\)***
+
+Lee el inventario de los transpondedores RFID que se encuentran en el campo del lector y devuelve un conjunto de cadenas con los identificadores de los transpondedores.
+
+```csharp
+public HashSet<string> ReadInventory(bool Return)
+```
+
+**Parameters**
+
+`Return` [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+Un valor booleano que indica si se devolverá el conjunto de cadenas o no.
+
+**Returns**
+
+ [HashSet](https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
+
+Un conjunto de cadenas que contienen los identificadores de los transpondedores.
+
+***<a id="LectorFEIG_LectorTCP_ReadInventory"></a> ReadInventory\(\)***
+
+Lee el inventario de los transpondedores RFID que se encuentran en el campo del lector y almacena los identificadores de los transpondedores en la propiedad InventoryTags.
+
+```csharp
+public void ReadInventory()
+```
+
+***<a id="LectorFEIG_LectorTCP_ReadMUX"></a> ReadMUX\(\)***
+
+Lee el inventario de los transpondedores RFID que se encuentran en el campo del lector usando el multiplexor de antenas.
+
+```csharp
+public Task<HashSet<string>> ReadMUX()
+```
+
+**Returns**
+
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task\-1)<[HashSet](https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>\>
+
+Una tarea que representa la operación de lectura y que contiene un conjunto de cadenas con los identificadores de los transpondedores.
+
+***<a id="LectorFEIG_LectorTCP_ReconnectReader"></a> ReconnectReader\(\)***
+
+Reconecta el lector al puerto TCP.
+
+```csharp
+public void ReconnectReader()
+```
+
+***<a id="LectorFEIG_LectorTCP_StopBRMMode"></a> StopBRMMode\(\)***
+
+Detiene el modo BRM del lector y limpia el búfer y la cola de lectura.
+
+```csharp
+public void StopBRMMode()
+```
+
+***<a id="LectorFEIG_LectorTCP_StringToByteArray_System_String_"></a> StringToByteArray\(string\)***
+
+Convierte una cadena hexadecimal en una matriz de bytes.
+
+```csharp
+public static byte[] StringToByteArray(string hex)
+```
+
+**Parameters**
+
+`hex` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+La cadena hexadecimal que se convertirá.
+
+**Returns**
+
+ [byte](https://learn.microsoft.com/dotnet/api/system.byte)\[\]
+
+Una matriz de bytes que contiene los valores de los caracteres hexadecimales.
+
+***<a id="LectorFEIG_LectorTCP_WriteToTag_System_String_"></a> WriteToTag\(string\)***
+
+Escribe los datos en el transpondedor RFID que se encuentra en el campo del lector.
+
+```csharp
+[HandleProcessCorruptedStateExceptions]
+public (bool Estado, string Error) WriteToTag(string Message)
+```
+
+**Parameters**
+
+`Message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El mensaje que se escribirá en el transpondedor.
+
+**Returns**
+
+ \([bool](https://learn.microsoft.com/dotnet/api/system.boolean) [Estado](https://learn.microsoft.com/dotnet/api/system.valuetuple\-system.boolean,system.string\-.estado), [string](https://learn.microsoft.com/dotnet/api/system.string) [Error](https://learn.microsoft.com/dotnet/api/system.valuetuple\-system.boolean,system.string\-.error)\)
+
+Una tupla que contiene un valor booleano que indica si la escritura fue exitosa o no, y una cadena que contiene el texto de error en caso de que haya ocurrido alguno.
+
+**Exceptions**
+
+ [TagIntegrityErrorException](LectorFEIG.TagIntegrityErrorException.md)
+
+Se produce si se intenta escribir más de 112 bytes en el transpondedor.
+
+***<a id="LectorFEIG_LectorTCP_AntenaReconectada"></a> AntenaReconectada***
+
+Evento que envía el RFID cuando se ha reconectado.
+
+```csharp
+public event EventHandler<bool> AntenaReconectada
+```
+
+**Event Type**
+
+ [EventHandler](https://learn.microsoft.com/dotnet/api/system.eventhandler\-1)<[bool](https://learn.microsoft.com/dotnet/api/system.boolean)\>
+
+***<a id="LectorFEIG_LectorTCP_TransponderReconocido"></a> TransponderReconocido***
+
+Evento que envía el RFID cuando se han reconocido transponders.
+
+```csharp
+public event EventHandler<HashSet<string>> TransponderReconocido
+```
+
+**Event Type**
+
+ [EventHandler](https://learn.microsoft.com/dotnet/api/system.eventhandler\-1)<[HashSet](https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>\>
+
+
+
+## <a id="LectorFEIG_RFIDError"></a> Class RFIDError
+
+Namespace: [LectorFEIG](LectorFEIG.md)  
+Assembly: LectorFEIGCOM.dll  
+
+Define una clase que representa una excepción personalizada que se produce cuando hay un error genérico relacionado con el dispositivo RFID.
+
+```csharp
+public class RFIDError : Exception, ISerializable, _Exception
+```
+
+**Inheritance**
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[Exception](https://learn.microsoft.com/dotnet/api/system.exception) ← 
+[RFIDError](LectorFEIG.RFIDError.md)
+
+**Implements**
+
+[ISerializable](https://learn.microsoft.com/dotnet/api/system.runtime.serialization.iserializable), 
+[\_Exception](https://learn.microsoft.com/dotnet/api/system.runtime.interopservices.\_exception)
+
+<details>
+
+<summary> Inherited Members </summary>
+
+[Exception.GetBaseException\(\)](https://learn.microsoft.com/dotnet/api/system.exception.getbaseexception), 
+[Exception.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.exception.tostring), 
+[Exception.GetObjectData\(SerializationInfo, StreamingContext\)](https://learn.microsoft.com/dotnet/api/system.exception.getobjectdata), 
+[Exception.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.exception.gettype), 
+[Exception.Message](https://learn.microsoft.com/dotnet/api/system.exception.message), 
+[Exception.Data](https://learn.microsoft.com/dotnet/api/system.exception.data), 
+[Exception.InnerException](https://learn.microsoft.com/dotnet/api/system.exception.innerexception), 
+[Exception.TargetSite](https://learn.microsoft.com/dotnet/api/system.exception.targetsite), 
+[Exception.StackTrace](https://learn.microsoft.com/dotnet/api/system.exception.stacktrace), 
+[Exception.HelpLink](https://learn.microsoft.com/dotnet/api/system.exception.helplink), 
+[Exception.Source](https://learn.microsoft.com/dotnet/api/system.exception.source), 
+[Exception.HResult](https://learn.microsoft.com/dotnet/api/system.exception.hresult), 
+[Exception.SerializeObjectState](https://learn.microsoft.com/dotnet/api/system.exception.serializeobjectstate), 
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
+[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
+[object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone)
+</details>
+
+**Constructors**
+
+***<a id="LectorFEIG_RFIDError__ctor"></a> RFIDError\(\)***
+
+Inicializa una nueva instancia de la clase RFIDError sin especificar un mensaje de error.
+
+```csharp
+public RFIDError()
+```
+
+***<a id="LectorFEIG_RFIDError__ctor_System_String_"></a> RFIDError\(string\)****
+
+Inicializa una nueva instancia de la clase RFIDError con un mensaje de error especificado.
+
+```csharp
+public RFIDError(string message)
+```
+
+**Parameters**
+
+`message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El mensaje que describe el error.
+
+***<a id="LectorFEIG_RFIDError__ctor_System_String_System_Exception_"></a> RFIDError\(string, Exception\)***
+
+Inicializa una nueva instancia de la clase RFIDError con un mensaje de error especificado y una referencia a la excepción interna que es la causa de esta excepción.
+
+```csharp
+public RFIDError(string message, Exception inner)
+```
+
+**Parameters**
+
+`message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El mensaje que describe el error.
+
+`inner` [Exception](https://learn.microsoft.com/dotnet/api/system.exception)
+
+La excepción que es la causa de la excepción actual, o una referencia nula si no se especifica ninguna excepción internal.
+
+
+
+## <a id="LectorFEIG_RFIDNotConnectedException"></a> Class RFIDNotConnectedException
+
+Namespace: [LectorFEIG](LectorFEIG.md)  
+Assembly: LectorFEIGCOM.dll  
+
+Define una clase que representa una excepción personalizada que se produce cuando se intenta realizar una operación con el dispositivo RFID sin estar conectado.
+
+```csharp
+public class RFIDNotConnectedException : Exception, ISerializable, _Exception
+```
+
+**Inheritance**
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[Exception](https://learn.microsoft.com/dotnet/api/system.exception) ← 
+[RFIDNotConnectedException](LectorFEIG.RFIDNotConnectedException.md)
+
+**Implements**
+
+[ISerializable](https://learn.microsoft.com/dotnet/api/system.runtime.serialization.iserializable), 
+[\_Exception](https://learn.microsoft.com/dotnet/api/system.runtime.interopservices.\_exception)
+
+<details>
+
+<summary> Inherited Members </summary>
+
+[Exception.GetBaseException\(\)](https://learn.microsoft.com/dotnet/api/system.exception.getbaseexception), 
+[Exception.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.exception.tostring), 
+[Exception.GetObjectData\(SerializationInfo, StreamingContext\)](https://learn.microsoft.com/dotnet/api/system.exception.getobjectdata), 
+[Exception.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.exception.gettype), 
+[Exception.Message](https://learn.microsoft.com/dotnet/api/system.exception.message), 
+[Exception.Data](https://learn.microsoft.com/dotnet/api/system.exception.data), 
+[Exception.InnerException](https://learn.microsoft.com/dotnet/api/system.exception.innerexception), 
+[Exception.TargetSite](https://learn.microsoft.com/dotnet/api/system.exception.targetsite), 
+[Exception.StackTrace](https://learn.microsoft.com/dotnet/api/system.exception.stacktrace), 
+[Exception.HelpLink](https://learn.microsoft.com/dotnet/api/system.exception.helplink), 
+[Exception.Source](https://learn.microsoft.com/dotnet/api/system.exception.source), 
+[Exception.HResult](https://learn.microsoft.com/dotnet/api/system.exception.hresult), 
+[Exception.SerializeObjectState](https://learn.microsoft.com/dotnet/api/system.exception.serializeobjectstate), 
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
+[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
+[object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone)
+</details>
+
+**Constructors**
+
+***<a id="LectorFEIG_RFIDNotConnectedException__ctor"></a> RFIDNotConnectedException\(\)***
+
+Inicializa una nueva instancia de la clase RFIDNotConnectedException sin especificar un mensaje de error.
+
+```csharp
+public RFIDNotConnectedException()
+```
+
+***<a id="LectorFEIG_RFIDNotConnectedException__ctor_System_String_"></a> RFIDNotConnectedException\(string\)***
+
+Inicializa una nueva instancia de la clase RFIDNotConnectedException con un mensaje de error especificado.
+
+```csharp
+public RFIDNotConnectedException(string message)
+```
+
+**Parameters**
+
+`message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El mensaje que describe el error.
+
+***<a id="LectorFEIG_RFIDNotConnectedException__ctor_System_String_System_Exception_"></a> RFIDNotConnectedException\(string, Exception\)***
+
+Inicializa una nueva instancia de la clase RFIDNotConnectedException con un mensaje de error especificado y una referencia a la excepción interna que es la causa de esta excepción.
+
+```csharp
+public RFIDNotConnectedException(string message, Exception inner)
+```
+
+**Parameters**
+
+`message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El mensaje que describe el error.
+
+`inner` [Exception](https://learn.microsoft.com/dotnet/api/system.exception)
+
+La excepción que es la causa de la excepción actual, o una referencia nula si no se especifica ninguna excepción internal.
+
+
+
+## <a id="LectorFEIG_TagData"></a> Class TagData
+
+Namespace: [LectorFEIG](LectorFEIG.md)  
+Assembly: LectorFEIGCOM.dll  
+
+```csharp
+public class TagData
+```
+
+**Inheritance**
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[TagData](LectorFEIG.TagData.md)
+
+<details>
+
+<summary> Inherited Members </summary>
+
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
+[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
+[object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone)
+</details>
+
+**Properties**
+
+***<a id="LectorFEIG_TagData_CodigoBarril"></a> CodigoBarril***
+
+Obtiene o establece el código del barril.
+
+```csharp
+public string CodigoBarril { get; set; }
+```
+
+**Property Value**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+***<a id="LectorFEIG_TagData_CodigoPalet"></a> CodigoPalet***
+
+Obtiene o establece el código del palet al que pertenece el barril.
+
+```csharp
+public string CodigoPalet { get; set; }
+```
+
+**Property Value**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+***<a id="LectorFEIG_TagData_Densidad"></a> Densidad***
+
+Obtiene o establece la densidad del alcohol del barril en gramos por mililitro.
+
+```csharp
+public string Densidad { get; set; }
+```
+
+**Property Value**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+***<a id="LectorFEIG_TagData_Fecha"></a> Fecha***
+
+Obtiene o establece la fecha de producción del barril.
+
+```csharp
+public string Fecha { get; set; }
+```
+
+**Property Value**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+***<a id="LectorFEIG_TagData_GradoAlcoholico"></a> GradoAlcoholico***
+
+Obtiene o establece el grado alcohólico del barril.
+
+```csharp
+public string GradoAlcoholico { get; set; }
+```
+
+**Property Value**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+***<a id="LectorFEIG_TagData_Localizacion"></a> Localizacion***
+
+Obtiene o establece la localización del barril en el almacén.
+
+```csharp
+public string Localizacion { get; set; }
+```
+
+**Property Value**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+***<a id="LectorFEIG_TagData_Lote"></a> Lote***
+
+Obtiene o establece el lote al que pertenece el barril.
+
+```csharp
+public string Lote { get; set; }
+```
+
+**Property Value**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+***<a id="LectorFEIG_TagData_TipoBase"></a> TipoBase***
+
+Obtiene o establece el tipo de base del alcohol del barril.
+
+```csharp
+public string TipoBase { get; set; }
+```
+
+**Property Value**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+***<a id="LectorFEIG_TagData_Volumen"></a> Volumen***
+
+Obtiene o establece el volumen del barril en litros.
+
+```csharp
+public string Volumen { get; set; }
+```
+
+**Property Value**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+**Methods**
+
+***<a id="LectorFEIG_TagData_DecodeDataFromTag_System_String_"></a> DecodeDataFromTag\(string\)***
+
+Decodifica los datos de la etiqueta a partir de una cadena de texto en formato Base64 usando el algoritmo de descompresión Brotli.
+
+```csharp
+public static string DecodeDataFromTag(string EncodedData)
+```
+
+**Parameters**
+
+`EncodedData` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+La cadena de texto codificada en Base64.
+
+**Returns**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+La cadena de texto que contiene los datos de la etiqueta.
+
+***<a id="LectorFEIG_TagData_DestructureToString"></a> DestructureToString\(\)***
+
+Convierte los datos de la etiqueta en una cadena de texto separada por el carácter '#'.
+
+```csharp
+public string DestructureToString()
+```
+
+**Returns**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+La cadena de texto que contiene los datos de la etiqueta.
+
+***<a id="LectorFEIG_TagData_EncodeDataForTag_System_String_"></a> EncodeDataForTag\(string\)***
+
+Codifica los datos de la etiqueta en una cadena de texto en formato Base64.
+
+```csharp
+public static string EncodeDataForTag(string Data)
+```
+
+**Parameters**
+
+`Data` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+La cadena de texto que contiene los datos de la etiqueta.
+
+**Returns**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+La cadena de texto codificada en Base64.
+
+***<a id="LectorFEIG_TagData_GetFromString_System_String_"></a> GetFromString\(string\)***
+
+Obtiene los datos de la etiqueta a partir de una cadena de texto separada por el carácter '#'.
+
+```csharp
+public static TagData GetFromString(string Data)
+```
+
+**Parameters**
+
+`Data` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+La cadena de texto que contiene los datos de la etiqueta.
+
+**Returns**
+
+ [TagData](LectorFEIG.TagData.md)
+
+Un objeto de la clase TagData con los datos de la etiqueta.
+
+
+
+## <a id="LectorFEIG_TagDataOutOfRangeException"></a> Class TagDataOutOfRangeException
+
+Namespace: [LectorFEIG](LectorFEIG.md)  
+Assembly: LectorFEIGCOM.dll  
+
+Define una clase que representa una excepción personalizada que se produce cuando los datos de una etiqueta RFID están fuera del rango permitido.
+
+```csharp
+public class TagDataOutOfRangeException : Exception, ISerializable, _Exception
+```
+
+**Inheritance**
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[Exception](https://learn.microsoft.com/dotnet/api/system.exception) ← 
+[TagDataOutOfRangeException](LectorFEIG.TagDataOutOfRangeException.md)
+
+**Implements**
+
+[ISerializable](https://learn.microsoft.com/dotnet/api/system.runtime.serialization.iserializable), 
+[\_Exception](https://learn.microsoft.com/dotnet/api/system.runtime.interopservices.\_exception)
+
+<details>
+
+<summary> Inherited Members </summary>
+
+[Exception.GetBaseException\(\)](https://learn.microsoft.com/dotnet/api/system.exception.getbaseexception), 
+[Exception.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.exception.tostring), 
+[Exception.GetObjectData\(SerializationInfo, StreamingContext\)](https://learn.microsoft.com/dotnet/api/system.exception.getobjectdata), 
+[Exception.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.exception.gettype), 
+[Exception.Message](https://learn.microsoft.com/dotnet/api/system.exception.message), 
+[Exception.Data](https://learn.microsoft.com/dotnet/api/system.exception.data), 
+[Exception.InnerException](https://learn.microsoft.com/dotnet/api/system.exception.innerexception), 
+[Exception.TargetSite](https://learn.microsoft.com/dotnet/api/system.exception.targetsite), 
+[Exception.StackTrace](https://learn.microsoft.com/dotnet/api/system.exception.stacktrace), 
+[Exception.HelpLink](https://learn.microsoft.com/dotnet/api/system.exception.helplink), 
+[Exception.Source](https://learn.microsoft.com/dotnet/api/system.exception.source), 
+[Exception.HResult](https://learn.microsoft.com/dotnet/api/system.exception.hresult), 
+[Exception.SerializeObjectState](https://learn.microsoft.com/dotnet/api/system.exception.serializeobjectstate), 
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
+[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
+[object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone)
+</details>
+
+**Constructors**
+
+***<a id="LectorFEIG_TagDataOutOfRangeException__ctor"></a> TagDataOutOfRangeException\(\)***
+
+Inicializa una nueva instancia de la clase TagDataOutOfRangeException sin especificar un mensaje de error.
+
+```csharp
+public TagDataOutOfRangeException()
+```
+
+***<a id="LectorFEIG_TagDataOutOfRangeException__ctor_System_String_"></a> TagDataOutOfRangeException\(string\)***
+
+Inicializa una nueva instancia de la clase TagDataOutOfRangeException con un mensaje de error especificado.
+
+```csharp
+public TagDataOutOfRangeException(string message)
+```
+
+**Parameters**
+
+`message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El mensaje que describe el error.
+
+***<a id="LectorFEIG_TagDataOutOfRangeException__ctor_System_String_System_Exception_"></a> TagDataOutOfRangeException\(string, Exception\)***
+
+Inicializa una nueva instancia de la clase TagDataOutOfRangeException con un mensaje de error especificado y una referencia a la excepción interna que es la causa de esta excepción.
+
+```csharp
+public TagDataOutOfRangeException(string message, Exception inner)
+```
+
+**Parameters**
+
+`message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El mensaje que describe el error.
+
+`inner` [Exception](https://learn.microsoft.com/dotnet/api/system.exception)
+
+La excepción que es la causa de la excepción actual, o una referencia nula si no se especifica ninguna excepción internal.
+
+
+
+## <a id="LectorFEIG_TagInsertionError"></a> Class TagInsertionError
+
+Namespace: [LectorFEIG](LectorFEIG.md)  
+Assembly: LectorFEIGCOM.dll  
+
+Define una clase que representa una excepción personalizada que se produce cuando hay un error al insertar una etiqueta RFID en el dispositivo.
+
+```csharp
+public class TagInsertionError : Exception, ISerializable, _Exception
+```
+
+**Inheritance**
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[Exception](https://learn.microsoft.com/dotnet/api/system.exception) ← 
+[TagInsertionError](LectorFEIG.TagInsertionError.md)
+
+**Implements**
+
+[ISerializable](https://learn.microsoft.com/dotnet/api/system.runtime.serialization.iserializable), 
+[\_Exception](https://learn.microsoft.com/dotnet/api/system.runtime.interopservices.\_exception)
+
+<details>
+
+<summary> Inherited Members </summary>
+
+[Exception.GetBaseException\(\)](https://learn.microsoft.com/dotnet/api/system.exception.getbaseexception), 
+[Exception.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.exception.tostring), 
+[Exception.GetObjectData\(SerializationInfo, StreamingContext\)](https://learn.microsoft.com/dotnet/api/system.exception.getobjectdata), 
+[Exception.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.exception.gettype), 
+[Exception.Message](https://learn.microsoft.com/dotnet/api/system.exception.message), 
+[Exception.Data](https://learn.microsoft.com/dotnet/api/system.exception.data), 
+[Exception.InnerException](https://learn.microsoft.com/dotnet/api/system.exception.innerexception), 
+[Exception.TargetSite](https://learn.microsoft.com/dotnet/api/system.exception.targetsite), 
+[Exception.StackTrace](https://learn.microsoft.com/dotnet/api/system.exception.stacktrace), 
+[Exception.HelpLink](https://learn.microsoft.com/dotnet/api/system.exception.helplink), 
+[Exception.Source](https://learn.microsoft.com/dotnet/api/system.exception.source), 
+[Exception.HResult](https://learn.microsoft.com/dotnet/api/system.exception.hresult), 
+[Exception.SerializeObjectState](https://learn.microsoft.com/dotnet/api/system.exception.serializeobjectstate), 
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
+[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
+[object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone)
+</details>
+
+**Constructors**
+
+***<a id="LectorFEIG_TagInsertionError__ctor"></a> TagInsertionError\(\)***
+
+Inicializa una nueva instancia de la clase TagInsertionError sin especificar un mensaje de error.
+
+```csharp
+public TagInsertionError()
+```
+
+***<a id="LectorFEIG_TagInsertionError__ctor_System_String_"></a> TagInsertionError\(string\)***
+
+Inicializa una nueva instancia de la clase TagInsertionError con un mensaje de error especificado.
+
+```csharp
+public TagInsertionError(string message)
+```
+
+**Parameters**
+
+`message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El mensaje que describe el error.
+
+***<a id="LectorFEIG_TagInsertionError__ctor_System_String_System_Exception_"></a> TagInsertionError\(string, Exception\)***
+
+Inicializa una nueva instancia de la clase TagInsertionError con un mensaje de error especificado y una referencia a la excepción interna que es la causa de esta excepción.
+
+```csharp
+public TagInsertionError(string message, Exception inner)
+```
+
+**Parameters**
+
+`message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El mensaje que describe el error.
+
+`inner` [Exception](https://learn.microsoft.com/dotnet/api/system.exception)
+
+La excepción que es la causa de la excepción actual, o una referencia nula si no se especifica ninguna excepción internal.
+
+
+
+## <a id="LectorFEIG_TagIntegrityErrorException"></a> Class TagIntegrityErrorException
+
+Namespace: [LectorFEIG](LectorFEIG.md)  
+Assembly: LectorFEIGCOM.dll  
+
+Define una clase que representa una excepción personalizada que se produce cuando se detecta una alteración en la integridad de los datos de una etiqueta RFID.
+
+```csharp
+public class TagIntegrityErrorException : Exception, ISerializable, _Exception
+```
+
+**Inheritance**
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[Exception](https://learn.microsoft.com/dotnet/api/system.exception) ← 
+[TagIntegrityErrorException](LectorFEIG.TagIntegrityErrorException.md)
+
+**Implements**
+
+[ISerializable](https://learn.microsoft.com/dotnet/api/system.runtime.serialization.iserializable), 
+[\_Exception](https://learn.microsoft.com/dotnet/api/system.runtime.interopservices.\_exception)
+
+<details>
+
+<summary> Inherited Members </summary>
+
+[Exception.GetBaseException\(\)](https://learn.microsoft.com/dotnet/api/system.exception.getbaseexception), 
+[Exception.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.exception.tostring), 
+[Exception.GetObjectData\(SerializationInfo, StreamingContext\)](https://learn.microsoft.com/dotnet/api/system.exception.getobjectdata), 
+[Exception.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.exception.gettype), 
+[Exception.Message](https://learn.microsoft.com/dotnet/api/system.exception.message), 
+[Exception.Data](https://learn.microsoft.com/dotnet/api/system.exception.data), 
+[Exception.InnerException](https://learn.microsoft.com/dotnet/api/system.exception.innerexception), 
+[Exception.TargetSite](https://learn.microsoft.com/dotnet/api/system.exception.targetsite), 
+[Exception.StackTrace](https://learn.microsoft.com/dotnet/api/system.exception.stacktrace), 
+[Exception.HelpLink](https://learn.microsoft.com/dotnet/api/system.exception.helplink), 
+[Exception.Source](https://learn.microsoft.com/dotnet/api/system.exception.source), 
+[Exception.HResult](https://learn.microsoft.com/dotnet/api/system.exception.hresult), 
+[Exception.SerializeObjectState](https://learn.microsoft.com/dotnet/api/system.exception.serializeobjectstate), 
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
+[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
+[object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone)
+</details>
+
+**Constructors**
+
+***<a id="LectorFEIG_TagIntegrityErrorException__ctor"></a> TagIntegrityErrorException\(\)***
+
+Inicializa una nueva instancia de la clase TagIntegrityErrorException sin especificar un mensaje de error.
+
+```csharp
+public TagIntegrityErrorException()
+```
+
+***<a id="LectorFEIG_TagIntegrityErrorException__ctor_System_String_"></a> TagIntegrityErrorException\(string\)***
+
+Inicializa una nueva instancia de la clase TagIntegrityErrorException con un mensaje de error especificado.
+
+```csharp
+public TagIntegrityErrorException(string message)
+```
+
+**Parameters**
+
+`message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El mensaje que describe el error.
+
+***<a id="LectorFEIG_TagIntegrityErrorException__ctor_System_String_System_Exception_"></a> TagIntegrityErrorException\(string, Exception\)***
+
+Inicializa una nueva instancia de la clase TagIntegrityErrorException con un mensaje de error especificado y una referencia a la excepción interna que es la causa de esta excepción.
+
+```csharp
+public TagIntegrityErrorException(string message, Exception inner)
+```
+
+**Parameters**
+
+`message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El mensaje que describe el error.
+
+`inner` [Exception](https://learn.microsoft.com/dotnet/api/system.exception)
+
+La excepción que es la causa de la excepción actual, o una referencia nula si no se especifica ninguna excepción internal.
+
+
+
+## <a id="LectorFEIG_TagNotSupportedException"></a> Class TagNotSupportedException
+
+Namespace: [LectorFEIG](LectorFEIG.md)  
+Assembly: LectorFEIGCOM.dll  
+
+Define una clase que representa una excepción personalizada que se produce cuando se intenta leer o escribir una etiqueta RFID que no es compatible con el dispositivo.
+
+```csharp
+public class TagNotSupportedException : Exception, ISerializable, _Exception
+```
+
+**Inheritance**
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[Exception](https://learn.microsoft.com/dotnet/api/system.exception) ← 
+[TagNotSupportedException](LectorFEIG.TagNotSupportedException.md)
+
+**Implements**
+
+[ISerializable](https://learn.microsoft.com/dotnet/api/system.runtime.serialization.iserializable), 
+[\_Exception](https://learn.microsoft.com/dotnet/api/system.runtime.interopservices.\_exception)
+
+<details>
+
+<summary> Inherited Members </summary>
+
+[Exception.GetBaseException\(\)](https://learn.microsoft.com/dotnet/api/system.exception.getbaseexception), 
+[Exception.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.exception.tostring), 
+[Exception.GetObjectData\(SerializationInfo, StreamingContext\)](https://learn.microsoft.com/dotnet/api/system.exception.getobjectdata), 
+[Exception.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.exception.gettype), 
+[Exception.Message](https://learn.microsoft.com/dotnet/api/system.exception.message), 
+[Exception.Data](https://learn.microsoft.com/dotnet/api/system.exception.data), 
+[Exception.InnerException](https://learn.microsoft.com/dotnet/api/system.exception.innerexception), 
+[Exception.TargetSite](https://learn.microsoft.com/dotnet/api/system.exception.targetsite), 
+[Exception.StackTrace](https://learn.microsoft.com/dotnet/api/system.exception.stacktrace), 
+[Exception.HelpLink](https://learn.microsoft.com/dotnet/api/system.exception.helplink), 
+[Exception.Source](https://learn.microsoft.com/dotnet/api/system.exception.source), 
+[Exception.HResult](https://learn.microsoft.com/dotnet/api/system.exception.hresult), 
+[Exception.SerializeObjectState](https://learn.microsoft.com/dotnet/api/system.exception.serializeobjectstate), 
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
+[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
+[object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone)
+</details>
+
+**Constructors**
+
+***<a id="LectorFEIG_TagNotSupportedException__ctor"></a> TagNotSupportedException\(\)***
+
+Inicializa una nueva instancia de la clase TagNotSupportedException sin especificar un mensaje de error.
+
+```csharp
+public TagNotSupportedException()
+```
+
+***<a id="LectorFEIG_TagNotSupportedException__ctor_System_String_"></a> TagNotSupportedException\(string\)***
+
+Inicializa una nueva instancia de la clase TagNotSupportedException con un mensaje de error especificado.
+
+```csharp
+public TagNotSupportedException(string message)
+```
+
+**Parameters**
+
+`message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El mensaje que describe el error.
+
+***<a id="LectorFEIG_TagNotSupportedException__ctor_System_String_System_Exception_"></a> TagNotSupportedException\(string, Exception\)***
+
+Inicializa una nueva instancia de la clase TagNotSupportedException con un mensaje de error especificado y una referencia a la excepción interna que es la causa de esta excepción.
+
+```csharp
+public TagNotSupportedException(string message, Exception inner)
+```
+
+**Parameters**
+
+`message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El mensaje que describe el error.
+
+`inner` [Exception](https://learn.microsoft.com/dotnet/api/system.exception)
+
+La excepción que es la causa de la excepción actual, o una referencia nula si no se especifica ninguna excepción internal.
+
+
+
+## <a id="LectorFEIG_TagRFID"></a> Class TagRFID
+
+Namespace: [LectorFEIG](LectorFEIG.md)  
+Assembly: LectorFEIGCOM.dll  
+
+Define una clase que representa una etiqueta RFID que se puede leer y escribir con un dispositivo RFID.
+
+```csharp
+public class TagRFID
+```
+
+**Inheritance**
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[TagRFID](LectorFEIG.TagRFID.md)
+
+<details>
+
+<summary> Inherited Members </summary>
+
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
+[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
+[object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone)
+</details>
+
+**Constructors**
+
+***<a id="LectorFEIG_TagRFID__ctor_System_String_System_String_TagType_"></a> TagRFID\(string, string, TagType\)***
+
+```csharp
+public TagRFID(string TagId, string CreationDate, TagType TagType)
+```
+
+**Parameters**
+
+`TagId` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+`CreationDate` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+`TagType` [TagType](TagType.md)
+
+***<a id="LectorFEIG_TagRFID__ctor"></a> TagRFID\(\)***
+
+```csharp
+public TagRFID()
+```
+
+**Properties**
+
+***<a id="LectorFEIG_TagRFID_Creation_Date"></a> Creation\_Date***
+
+Obtiene o establece la fecha de creación de la etiqueta RFID.
+
+```csharp
+public string Creation_Date { get; set; }
+```
+
+**Property Value**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+***<a id="LectorFEIG_TagRFID_Cycles"></a> Cycles***
+
+Obtiene o establece el número de ciclos de lectura y escritura que ha realizado la etiqueta RFID.
+
+```csharp
+public int Cycles { get; set; }
+```
+
+**Property Value**
+
+ [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+***<a id="LectorFEIG_TagRFID_Hash_Last_Content"></a> Hash\_Last\_Content***
+
+Obtiene o establece el hash del último contenido que se escribió en la etiqueta RFID.
+
+```csharp
+public string Hash_Last_Content { get; set; }
+```
+
+**Property Value**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+***<a id="LectorFEIG_TagRFID_LastContent"></a> LastContent***
+
+Obtiene o establece el último contenido que se escribió en la etiqueta RFID.
+
+```csharp
+public string LastContent { get; set; }
+```
+
+**Property Value**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+***<a id="LectorFEIG_TagRFID_Removal_Date"></a> Removal\_Date***
+
+Obtiene o establece la fecha de retirada de la etiqueta RFID.
+
+```csharp
+public string Removal_Date { get; set; }
+```
+
+**Property Value**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+***<a id="LectorFEIG_TagRFID_ReplacedWith"></a> ReplacedWith***
+
+Obtiene o establece el identificador de la etiqueta RFID que reemplazó a la etiqueta retirada.
+
+```csharp
+public string ReplacedWith { get; set; }
+```
+
+**Property Value***
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+***<a id="LectorFEIG_TagRFID_TagId"></a> TagId***
+
+Obtiene o establece el identificador de la etiqueta RFID.
+
+```csharp
+public string TagId { get; set; }
+```
+
+**Property Value**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+***<a id="LectorFEIG_TagRFID_Type"></a> Type***
+
+Obtiene o establece el tipo de la etiqueta RFID.
+
+```csharp
+public TagType Type { get; set; }
+```
+
+**Property Value**
+
+ [TagType](TagType.md)
+
+***<a id="LectorFEIG_TagRFID_Use"></a> Use***
+
+Obtiene o establece el uso que se le da a la etiqueta RFID.
+
+```csharp
+public string Use { get; set; }
+```
+
+**Property Value**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+**<a id="LectorFEIG_TagRFID_Warning"></a> Warning**
+
+Obtiene o establece el nivel de advertencia de la etiqueta RFID.
+
+```csharp
+public int Warning { get; set; }
+```
+
+**Property Value**
+
+ [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+***<a id="LectorFEIG_TagRFID_WarningDate"></a> WarningDate***
+
+Obtiene o establece la fecha de la última advertencia de la etiqueta RFID.
+
+```csharp
+public string WarningDate { get; set; }
+```
+
+**Property Value**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+***<a id="LectorFEIG_TagRFID_WarningText"></a> WarningText***
+
+Obtiene o establece el texto de la última advertencia de la etiqueta RFID.
+
+```csharp
+public string WarningText { get; set; }
+```
+
+**Property Value**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+**Methods**
+
+***<a id="LectorFEIG_TagRFID_AddCycle"></a> AddCycle\(\)***
+
+Aumenta el número de ciclos de lectura y escritura que ha realizado la etiqueta RFID en uno y lo devuelve.
+
+```csharp
+public int AddCycle()
+```
+
+**Returns**
+
+ [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+El número de ciclos actualizado de la etiqueta RFID.
+
+***<a id="LectorFEIG_TagRFID_SaveChangesToDB_System_Data_SqlClient_SqlConnection_"></a> SaveChangesToDB\(SqlConnection\)***
+
+Guarda los datos del Tag en la base de datos.
+
+```csharp
+public void SaveChangesToDB(SqlConnection Connection)
+```
+
+**Parameters**
+
+`Connection` [SqlConnection](https://learn.microsoft.com/dotnet/api/system.data.sqlclient.sqlconnection)
+
+El objeto SqlConnection que representa la conexión con la base de datos.
+
+
+
+## <a id="LectorFEIG_TagUpdateError"></a> Class TagUpdateError
+
+Namespace: [LectorFEIG](LectorFEIG.md)  
+Assembly: LectorFEIGCOM.dll  
+
+Define una clase que representa una excepción personalizada que se produce cuando hay un error al actualizar los datos de una etiqueta RFID.
+
+```csharp
+public class TagUpdateError : Exception, ISerializable, _Exception
+```
+
+**Inheritance**
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[Exception](https://learn.microsoft.com/dotnet/api/system.exception) ← 
+[TagUpdateError](LectorFEIG.TagUpdateError.md)
+
+**Implements**
+
+[ISerializable](https://learn.microsoft.com/dotnet/api/system.runtime.serialization.iserializable), 
+[\_Exception](https://learn.microsoft.com/dotnet/api/system.runtime.interopservices.\_exception)
+
+<details>
+
+<summary> Inherited Members </summary>
+
+[Exception.GetBaseException\(\)](https://learn.microsoft.com/dotnet/api/system.exception.getbaseexception), 
+[Exception.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.exception.tostring), 
+[Exception.GetObjectData\(SerializationInfo, StreamingContext\)](https://learn.microsoft.com/dotnet/api/system.exception.getobjectdata), 
+[Exception.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.exception.gettype), 
+[Exception.Message](https://learn.microsoft.com/dotnet/api/system.exception.message), 
+[Exception.Data](https://learn.microsoft.com/dotnet/api/system.exception.data), 
+[Exception.InnerException](https://learn.microsoft.com/dotnet/api/system.exception.innerexception), 
+[Exception.TargetSite](https://learn.microsoft.com/dotnet/api/system.exception.targetsite), 
+[Exception.StackTrace](https://learn.microsoft.com/dotnet/api/system.exception.stacktrace), 
+[Exception.HelpLink](https://learn.microsoft.com/dotnet/api/system.exception.helplink), 
+[Exception.Source](https://learn.microsoft.com/dotnet/api/system.exception.source), 
+[Exception.HResult](https://learn.microsoft.com/dotnet/api/system.exception.hresult), 
+[Exception.SerializeObjectState](https://learn.microsoft.com/dotnet/api/system.exception.serializeobjectstate), 
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
+[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
+[object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone)
+</details>
+
+**Constructors**
+
+***<a id="LectorFEIG_TagUpdateError__ctor"></a> TagUpdateError\(\)***
+
+Inicializa una nueva instancia de la clase TagUpdateError sin especificar un mensaje de error.
+
+```csharp
+public TagUpdateError()
+```
+
+***<a id="LectorFEIG_TagUpdateError__ctor_System_String_"></a> TagUpdateError\(string\)***
+
+Inicializa una nueva instancia de la clase TagUpdateError con un mensaje de error especificado.
+
+```csharp
+public TagUpdateError(string message)
+```
+
+**Parameters**
+
+`message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El mensaje que describe el error.
+
+***<a id="LectorFEIG_TagUpdateError__ctor_System_String_System_Exception_"></a> TagUpdateError\(string, Exception\)***
+
+Inicializa una nueva instancia de la clase TagUpdateError con un mensaje de error especificado y una referencia a la excepción interna que es la causa de esta excepción.
+
+```csharp
+public TagUpdateError(string message, Exception inner)
+```
+
+**Parameters**
+
+`message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El mensaje que describe el error.
+
+`inner` [Exception](https://learn.microsoft.com/dotnet/api/system.exception)
+
+La excepción que es la causa de la excepción actual, o una referencia nula si no se especifica ninguna excepción internal.
+
+
+
