@@ -514,7 +514,7 @@ Enumeración que representa diferentes tipos de datos.
 public enum ExtendedTextBox.DataType
 ```
 
-## Fields
+**Fields**
 
 `Boolean = 4` 
 
@@ -627,7 +627,7 @@ public string dataType { get; set; }
 
  [string](https://learn.microsoft.com/dotnet/api/system.string)
 
-## Methods
+**Methods**
 
 ***<a id="CustomControl_ExtendedTextBox_GetContent"></a> GetContent\(\)***
 
