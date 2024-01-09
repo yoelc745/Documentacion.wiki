@@ -1,3 +1,419 @@
+# <a id="HavanaApp"></a> Namespace HavanaApp
+
+**Classes**
+
+ [App](HavanaApp.App.md)
+
+Lógica de inicio de la aplicación.
+
+ [ArrayExtensions](HavanaApp.ArrayExtensions.md)
+
+Clase estática que proporciona métodos de extensión para la desestructuración de arrays en C#.
+
+ [BackupBBDD](HavanaApp.BackupBBDD.md)
+
+Ventana para realizar copias de seguridad de la base de datos.
+
+ [CrearParte](HavanaApp.CrearParte.md)
+
+Pantalla que especifica los tipos de partes que se pueden iniciar.
+
+ [TestDataset.DataTable1DataTable](HavanaApp.TestDataset.DataTable1DataTable.md)
+
+Represents the strongly named DataTable class.
+
+ [TestDataset.DataTable1Row](HavanaApp.TestDataset.DataTable1Row.md)
+
+Represents strongly named DataRow class.
+
+ [TestDataset.DataTable1RowChangeEvent](HavanaApp.TestDataset.DataTable1RowChangeEvent.md)
+
+Row event argument class
+
+ [DiagnosticoDispositivos](HavanaApp.DiagnosticoDispositivos.md)
+
+Control de usuario para el diagnóstico de dispositivos.
+
+ [DiagnosticoRFID](HavanaApp.DiagnosticoRFID.md)
+
+Ventana para el diagnóstico de dispositivos RFID.
+
+ [ErrorModal](HavanaApp.ErrorModal.md)
+
+Ventana modal para mostrar errores.
+
+ [TestDataset.IdentificacionesDataTable](HavanaApp.TestDataset.IdentificacionesDataTable.md)
+
+Represents the strongly named DataTable class.
+
+ [TestDataset.IdentificacionesRow](HavanaApp.TestDataset.IdentificacionesRow.md)
+
+Represents strongly named DataRow class.
+
+ [TestDataset.IdentificacionesRowChangeEvent](HavanaApp.TestDataset.IdentificacionesRowChangeEvent.md)
+
+Row event argument class
+
+ [Index](HavanaApp.Index.md)
+
+ [NuevaZona](HavanaApp.NuevaZona.md)
+
+Ventana para crear una nueva zona.
+
+ [TestDataset](HavanaApp.TestDataset.md)
+
+Represents a strongly typed in-memory cache of data.
+
+ [Trabajo](HavanaApp.Trabajo.md)
+
+Clase parcial que extiende la funcionalidad de la ventana en la aplicación. Gestiona las zonas de trabajo, los registros de producción, y controla los eventos y la interacción con los PLCs.
+
+ [Trazabilidad](HavanaApp.Trazabilidad.md)
+
+Ventana para mostrar la trazabilidad de los transpondedores, mostrando datos y permitiendo buscar historiales.
+
+**Delegates**
+
+ [TestDataset.DataTable1RowChangeEventHandler](HavanaApp.TestDataset.DataTable1RowChangeEventHandler.md)
+
+ [TestDataset.IdentificacionesRowChangeEventHandler](HavanaApp.TestDataset.IdentificacionesRowChangeEventHandler.md)
+
+
+
+## <a id="HavanaApp_App"></a> Class App
+
+Namespace: [HavanaApp](HavanaApp.md)  
+Assembly: HavanaApp.dll  
+
+Lógica de inicio de la aplicación.
+
+```csharp
+public class App : Application, IQueryAmbient
+```
+
+**Inheritance**
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[DispatcherObject](https://learn.microsoft.com/dotnet/api/system.windows.threading.dispatcherobject) ← 
+[Application](https://learn.microsoft.com/dotnet/api/system.windows.application) ← 
+[App](HavanaApp.App.md)
+
+**Implements**
+
+[IQueryAmbient](https://learn.microsoft.com/dotnet/api/system.windows.markup.iqueryambient)
+
+<details>
+
+<summary> Inherited Members </summary>
+
+[Application.Run\(\)](https://learn.microsoft.com/dotnet/api/system.windows.application.run\#system\-windows\-application\-run), 
+[Application.Run\(Window\)](https://learn.microsoft.com/dotnet/api/system.windows.application.run\#system\-windows\-application\-run\(system\-windows\-window\)), 
+[Application.Shutdown\(\)](https://learn.microsoft.com/dotnet/api/system.windows.application.shutdown\#system\-windows\-application\-shutdown), 
+[Application.Shutdown\(int\)](https://learn.microsoft.com/dotnet/api/system.windows.application.shutdown\#system\-windows\-application\-shutdown\(system\-int32\)), 
+[Application.FindResource\(object\)](https://learn.microsoft.com/dotnet/api/system.windows.application.findresource), 
+[Application.TryFindResource\(object\)](https://learn.microsoft.com/dotnet/api/system.windows.application.tryfindresource), 
+[Application.LoadComponent\(object, Uri\)](https://learn.microsoft.com/dotnet/api/system.windows.application.loadcomponent\#system\-windows\-application\-loadcomponent\(system\-object\-system\-uri\)), 
+[Application.LoadComponent\(Uri\)](https://learn.microsoft.com/dotnet/api/system.windows.application.loadcomponent\#system\-windows\-application\-loadcomponent\(system\-uri\)), 
+[Application.GetResourceStream\(Uri\)](https://learn.microsoft.com/dotnet/api/system.windows.application.getresourcestream), 
+[Application.GetContentStream\(Uri\)](https://learn.microsoft.com/dotnet/api/system.windows.application.getcontentstream), 
+[Application.GetRemoteStream\(Uri\)](https://learn.microsoft.com/dotnet/api/system.windows.application.getremotestream), 
+[Application.GetCookie\(Uri\)](https://learn.microsoft.com/dotnet/api/system.windows.application.getcookie), 
+[Application.SetCookie\(Uri, string\)](https://learn.microsoft.com/dotnet/api/system.windows.application.setcookie), 
+[Application.OnStartup\(StartupEventArgs\)](https://learn.microsoft.com/dotnet/api/system.windows.application.onstartup), 
+[Application.OnExit\(ExitEventArgs\)](https://learn.microsoft.com/dotnet/api/system.windows.application.onexit), 
+[Application.OnActivated\(EventArgs\)](https://learn.microsoft.com/dotnet/api/system.windows.application.onactivated), 
+[Application.OnDeactivated\(EventArgs\)](https://learn.microsoft.com/dotnet/api/system.windows.application.ondeactivated), 
+[Application.OnSessionEnding\(SessionEndingCancelEventArgs\)](https://learn.microsoft.com/dotnet/api/system.windows.application.onsessionending), 
+[Application.OnNavigating\(NavigatingCancelEventArgs\)](https://learn.microsoft.com/dotnet/api/system.windows.application.onnavigating), 
+[Application.OnNavigated\(NavigationEventArgs\)](https://learn.microsoft.com/dotnet/api/system.windows.application.onnavigated), 
+[Application.OnNavigationProgress\(NavigationProgressEventArgs\)](https://learn.microsoft.com/dotnet/api/system.windows.application.onnavigationprogress), 
+[Application.OnNavigationFailed\(NavigationFailedEventArgs\)](https://learn.microsoft.com/dotnet/api/system.windows.application.onnavigationfailed), 
+[Application.OnLoadCompleted\(NavigationEventArgs\)](https://learn.microsoft.com/dotnet/api/system.windows.application.onloadcompleted), 
+[Application.OnNavigationStopped\(NavigationEventArgs\)](https://learn.microsoft.com/dotnet/api/system.windows.application.onnavigationstopped), 
+[Application.OnFragmentNavigation\(FragmentNavigationEventArgs\)](https://learn.microsoft.com/dotnet/api/system.windows.application.onfragmentnavigation), 
+[Application.Current](https://learn.microsoft.com/dotnet/api/system.windows.application.current), 
+[Application.Windows](https://learn.microsoft.com/dotnet/api/system.windows.application.windows), 
+[Application.MainWindow](https://learn.microsoft.com/dotnet/api/system.windows.application.mainwindow), 
+[Application.ShutdownMode](https://learn.microsoft.com/dotnet/api/system.windows.application.shutdownmode), 
+[Application.Resources](https://learn.microsoft.com/dotnet/api/system.windows.application.resources), 
+[Application.StartupUri](https://learn.microsoft.com/dotnet/api/system.windows.application.startupuri), 
+[Application.Properties](https://learn.microsoft.com/dotnet/api/system.windows.application.properties), 
+[Application.ResourceAssembly](https://learn.microsoft.com/dotnet/api/system.windows.application.resourceassembly), 
+[Application.Startup](https://learn.microsoft.com/dotnet/api/system.windows.application.startup), 
+[Application.Exit](https://learn.microsoft.com/dotnet/api/system.windows.application.exit), 
+[Application.Activated](https://learn.microsoft.com/dotnet/api/system.windows.application.activated), 
+[Application.Deactivated](https://learn.microsoft.com/dotnet/api/system.windows.application.deactivated), 
+[Application.SessionEnding](https://learn.microsoft.com/dotnet/api/system.windows.application.sessionending), 
+[Application.DispatcherUnhandledException](https://learn.microsoft.com/dotnet/api/system.windows.application.dispatcherunhandledexception), 
+[Application.Navigating](https://learn.microsoft.com/dotnet/api/system.windows.application.navigating), 
+[Application.Navigated](https://learn.microsoft.com/dotnet/api/system.windows.application.navigated), 
+[Application.NavigationProgress](https://learn.microsoft.com/dotnet/api/system.windows.application.navigationprogress), 
+[Application.NavigationFailed](https://learn.microsoft.com/dotnet/api/system.windows.application.navigationfailed), 
+[Application.LoadCompleted](https://learn.microsoft.com/dotnet/api/system.windows.application.loadcompleted), 
+[Application.NavigationStopped](https://learn.microsoft.com/dotnet/api/system.windows.application.navigationstopped), 
+[Application.FragmentNavigation](https://learn.microsoft.com/dotnet/api/system.windows.application.fragmentnavigation), 
+[DispatcherObject.Dispatcher](https://learn.microsoft.com/dotnet/api/system.windows.threading.dispatcherobject.dispatcher), 
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
+[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
+[object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone)
+</details>
+
+**Constructors**
+
+***<a id="HavanaApp_App__ctor"></a> App\(\)***
+
+Constructor que inicia la aplicación.
+
+```csharp
+public App()
+```
+
+**Fields**
+
+***<a id="HavanaApp_App_ParametrosAppActuales"></a> ParametrosAppActuales***
+
+Objeto que guarda la configuración de la aplicación.
+
+```csharp
+public ParametrosApp ParametrosAppActuales
+```
+
+**Field Value**
+
+ ParametrosApp
+
+***<a id="HavanaApp_App_db"></a> db***
+
+Objeto que guarda la conexión a la base de datos.
+
+```csharp
+public ConectorSQL db
+```
+
+**Field Value**
+
+ ConectorSQL
+
+
+## <a id="HavanaApp_ArrayExtensions"></a> Class ArrayExtensions
+
+Namespace: [HavanaApp](HavanaApp.md)  
+Assembly: HavanaApp.dll  
+
+Clase estática que proporciona métodos de extensión para la desestructuración de arrays en C#.
+
+```csharp
+public static class ArrayExtensions
+```
+
+**Inheritance**
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[ArrayExtensions](HavanaApp.ArrayExtensions.md)
+
+<details>
+
+<summary> Inherited Members </summary>
+
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
+[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
+[object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone)
+</details>
+
+**Methods**
+
+***<a id="HavanaApp_ArrayExtensions_Deconstruct__1___0_____0____0____"></a> Deconstruct<T\>\(T\[\], out T, out T\[\]\)***
+
+Descompone un array en su primer elemento y el resto de los elementos en un nuevo array.
+
+```csharp
+public static void Deconstruct<T>(this T[] array, out T first, out T[] rest)
+```
+
+**Parameters**
+
+`array` T\[\]
+
+El array a descomponer.
+
+`first` T
+
+El primer elemento del array, o el valor predeterminado de T si el array está vacío.
+
+`rest` T\[\]
+
+Un nuevo array que contiene el resto de los elementos después del primero.
+
+**Type Parameters**
+
+`T` 
+
+El tipo de elementos del array.
+
+***<a id="HavanaApp_ArrayExtensions_Deconstruct__1___0_____0____0____0____"></a> Deconstruct<T\>\(T\[\], out T, out T, out T\[\]\)***
+
+Descompone un array en sus dos primeros elementos y el resto de los elementos en un nuevo array.
+
+```csharp
+public static void Deconstruct<T>(this T[] array, out T first, out T second, out T[] rest)
+```
+
+**Parameters**
+
+`array` T\[\]
+
+El array a descomponer.
+
+`first` T
+
+El primer elemento del array.
+
+`second` T
+
+El segundo elemento del array.
+
+`rest` T\[\]
+
+Un nuevo array que contiene el resto de los elementos después del segundo.
+
+**Type Parameters**
+
+`T` 
+
+El tipo de elementos del array.
+
+***<a id="HavanaApp_ArrayExtensions_Deconstruct__1___0_____0____0____0____0____"></a> Deconstruct<T\>\(T\[\], out T, out T, out T, out T\[\]\)***
+
+Descompone un array en sus tres primeros elementos y el resto de los elementos en un nuevo array.
+
+```csharp
+public static void Deconstruct<T>(this T[] array, out T first, out T second, out T third, out T[] rest)
+```
+
+**Parameters**
+
+`array` T\[\]
+
+El array a descomponer.
+
+`first` T
+
+El primer elemento del array.
+
+`second` T
+
+El segundo elemento del array.
+
+`third` T
+
+El tercer elemento del array.
+
+`rest` T\[\]
+
+Un nuevo array que contiene el resto de los elementos después del tercer elemento.
+
+**Type Parameters**
+
+`T` 
+
+El tipo de elementos del array.
+
+***<a id="HavanaApp_ArrayExtensions_Deconstruct__1___0_____0____0____0____0____0____"></a> Deconstruct<T\>\(T\[\], out T, out T, out T, out T, out T\[\]\)***
+
+Descompone un array en sus cuatro primeros elementos y el resto de los elementos en un nuevo array.
+
+```csharp
+public static void Deconstruct<T>(this T[] array, out T first, out T second, out T third, out T fourth, out T[] rest)
+```
+
+#### Parameters
+
+`array` T\[\]
+
+El array a descomponer.
+
+`first` T
+
+El primer elemento del array.
+
+`second` T
+
+El segundo elemento del array.
+
+`third` T
+
+El tercer elemento del array.
+
+`fourth` T
+
+El cuarto elemento del array.
+
+`rest` T\[\]
+
+Un nuevo array que contiene el resto de los elementos después del cuarto elemento.
+
+**Type Parameters**
+
+`T` 
+
+El tipo de elementos del array.
+
+***<a id="HavanaApp_ArrayExtensions_Deconstruct__1___0_____0____0____0____0____0____0____"></a> Deconstruct<T\>\(T\[\], out T, out T, out T, out T, out T, out T\[\]\)***
+
+Descompone un array en sus cinco primeros elementos y el resto de los elementos en un nuevo array.
+
+```csharp
+public static void Deconstruct<T>(this T[] array, out T first, out T second, out T third, out T fourth, out T fifth, out T[] rest)
+```
+
+#### Parameters
+
+`array` T\[\]
+
+El array a descomponer.
+
+`first` T
+
+El primer elemento del array.
+
+`second` T
+
+El segundo elemento del array.
+
+`third` T
+
+El tercer elemento del array.
+
+`fourth` T
+
+El cuarto elemento del array.
+
+`fifth` T
+
+El quinto elemento del array.
+
+`rest` T\[\]
+
+Un nuevo array que contiene el resto de los elementos después del quinto elemento.
+
+**Type Parameters**
+
+`T` 
+
+El tipo de elementos del array.
+
+
+
+
+
 # <a id="Basculas"></a> Namespace Basculas
 
 **Classes**
