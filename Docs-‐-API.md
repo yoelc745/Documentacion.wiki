@@ -689,7 +689,7 @@ Constructor de la consola.
 public Consola()
 ```
 
-## Methods
+**Methods**
 
 **<a id="ControlConsola_Consola_AddLogMessage_System_String_"></a> AddLogMessage\(string\)**
 
