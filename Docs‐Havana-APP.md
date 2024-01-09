@@ -4283,13 +4283,9 @@ public class Index : Window, IAnimatable, IFrameworkInputElement, IInputElement,
 [IQueryAmbient](https://learn.microsoft.com/dotnet/api/system.windows.markup.iqueryambient), 
 [IAddChild](https://learn.microsoft.com/dotnet/api/system.windows.markup.iaddchild)
 
-Yoe Florida 
-40 con $100f y $100c
-15 82 08 18 37 28 98 83 con $50f
+<details>
 
-40 15 82 08 37 18 28 98 83🔒$10(360)
-
-Total 960
+<summary> Inherited Members </summary>
 
 [Window.TaskbarItemInfoProperty](https://learn.microsoft.com/dotnet/api/system.windows.window.taskbariteminfoproperty), 
 [Window.DpiChangedEvent](https://learn.microsoft.com/dotnet/api/system.windows.window.dpichangedevent), 
@@ -4597,6 +4593,4 @@ Total 960
 [UIElement.PreviewLostKeyboardFocusEvent](https://learn.microsoft.com/dotnet/api/system.windows.uielement.previewlostkeyboardfocusevent), 
 [UIElement.LostKeyboardFocusEvent](https://learn.microsoft.com/dotnet/api/system.windows.uielement.lostkeyboardfocusevent), 
 [UIElement.PreviewTextInputEvent](https://learn.microsoft.com/dotnet/api/system.windows.uielement.previewtextinputevent), 
-[UIElement.TextInputEvent](https://learn.microsoft.com/dotnet/api/system.windows.uielement.textinputevent), 
-[UIElement.PreviewQueryContinueDragEvent](https://learn.microsoft.com/dotnet/api/system.windows.uielement.previewquerycontinuedragevent), 
-[UIElement.QueryContinueDragEvent](https://learn.microsoft.com/dotnet/api/system.windows.uielement.querycontinu
+[UIElement.TextInputEvent](https://learn.microsoft.com/dotnet/api/system.windows.uielement.texti
