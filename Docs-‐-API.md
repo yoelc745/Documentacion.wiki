@@ -3730,7 +3730,7 @@ Tipos de partes de trabajo disponibles.
 
 
 
-# <a id="SQLHandler_ConectorSQL_FuncionesAuxiliares"></a> Class ConectorSQL.FuncionesAuxiliares
+## <a id="SQLHandler_ConectorSQL_FuncionesAuxiliares"></a> Class ConectorSQL.FuncionesAuxiliares
 
 Namespace: [SQLHandler](SQLHandler.md)  
 Assembly: SQLHandler.dll  
@@ -8541,7 +8541,7 @@ public enum Usuario.NivelAcceso
 
 
 
-# <a id="SQLHandler_Usuario"></a> Class Usuario
+## <a id="SQLHandler_Usuario"></a> Class Usuario
 
 Namespace: [SQLHandler](SQLHandler.md)  
 Assembly: SQLHandler.dll  
