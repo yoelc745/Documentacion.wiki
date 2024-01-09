@@ -47,54 +47,6 @@ Delegado que define el evento de enviar el formulario de migración de datos.
 
 
 
-## <a id="HavanaTablet"></a> Namespace HavanaTablet
-
-**Classes**
-
- [App](HavanaTablet.App.md)
-
-Clase de aplicación principal que gestiona la lógica global de la aplicación.
-
- [Configuracion](HavanaTablet.Configuracion.md)
-
-Clase que representa una configuración concreta.
-Implementa la interfaz INotifyPropertyChanged para notificar cambios en las propiedades.
-
- [ConfiguracionSQL](HavanaTablet.ConfiguracionSQL.md)
-
-Clase que contiene la configuración para la conexión a una base de datos SQL.
-
- [LoginWindow](HavanaTablet.LoginWindow.md)
-
-Ventana de inicio de sesión.
-
- [MainWindow](HavanaTablet.MainWindow.md)
-
-Clase principal de la ventana principal de la aplicación.
-
- [MigrarRegistros](HavanaTablet.MigrarRegistros.md)
-
-Lógica de interacción para MigrarRegistros.xaml
-
- [ReadWriteTag](HavanaTablet.ReadWriteTag.md)
-
-Lógica de interacción para ReadWriteTag.xaml
-
- [RegrabarTag](HavanaTablet.RegrabarTag.md)
-
-Lógica de interacción para RegrabarTag.xaml
-
-**Delegates**
-
- [MigrarRegistros.FormManualSubmit](HavanaTablet.MigrarRegistros.FormManualSubmit.md)
-
-Delegado que define el evento de enviar el formulario de escritura manual de datos en un tag.
-
- [MigrarRegistros.FormSubmit](HavanaTablet.MigrarRegistros.FormSubmit.md)
-
-Delegado que define el evento de enviar el formulario de migración de datos.
-
-
 
 ## <a id="HavanaTablet_Configuracion"></a> Class Configuracion
 
@@ -4856,33 +4808,3 @@ public class RegrabarTag : Window, IAnimatable, IFrameworkInputElement, IInputEl
 [FrameworkElement.Margin](https://learn.microsoft.com/dotnet/api/system.windows.frameworkelement.margin), 
 [FrameworkElement.HorizontalAlignment](https://learn.microsoft.com/dotnet/api/system.windows.frameworkelement.horizontalalignment), 
 [FrameworkElement.VerticalAlignment](https://learn.microsoft.com/dotnet/api/system.windo
-
-
-
-
-# <a id="ModalesApp"></a> Namespace ModalesApp
-
-### Classes
-
- [DatosTransponder](ModalesApp.DatosTransponder.md)
-
-Interfaz de usuario para gestionar los datos de transponder, incluyendo la migración de datos históricos y la inserción manual de datos.
-
- [HistorialBarrica](ModalesApp.HistorialBarrica.md)
-
-Control de usuario que muestra el historial de una barrica.
-
- [SustitucionTag](ModalesApp.SustitucionTag.md)
-
-UserControl para gestionar la sustitución de tags RFID.
-
-### Delegates
-
- [DatosTransponder.FormManualSubmit](ModalesApp.DatosTransponder.FormManualSubmit.md)
-
-Delegado para el evento de envío manual de datos de transponder.
-
- [DatosTransponder.FormSubmit](ModalesApp.DatosTransponder.FormSubmit.md)
-
-Delegado para el evento de envío de datos de histórico.
-
