@@ -731,7 +731,7 @@ public void StartConsola()
 
 
 
-# <a id="LectorFEIG_DuplicatedTagException"></a> Class DuplicatedTagException
+## <a id="LectorFEIG_DuplicatedTagException"></a> Class DuplicatedTagException
 
 Namespace: [LectorFEIG](LectorFEIG.md)  
 Assembly: LectorFEIGCOM.dll  
@@ -822,7 +822,7 @@ El mensaje que describe el error.
 La excepción que es la causa de la excepción actual, o una referencia nula si no se especifica ninguna excepción internal.
 
 
-# <a id="LectorFEIG_EmptyDataTagException"></a> Class EmptyDataTagException
+## <a id="LectorFEIG_EmptyDataTagException"></a> Class EmptyDataTagException
 
 Namespace: [LectorFEIG](LectorFEIG.md)  
 Assembly: LectorFEIGCOM.dll  
@@ -913,7 +913,7 @@ El mensaje que describe el error.
 La excepción que es la causa de la excepción actual, o una referencia nula si no se especifica ninguna excepción internal.
 
 
-# <a id="LectorFEIG_ErrorConnectingException"></a> Class ErrorConnectingException
+## <a id="LectorFEIG_ErrorConnectingException"></a> Class ErrorConnectingException
 
 Namespace: [LectorFEIG](LectorFEIG.md)  
 Assembly: LectorFEIGCOM.dll  
@@ -1004,7 +1004,7 @@ El mensaje que describe el error.
 La excepción que es la causa de la excepción actual, o una referencia nula si no se especifica ninguna excepción internal.
 
 
-# <a id="LectorFEIG_ErrorWritingTagException"></a> Class ErrorWritingTagException
+## <a id="LectorFEIG_ErrorWritingTagException"></a> Class ErrorWritingTagException
 
 Namespace: [LectorFEIG](LectorFEIG.md)  
 Assembly: LectorFEIGCOM.dll  
