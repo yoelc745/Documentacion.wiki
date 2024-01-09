@@ -679,9 +679,9 @@ public class Consola : UserControl, IAnimatable, IFrameworkInputElement, IInputE
 [object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone)
 </details>
 
-## Constructors
+**Constructors**
 
-### <a id="ControlConsola_Consola__ctor"></a> Consola\(\)
+**<a id="ControlConsola_Consola__ctor"></a> Consola\(\)**
 
 Constructor de la consola.
 
@@ -691,7 +691,7 @@ public Consola()
 
 ## Methods
 
-### <a id="ControlConsola_Consola_AddLogMessage_System_String_"></a> AddLogMessage\(string\)
+**<a id="ControlConsola_Consola_AddLogMessage_System_String_"></a> AddLogMessage\(string\)**
 
 Añade un nuevo mensaje al pool para mostrar.
 
