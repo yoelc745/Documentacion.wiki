@@ -4344,7 +4344,7 @@ public class NuevaZona : Window, IAnimatable, IFrameworkInputElement, IInputElem
 
 **Constructors**
 
-### <a id="HavanaApp_NuevaZona__ctor"></a> NuevaZona\(\)
+***<a id="HavanaApp_NuevaZona__ctor"></a> NuevaZona\(\)***
 
 Constructor de la clase NuevaZona.
 
