@@ -3241,3 +3241,386 @@ La excepción que es la causa de la excepción actual, o una referencia nula si 
 
 
 
+# <a id="LectorINI"></a> Namespace LectorINI
+
+**Classes**
+
+ [INIFileNotFound](LectorINI.INIFileNotFound.md)
+
+Excepción producida cuando no se encuentra el archivo especificado.
+
+ [InvalidFileException](LectorINI.InvalidFileException.md)
+
+Excepción producida cuando el tipo de archivo no es válido.
+
+ [ParameterNotFound](LectorINI.ParameterNotFound.md)
+
+Excepción producida cuando no se encuentra el parámetro en el archivo de configuración.
+
+ [Reader](LectorINI.Reader.md)
+
+Clase que alberga el lector de archivos de configuración.
+
+
+
+# <a id="LectorINI_INIFileNotFound"></a> Class INIFileNotFound
+
+Namespace: [LectorINI](LectorINI.md)  
+Assembly: LectorINI.dll  
+
+Excepción producida cuando no se encuentra el archivo especificado.
+
+```csharp
+public class INIFileNotFound : Exception, ISerializable, _Exception
+```
+
+**Inheritance**
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[Exception](https://learn.microsoft.com/dotnet/api/system.exception) ← 
+[INIFileNotFound](LectorINI.INIFileNotFound.md)
+
+**Implements**
+
+[ISerializable](https://learn.microsoft.com/dotnet/api/system.runtime.serialization.iserializable), 
+[\_Exception](https://learn.microsoft.com/dotnet/api/system.runtime.interopservices.\_exception)
+
+<details>
+
+<summary> Inherited Members </summary>
+
+[Exception.GetBaseException\(\)](https://learn.microsoft.com/dotnet/api/system.exception.getbaseexception), 
+[Exception.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.exception.tostring), 
+[Exception.GetObjectData\(SerializationInfo, StreamingContext\)](https://learn.microsoft.com/dotnet/api/system.exception.getobjectdata), 
+[Exception.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.exception.gettype), 
+[Exception.Message](https://learn.microsoft.com/dotnet/api/system.exception.message), 
+[Exception.Data](https://learn.microsoft.com/dotnet/api/system.exception.data), 
+[Exception.InnerException](https://learn.microsoft.com/dotnet/api/system.exception.innerexception), 
+[Exception.TargetSite](https://learn.microsoft.com/dotnet/api/system.exception.targetsite), 
+[Exception.StackTrace](https://learn.microsoft.com/dotnet/api/system.exception.stacktrace), 
+[Exception.HelpLink](https://learn.microsoft.com/dotnet/api/system.exception.helplink), 
+[Exception.Source](https://learn.microsoft.com/dotnet/api/system.exception.source), 
+[Exception.HResult](https://learn.microsoft.com/dotnet/api/system.exception.hresult), 
+[Exception.SerializeObjectState](https://learn.microsoft.com/dotnet/api/system.exception.serializeobjectstate), 
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
+[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
+[object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone)
+</details>
+
+**Constructors**
+
+***<a id="LectorINI_INIFileNotFound__ctor"></a> INIFileNotFound\(\)***
+
+```csharp
+public INIFileNotFound()
+```
+
+***<a id="LectorINI_INIFileNotFound__ctor_System_String_"></a> INIFileNotFound\(string\)***
+
+```csharp
+public INIFileNotFound(string message)
+```
+
+**Parameters**
+
+`message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+***<a id="LectorINI_INIFileNotFound__ctor_System_String_System_Exception_"></a> INIFileNotFound\(string, Exception\)***
+
+```csharp
+public INIFileNotFound(string message, Exception inner)
+```
+
+**Parameters**
+
+`message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+`inner` [Exception](https://learn.microsoft.com/dotnet/api/system.exception)
+
+
+
+## <a id="LectorINI_InvalidFileException"></a> Class InvalidFileException
+
+Namespace: [LectorINI](LectorINI.md)  
+Assembly: LectorINI.dll  
+
+Excepción producida cuando el tipo de archivo no es válido.
+
+```csharp
+public class InvalidFileException : Exception, ISerializable, _Exception
+```
+
+**Inheritance**
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[Exception](https://learn.microsoft.com/dotnet/api/system.exception) ← 
+[InvalidFileException](LectorINI.InvalidFileException.md)
+
+**Implements**
+
+[ISerializable](https://learn.microsoft.com/dotnet/api/system.runtime.serialization.iserializable), 
+[\_Exception](https://learn.microsoft.com/dotnet/api/system.runtime.interopservices.\_exception)
+
+<details>
+
+<summary> Inherited Members </summary>
+
+[Exception.GetBaseException\(\)](https://learn.microsoft.com/dotnet/api/system.exception.getbaseexception), 
+[Exception.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.exception.tostring), 
+[Exception.GetObjectData\(SerializationInfo, StreamingContext\)](https://learn.microsoft.com/dotnet/api/system.exception.getobjectdata), 
+[Exception.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.exception.gettype), 
+[Exception.Message](https://learn.microsoft.com/dotnet/api/system.exception.message), 
+[Exception.Data](https://learn.microsoft.com/dotnet/api/system.exception.data), 
+[Exception.InnerException](https://learn.microsoft.com/dotnet/api/system.exception.innerexception), 
+[Exception.TargetSite](https://learn.microsoft.com/dotnet/api/system.exception.targetsite), 
+[Exception.StackTrace](https://learn.microsoft.com/dotnet/api/system.exception.stacktrace), 
+[Exception.HelpLink](https://learn.microsoft.com/dotnet/api/system.exception.helplink), 
+[Exception.Source](https://learn.microsoft.com/dotnet/api/system.exception.source), 
+[Exception.HResult](https://learn.microsoft.com/dotnet/api/system.exception.hresult), 
+[Exception.SerializeObjectState](https://learn.microsoft.com/dotnet/api/system.exception.serializeobjectstate), 
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
+[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
+[object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone)
+</details>
+
+**Constructors**
+
+***<a id="LectorINI_InvalidFileException__ctor"></a> InvalidFileException\(\)***
+
+```csharp
+public InvalidFileException()
+```
+
+***<a id="LectorINI_InvalidFileException__ctor_System_String_"></a> InvalidFileException\(string\)***
+
+```csharp
+public InvalidFileException(string message)
+```
+
+**Parameters**
+
+`message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+***<a id="LectorINI_InvalidFileException__ctor_System_String_System_Exception_"></a> InvalidFileException\(string, Exception\)***
+
+```csharp
+public InvalidFileException(string message, Exception inner)
+```
+
+**Parameters**
+
+`message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+`inner` [Exception](https://learn.microsoft.com/dotnet/api/system.exception)
+
+
+
+## <a id="LectorINI_ParameterNotFound"></a> Class ParameterNotFound
+
+Namespace: [LectorINI](LectorINI.md)  
+Assembly: LectorINI.dll  
+
+Excepción producida cuando no se encuentra el parámetro en el archivo de configuración.
+
+```csharp
+public class ParameterNotFound : Exception, ISerializable, _Exception
+```
+
+**Inheritance**
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[Exception](https://learn.microsoft.com/dotnet/api/system.exception) ← 
+[ParameterNotFound](LectorINI.ParameterNotFound.md)
+
+**Implements**
+
+[ISerializable](https://learn.microsoft.com/dotnet/api/system.runtime.serialization.iserializable), 
+[\_Exception](https://learn.microsoft.com/dotnet/api/system.runtime.interopservices.\_exception)
+
+<details>
+
+<summary> Inherited Members </summary>
+
+[Exception.GetBaseException\(\)](https://learn.microsoft.com/dotnet/api/system.exception.getbaseexception), 
+[Exception.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.exception.tostring), 
+[Exception.GetObjectData\(SerializationInfo, StreamingContext\)](https://learn.microsoft.com/dotnet/api/system.exception.getobjectdata), 
+[Exception.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.exception.gettype), 
+[Exception.Message](https://learn.microsoft.com/dotnet/api/system.exception.message), 
+[Exception.Data](https://learn.microsoft.com/dotnet/api/system.exception.data), 
+[Exception.InnerException](https://learn.microsoft.com/dotnet/api/system.exception.innerexception), 
+[Exception.TargetSite](https://learn.microsoft.com/dotnet/api/system.exception.targetsite), 
+[Exception.StackTrace](https://learn.microsoft.com/dotnet/api/system.exception.stacktrace), 
+[Exception.HelpLink](https://learn.microsoft.com/dotnet/api/system.exception.helplink), 
+[Exception.Source](https://learn.microsoft.com/dotnet/api/system.exception.source), 
+[Exception.HResult](https://learn.microsoft.com/dotnet/api/system.exception.hresult), 
+[Exception.SerializeObjectState](https://learn.microsoft.com/dotnet/api/system.exception.serializeobjectstate), 
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
+[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
+[object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone)
+</details>
+
+**Constructors**
+
+***<a id="LectorINI_ParameterNotFound__ctor"></a> ParameterNotFound\(\)***
+
+```csharp
+public ParameterNotFound()
+```
+
+***<a id="LectorINI_ParameterNotFound__ctor_System_String_"></a> ParameterNotFound\(string\)***
+
+```csharp
+public ParameterNotFound(string message)
+```
+
+**Parameters**
+
+`message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+***<a id="LectorINI_ParameterNotFound__ctor_System_String_System_Exception_"></a> ParameterNotFound\(string, Exception\)***
+
+```csharp
+public ParameterNotFound(string message, Exception inner)
+```
+
+**Parameters**
+
+`message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+`inner` [Exception](https://learn.microsoft.com/dotnet/api/system.exception)
+
+
+
+## <a id="LectorINI_Reader"></a> Class Reader
+
+Namespace: [LectorINI](LectorINI.md)  
+Assembly: LectorINI.dll  
+
+Clase que alberga el lector de archivos de configuración.
+
+```csharp
+public class Reader
+```
+
+**Inheritance**
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[Reader](LectorINI.Reader.md)
+
+<details>
+
+<summary> Inherited Members </summary>
+
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
+[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype), 
+[object.MemberwiseClone\(\)](https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone)
+</details>
+
+**Constructors**
+
+***<a id="LectorINI_Reader__ctor_System_String_"></a> Reader\(string\)***
+
+Crea el lector de configuración del archivo especificado.
+
+```csharp
+public Reader(string FilePath)
+```
+
+**Parameters**
+
+`FilePath` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+Ruta al archivo de configuración.
+
+**Exceptions**
+
+ [INIFileNotFound](LectorINI.INIFileNotFound.md)
+
+ [InvalidFileException](LectorINI.InvalidFileException.md)
+
+**Fields**
+
+***<a id="LectorINI_Reader_DiccionarioValores"></a> DiccionarioValores***
+
+Array que alberga las líneas del archivo de configuración.
+
+```csharp
+public List<(string Key, string Value)> DiccionarioValores
+```
+
+**Field Value**
+
+ [List](https://learn.microsoft.com/dotnet/api/system.collections.generic.list\-1)<\([string](https://learn.microsoft.com/dotnet/api/system.string) [Key](https://learn.microsoft.com/dotnet/api/system.valuetuple\-system.string,system.string\-.key), [string](https://learn.microsoft.com/dotnet/api/system.string) [Value](https://learn.microsoft.com/dotnet/api/system.valuetuple\-system.string,system.string\-.value)\)\>
+
+**Methods**
+
+***<a id="LectorINI_Reader_ConvertFileToDictionary"></a> ConvertFileToDictionary\(\)***
+
+Convierte un archivo en un diccionario de pares clave-valor.
+
+```csharp
+public Dictionary<string, string> ConvertFileToDictionary()
+```
+
+**Returns**
+
+ [Dictionary](https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary\-2)<[string](https://learn.microsoft.com/dotnet/api/system.string), [string](https://learn.microsoft.com/dotnet/api/system.string)\>
+
+Un diccionario con claves de tipo string y valores de tipo string.
+
+***<a id="LectorINI_Reader_GetParameter_System_String_"></a> GetParameter\(string\)***
+
+Obtiene el parámetro especificado del archivo de configuración.
+
+```csharp
+public string GetParameter(string Parameter)
+```
+
+**Parameters**
+
+`Parameter` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+Parámetro a buscar.
+
+**Returns**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+**Exceptions**
+
+ [ParameterNotFound](LectorINI.ParameterNotFound.md)
+
+***<a id="LectorINI_Reader_WriteParameter_System_String_System_String_"></a> WriteParameter\(string, string\)***
+
+Escribe el parámetro especificado en el archivo de configuración.
+
+```csharp
+public void WriteParameter(string Parameter, string Value)
+```
+
+**Parameters**
+
+`Parameter` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+Parámetro a escribir
+
+`Value` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+Valor a escribir
+
