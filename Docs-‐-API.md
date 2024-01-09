@@ -1,6 +1,6 @@
 # <a id="ControlConsola"></a> Namespace ControlConsola
 
-### Classes
+**Classes**
 
  [Consola](ControlConsola.Consola.md)
 
