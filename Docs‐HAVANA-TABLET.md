@@ -69,7 +69,7 @@ public class Configuracion : INotifyPropertyChanged
 
 [INotifyPropertyChanged](https://learn.microsoft.com/dotnet/api/system.componentmodel.inotifypropertychanged)
 
-<details open>
+<details>
   
 <summary>Inherited Members</summary>
 
@@ -178,7 +178,7 @@ public class ConfiguracionSQL
 [object](https://learn.microsoft.com/dotnet/api/system.object) ← 
 [ConfiguracionSQL](HavanaTablet.ConfiguracionSQL.md)
 
-<details open>
+<details>
   
 <summary>Inherited Members</summary>
 
@@ -5498,4 +5498,3 @@ public event DatosTransponder.FormSubmit OnFormSubmit
 **Event Type**
 
  [DatosTransponder](ModalesApp.DatosTransponder.md).[FormSubmit](ModalesApp.DatosTransponder.FormSubmit.md)
-
