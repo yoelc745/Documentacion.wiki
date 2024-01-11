@@ -156,8 +156,6 @@ public static class ArrayExtensions
 [object](https://learn.microsoft.com/dotnet/api/system.object) ← 
 [ArrayExtensions](HavanaApp.ArrayExtensions.md)
 
-<details>
-
 
 **Methods**
 
