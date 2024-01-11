@@ -15,3 +15,10 @@ La documentación está organizada de manera que cada proyecto reciba una atenci
 Esta documentación está dirigida a los ingenieros de software, desarrolladores, y otros profesionales involucrados en el mantenimiento, la actualización y la comprensión técnica de los sistemas mencionados.
 
 A lo largo de este documento, se proporcionará información detallada sobre el diseño, la implementación, y las consideraciones técnicas relacionadas con los proyectos de llenado y vaciado, con el fin de garantizar su correcta comprensión y uso efectivo
+
+------------------------------------------------------------------------------------------------
+
+
+
+
+Copyright © 2024 Llenado vaciado - Havana Club International | Desarrollado por Avangenio ®
