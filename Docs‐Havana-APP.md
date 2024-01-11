@@ -3296,7 +3296,7 @@ public bool Status { get; set; }
 
  [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
 
-## Methods
+**Methods**
 
 ***<a id="SMTPClient_Client_AttachFile_System_String_"></a> AttachFile\(string\)***
 
@@ -3993,7 +3993,7 @@ public class RegistroBarrica
 
 </Details><br>
 
-## Properties
+**Properties**
 
 ***<a id="Zonas_RegistroBarrica_Diferencia_Volumen"></a> Diferencia\_Volumen***
 
@@ -5366,7 +5366,7 @@ Obtiene el valor de un parámetro de configuración adicional a partir de una cl
 public string GetValueFromAdditionalConfigFile(string SearchKey)
 ```
 
-#### Parameters
+**Parameters**
 
 `SearchKey` [string](https://learn.microsoft.com/dotnet/api/system.string)
 
@@ -6054,7 +6054,7 @@ Inicializa una nueva instancia de la clase ZonaEntrada.
 public ZonaEntrada()
 ```
 
-## Fields
+**Fields**
 
 ***<a id="Zonas_ZonaEntrada_AntenaConectada"></a> AntenaConectada***
 
@@ -6154,7 +6154,7 @@ public int ContadorCiclos { get; set; }
 
  [int](https://learn.microsoft.com/dotnet/api/system.int32)
 
-### <a id="Zonas_ZonaEntrada_ExisteRegistroAnterior"></a> ExisteRegistroAnterior
+***<a id="Zonas_ZonaEntrada_ExisteRegistroAnterior"></a> ExisteRegistroAnterior***
 
 Obtiene o establece un valor que indica si existe un registro anterior.
 
