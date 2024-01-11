@@ -6872,3 +6872,533 @@ Método que inicia la zona y sus componentes si está activa.
 ```csharp
 public void StartZona()
 ```
+
+
+## <a id="Zonas_ZonaTransfer_LecturaRfidIncorrectaException"></a> Class ZonaTransfer.LecturaRfidIncorrectaException
+
+Namespace: [Zonas](Zonas.md)  
+Assembly: Zonas.dll  
+
+Clase de excepción para la lectura incorrecta de RFID.
+
+```csharp
+public class ZonaTransfer.LecturaRfidIncorrectaException : Exception, ISerializable, _Exception
+```
+
+<Details>
+<Summary><strong>Inheritance</strong></Summary>
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[Exception](https://learn.microsoft.com/dotnet/api/system.exception) ← 
+[ZonaTransfer.LecturaRfidIncorrectaException](Zonas.ZonaTransfer.LecturaRfidIncorrectaException.md)
+
+</Details><br>
+
+<Details>
+<Summary><strong>Implements</strong></Summary>
+
+[ISerializable](https://learn.microsoft.com/dotnet/api/system.runtime.serialization.iserializable), 
+[\_Exception](https://learn.microsoft.com/dotnet/api/system.runtime.interopservices.\_exception)
+
+</Details><br>
+
+
+**Constructors**
+
+***<a id="Zonas_ZonaTransfer_LecturaRfidIncorrectaException__ctor_System_String_"></a> LecturaRfidIncorrectaException\(string\)***
+
+Constructor de la clase LecturaRfidIncorrectaException.
+
+```csharp
+public LecturaRfidIncorrectaException(string Message)
+```
+
+**Parameters**
+
+`Message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+Mensaje de la excepción.
+
+
+## <a id="Zonas_ZonaTransfer_ReseteoZonaException"></a> Class ZonaTransfer.ReseteoZonaException
+
+Namespace: [Zonas](Zonas.md)  
+Assembly: Zonas.dll  
+
+Clase de excepción para el reseteo de zona.
+
+```csharp
+public class ZonaTransfer.ReseteoZonaException : Exception, ISerializable, _Exception
+```
+
+<Details>
+<Summary><strong>Inheritance</strong></Summary>
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[Exception](https://learn.microsoft.com/dotnet/api/system.exception) ← 
+[ZonaTransfer.ReseteoZonaException](Zonas.ZonaTransfer.ReseteoZonaException.md)
+
+</Details><br>
+
+<Details>
+<Summary><strong>Implements</strong></Summary>
+
+[ISerializable](https://learn.microsoft.com/dotnet/api/system.runtime.serialization.iserializable), 
+[\_Exception](https://learn.microsoft.com/dotnet/api/system.runtime.interopservices.\_exception)
+
+</Details><br>
+
+**Constructors**
+
+***<a id="Zonas_ZonaTransfer_ReseteoZonaException__ctor_System_String_"></a> ReseteoZonaException\(string\)***
+
+Constructor de la clase ReseteoZonaException.
+
+```csharp
+public ReseteoZonaException(string Message)
+```
+
+**Parameters**
+
+`Message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+Mensaje de la excepción.
+
+
+
+
+## <a id="Zonas_ZonaTransfer"></a> Class ZonaTransfer
+
+Namespace: [Zonas](Zonas.md)  
+Assembly: Zonas.dll  
+
+Lógica de interacción para ZonaTransfer.xaml
+
+```csharp
+public class ZonaTransfer : UserControl, IAnimatable, IFrameworkInputElement, IInputElement, ISupportInitialize, IQueryAmbient, IAddChild
+```
+
+<Details>
+<Summary><strong>Inheritance</strong></Summary>
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[DispatcherObject](https://learn.microsoft.com/dotnet/api/system.windows.threading.dispatcherobject) ← 
+[DependencyObject](https://learn.microsoft.com/dotnet/api/system.windows.dependencyobject) ← 
+[Visual](https://learn.microsoft.com/dotnet/api/system.windows.media.visual) ← 
+[UIElement](https://learn.microsoft.com/dotnet/api/system.windows.uielement) ← 
+[FrameworkElement](https://learn.microsoft.com/dotnet/api/system.windows.frameworkelement) ← 
+[Control](https://learn.microsoft.com/dotnet/api/system.windows.controls.control) ← 
+[ContentControl](https://learn.microsoft.com/dotnet/api/system.windows.controls.contentcontrol) ← 
+[UserControl](https://learn.microsoft.com/dotnet/api/system.windows.controls.usercontrol) ← 
+[ZonaTransfer](Zonas.ZonaTransfer.md)
+
+</Details><br>
+
+<Details>
+<Summary><strong>Implements</strong></Summary>
+
+[IAnimatable](https://learn.microsoft.com/dotnet/api/system.windows.media.animation.ianimatable), 
+[IFrameworkInputElement](https://learn.microsoft.com/dotnet/api/system.windows.iframeworkinputelement), 
+[IInputElement](https://learn.microsoft.com/dotnet/api/system.windows.iinputelement), 
+[ISupportInitialize](https://learn.microsoft.com/dotnet/api/system.componentmodel.isupportinitialize), 
+[IQueryAmbient](https://learn.microsoft.com/dotnet/api/system.windows.markup.iqueryambient), 
+[IAddChild](https://learn.microsoft.com/dotnet/api/system.windows.markup.iaddchild)
+
+</Details><br>
+
+**Constructors**
+
+***<a id="Zonas_ZonaTransfer__ctor"></a> ZonaTransfer\(\)***
+
+Constructor de la clase ZonaTransfer.
+
+```csharp
+public ZonaTransfer()
+```
+
+**Fields**
+
+***<a id="Zonas_ZonaTransfer_AntenaConectada"></a> AntenaConectada***
+
+Indica si la antena está conectada.
+
+```csharp
+public bool AntenaConectada
+```
+
+**Field Value**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+***<a id="Zonas_ZonaTransfer_BasculaConectada"></a> BasculaConectada***
+
+Indica si la báscula está conectada.
+
+```csharp
+public bool BasculaConectada
+```
+
+**Field Value**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+***<a id="Zonas_ZonaTransfer_IsWorkingThreadAntena"></a> IsWorkingThreadAntena***
+
+Indica si el hilo para la antena está trabajando.
+
+```csharp
+public bool IsWorkingThreadAntena
+```
+
+**Field Value**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+***<a id="Zonas_ZonaTransfer_IsWorkingThreadEstadoZona"></a> IsWorkingThreadEstadoZona***
+
+Indica si el hilo para el estado de la zona está trabajando.
+
+```csharp
+public bool IsWorkingThreadEstadoZona
+```
+
+**Field Value**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+***<a id="Zonas_ZonaTransfer_IsWorkingThreadVariablesPlc"></a> IsWorkingThreadVariablesPlc***
+
+Indica si el hilo para las variables del PLC está trabajando.
+
+```csharp
+public bool IsWorkingThreadVariablesPlc
+```
+
+**Field Value**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+***<a id="Zonas_ZonaTransfer_PlcConectado"></a> PlcConectado***
+
+Indica si el PLC está conectado.
+
+```csharp
+public bool PlcConectado
+```
+
+**Field Value**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+**Properties**
+
+***<a id="Zonas_ZonaTransfer_AnomaliaSalida"></a> AnomaliaSalida***
+
+Indica si hay una anomalía de salida.
+
+```csharp
+public bool AnomaliaSalida { get; set; }
+```
+
+**Property Value**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+***<a id="Zonas_ZonaTransfer_ContadorCiclos"></a> ContadorCiclos***
+
+Contador de ciclos.
+
+```csharp
+public int ContadorCiclos { get; set; }
+```
+
+**Property Value**
+
+ [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+***<a id="Zonas_ZonaTransfer_ContenidoArchivoTag"></a> ContenidoArchivoTag***
+
+Almacena el contenido del archivo de transferencia.
+
+```csharp
+public Dictionary<string, string> ContenidoArchivoTag { get; set; }
+```
+
+**Property Value**
+
+ [Dictionary](https://learn.microsoft.com/dotnet/api/system.collections.generic.dictionary\-2)<[string](https://learn.microsoft.com/dotnet/api/system.string), [string](https://learn.microsoft.com/dotnet/api/system.string)\>
+
+***<a id="Zonas_ZonaTransfer_ExisteRegistroAnterior"></a> ExisteRegistroAnterior***
+
+Indica si existe un registro anterior.
+
+```csharp
+public bool ExisteRegistroAnterior { get; set; }
+```
+
+**Property Value**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+***<a id="Zonas_ZonaTransfer_HayArchivoTag"></a> HayArchivoTag***
+
+Indica si hay un archivo de transferencia disponible.
+
+```csharp
+public bool HayArchivoTag { get; set; }
+```
+
+**Property Value**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+***<a id="Zonas_ZonaTransfer_HayPaletEnFinal"></a> HayPaletEnFinal***
+
+Indica si hay un palet en la posición final.
+
+```csharp
+public bool HayPaletEnFinal { get; set; }
+```
+
+**Property Value**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+**<a id="Zonas_ZonaTransfer_IdZona"></a> IdZona**
+
+Identificador de la zona.
+
+```csharp
+public int IdZona { get; set; }
+```
+
+**Property Value**
+
+ [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+***<a id="Zonas_ZonaTransfer_PesajeCompletado"></a> PesajeCompletado***
+
+Indica si el pesaje se ha completado.
+
+```csharp
+public bool PesajeCompletado { get; set; }
+```
+
+**Property Value**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+***<a id="Zonas_ZonaTransfer_PresenciaSalida"></a> PresenciaSalida***
+
+Indica la presencia de salida.
+
+```csharp
+public bool PresenciaSalida { get; set; }
+```
+
+**Property Value**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+***<a id="Zonas_ZonaTransfer_TransferActivo"></a> TransferActivo***
+
+Indica si el proceso de transferencia está activo.
+
+```csharp
+public bool TransferActivo { get; set; }
+```
+
+**Property Value**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+***<a id="Zonas_ZonaTransfer_TransponderEnviado"></a> TransponderEnviado***
+
+Indica si el transpondedor ha sido enviado.
+
+```csharp
+public bool TransponderEnviado { get; set; }
+```
+
+**Property Value**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+**Methods**
+
+***<a id="Zonas_ZonaTransfer_AsociarPartesZona_SQLHandler_ParteTrabajo_SQLHandler_ParteTrabajo_"></a> AsociarPartesZona\(ParteTrabajo, ParteTrabajo\)***
+
+Asocia las partes de trabajo a la zona.
+
+```csharp
+public void AsociarPartesZona(ParteTrabajo ParteLlenado, ParteTrabajo ParteVaciado)
+```
+
+**Parameters**
+
+`ParteLlenado` ParteTrabajo
+
+El parte de trabajo del llenado.
+
+`ParteVaciado` ParteTrabajo
+
+El parte de trabajo del vaciado.
+
+***<a id="Zonas_ZonaTransfer_AsociarPlc_PLCs_PLCLegacy_"></a> AsociarPlc\(PLCLegacy\)***
+
+Función que asocia el Plc a la zona e inicia el modo buffer.
+
+```csharp
+public void AsociarPlc(PLCLegacy PlcAsociado)
+```
+
+**Parameters**
+
+`PlcAsociado` PLCLegacy
+
+***<a id="Zonas_ZonaTransfer_CargarConfiguracionZona_System_Int32_SQLHandler_ConectorSQL_"></a> CargarConfiguracionZona\(int, ConectorSQL\)***
+
+Carga la configuración de la zona.
+
+```csharp
+public void CargarConfiguracionZona(int IdZona, ConectorSQL dbconn)
+```
+
+**Parameters**
+
+`IdZona` [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+El identificador de la zona.
+
+`dbconn` ConectorSQL
+
+La conexión a la base de datos.
+
+***<a id="Zonas_ZonaTransfer_ConectarAntena"></a> ConectarAntena\(\)***
+
+Conecta la antena.
+
+```csharp
+public void ConectarAntena()
+```
+
+***<a id="Zonas_ZonaTransfer_ConectarBascula"></a> ConectarBascula\(\)***
+
+Conecta la báscula.
+
+```csharp
+public void ConectarBascula()
+```
+
+***<a id="Zonas_ZonaTransfer_DesconectarBascula"></a> DesconectarBascula\(\)***
+
+Desconecta la báscula.
+
+```csharp
+public void DesconectarBascula()
+```
+
+***<a id="Zonas_ZonaTransfer_EsperarTagValido"></a> EsperarTagValido\(\)***
+
+Espera a que se reconozca un transpondedor válido.
+
+```csharp
+public Task EsperarTagValido()
+```
+
+**Returns**
+
+ [Task](https://learn.microsoft.com/dotnet/api/system.threading.tasks.task)
+
+Una tarea que se completa cuando se reconoce un transpondedor válido.
+
+***<a id="Zonas_ZonaTransfer_HandleTransponderReconocido_System_Object_System_Collections_Generic_HashSet_System_String__"></a> HandleTransponderReconocido\(object, HashSet<string\>\)***
+
+Maneja el reconocimiento del transpondedor.
+
+```csharp
+public void HandleTransponderReconocido(object sender, HashSet<string> Transponders)
+```
+
+**Parameters**
+
+`sender` [object](https://learn.microsoft.com/dotnet/api/system.object)
+
+El objeto que desencadena el evento.
+
+`Transponders` [HashSet](https://learn.microsoft.com/dotnet/api/system.collections.generic.hashset\-1)<[string](https://learn.microsoft.com/dotnet/api/system.string)\>
+
+El conjunto de transpondedores reconocidos.
+
+***<a id="Zonas_ZonaTransfer_IniciarHilosPlc"></a> IniciarHilosPlc\(\)***
+
+Inicia los hilos del PLC.
+
+```csharp
+public void IniciarHilosPlc()
+```
+
+***<a id="Zonas_ZonaTransfer_LeerPesoBascula_System_Object_System_Int32_"></a> LeerPesoBascula\(object, int\)***
+
+Lee el peso de la báscula.
+
+```csharp
+public void LeerPesoBascula(object sender, int Peso)
+```
+
+**Parameters**
+
+`sender` [object](https://learn.microsoft.com/dotnet/api/system.object)
+
+El objeto que desencadena el evento.
+
+`Peso` [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+El peso leído.
+
+***<a id="Zonas_ZonaTransfer_LeerPesoEstableBascula_System_Object_System_Int32_"></a> LeerPesoEstableBascula\(object, int\)***
+
+Lee el peso estable de la báscula.
+
+```csharp
+public void LeerPesoEstableBascula(object sender, int Peso)
+```
+
+**Parameters**
+
+`sender` [object](https://learn.microsoft.com/dotnet/api/system.object)
+
+El objeto que desencadena el evento.
+
+`Peso` [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+El peso leído.
+
+***<a id="Zonas_ZonaTransfer_ProcesarVariablePlc_PLCs_EstructurasPLC_DatosPLC_"></a> ProcesarVariablePlc\(DatosPLC\)***
+
+Procesa la variable del PLC.
+
+```csharp
+public void ProcesarVariablePlc(EstructurasPLC.DatosPLC Data)
+```
+**Parameters**
+
+`Data` EstructurasPLC.DatosPLC
+
+Los datos del PLC.
+
+***<a id="Zonas_ZonaTransfer_StartHiloBascula"></a> StartHiloBascula\(\)***
+
+Inicia el hilo de la báscula.
+
+```csharp
+public void StartHiloBascula()
+```
+
+***<a id="Zonas_ZonaTransfer_StartZona"></a> StartZona\(\)***
+
+Método que inicia la zona y sus componentes si está activa.
+
+```csharp
+public void StartZona()
+```
