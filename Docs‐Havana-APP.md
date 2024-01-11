@@ -2321,3 +2321,586 @@ Constructor de la ventana de trazabilidad, inicializa componentes y establece el
 ```csharp
 public Trazabilidad()
 ```
+
+
+# <a id="LoginForm"></a> Namespace LoginForm
+
+**Classes**
+
+ [LoginForm](LoginForm.LoginForm.md)
+
+Control de usuario que representa un formulario de inicio de sesión con funcionalidades para obtener datos de usuario, mostrar errores y gestionar la visibilidad.
+
+
+## <a id="LoginForm_LoginForm"></a> Class LoginForm
+
+Namespace: [LoginForm](LoginForm.md)  
+Assembly: LoginForm.dll  
+
+Control de usuario que representa un formulario de inicio de sesión con funcionalidades para obtener datos de usuario, mostrar errores y gestionar la visibilidad.
+
+```csharp
+public class LoginForm : UserControl, IAnimatable, IFrameworkInputElement, IInputElement, ISupportInitialize, IQueryAmbient, IAddChild
+```
+
+<Details>
+<Summary><strong>Inheritance</strong></Summary>
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[DispatcherObject](https://learn.microsoft.com/dotnet/api/system.windows.threading.dispatcherobject) ← 
+[DependencyObject](https://learn.microsoft.com/dotnet/api/system.windows.dependencyobject) ← 
+[Visual](https://learn.microsoft.com/dotnet/api/system.windows.media.visual) ← 
+[UIElement](https://learn.microsoft.com/dotnet/api/system.windows.uielement) ← 
+[FrameworkElement](https://learn.microsoft.com/dotnet/api/system.windows.frameworkelement) ← 
+[Control](https://learn.microsoft.com/dotnet/api/system.windows.controls.control) ← 
+[ContentControl](https://learn.microsoft.com/dotnet/api/system.windows.controls.contentcontrol) ← 
+[UserControl](https://learn.microsoft.com/dotnet/api/system.windows.controls.usercontrol) ← 
+[LoginForm](LoginForm.LoginForm.md)
+
+</Details><br>
+
+**Remarks**
+
+Proporciona métodos para obtener el nombre de usuario y la contraseña, mostrar errores, ocultar y mostrar el formulario, así como para vincular un evento clic al botón de inicio de sesión.
+
+**Constructors**
+
+***<a id="LoginForm_LoginForm__ctor"></a> LoginForm\(\)***
+
+Constructor de la clase LoginForm.
+
+```csharp
+public LoginForm()
+```
+
+**Remarks**
+
+Inicializa una nueva instancia del formulario de inicio de sesión, estableciendo la fuente de la imagen del logotipo.
+
+**Fields**
+
+***<a id="LoginForm_LoginForm_LogoIconSourceProperty"></a> LogoIconSourceProperty***
+
+Propiedad de dependencia para la fuente de la imagen del ícono del logotipo.
+
+```csharp
+public static readonly DependencyProperty LogoIconSourceProperty
+```
+
+**Field Value**
+
+ [DependencyProperty](https://learn.microsoft.com/dotnet/api/system.windows.dependencyproperty)
+
+**Remarks**
+
+Define una propiedad de dependencia para la fuente de la imagen del ícono del logotipo en el formulario de inicio de sesión.
+
+**Properties**
+
+***<a id="LoginForm_LoginForm_LogoIconSource"></a> LogoIconSource***
+
+Fuente de la imagen del ícono del logotipo.
+
+```csharp
+public ImageSource LogoIconSource { get; set; }
+```
+
+**Property Value**
+
+ [ImageSource](https://learn.microsoft.com/dotnet/api/system.windows.media.imagesource)
+
+**Remarks**
+
+Propiedad que representa la fuente de la imagen del ícono del logotipo en el formulario de inicio de sesión.
+
+**Methods**
+
+***<a id="LoginForm_LoginForm_BindHandler_System_Windows_RoutedEventHandler_"></a> BindHandler\(RoutedEventHandler\)***
+
+Vincula un controlador de eventos al botón de inicio de sesión.
+
+```csharp
+public void BindHandler(RoutedEventHandler func)
+```
+
+**Parameters**
+
+`func` [RoutedEventHandler](https://learn.microsoft.com/dotnet/api/system.windows.routedeventhandler)
+
+Controlador de eventos a vincular.
+
+**Remarks**
+
+Método que establece un controlador de eventos para el clic del botón de inicio de sesión.
+
+***<a id="LoginForm_LoginForm_GetPassword"></a> GetPassword\(\)***
+
+Obtiene la contraseña ingresada en el formulario.
+
+```csharp
+public string GetPassword()
+```
+
+**Returns**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+La contraseña ingresada.
+
+**Remarks**
+
+Método que devuelve la contraseña escrita en el campo correspondiente del formulario de inicio de sesión.
+
+***<a id="LoginForm_LoginForm_GetUsername"></a> GetUsername\(\)***
+
+Obtiene el nombre de usuario ingresado en el formulario.
+
+```csharp
+public string GetUsername()
+```
+
+**Returns**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+El nombre de usuario ingresado.
+
+**Remarks**
+
+Método que devuelve el nombre de usuario escrito en el campo correspondiente del formulario de inicio de sesión.
+
+***<a id="LoginForm_LoginForm_Hide"></a> Hide\(\)***
+
+Oculta el formulario de inicio de sesión.
+
+```csharp
+public void Hide()
+```
+
+**Remarks**
+
+Método que establece la visibilidad del formulario como oculta.
+
+***<a id="LoginForm_LoginForm_Show"></a> Show\(\)***
+
+Muestra el formulario de inicio de sesión.
+
+```csharp
+public void Show()
+```
+
+**Remarks**
+
+Método que establece la visibilidad del formulario como visible.
+
+***<a id="LoginForm_LoginForm_ShowError_System_String_"></a> ShowError\(string\)***
+
+Muestra un mensaje de error en el formulario.
+
+```csharp
+public void ShowError(string str)
+```
+
+**Parameters**
+
+`str` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+Mensaje de error a mostrar.
+
+**Remarks**
+
+Método que establece el contenido del mensaje de error en el formulario de inicio de sesión.
+
+
+
+
+# <a id="PLCs"></a> Namespace PLCs
+
+**Classes**
+
+ [EstructurasPLC](PLCs.EstructurasPLC.md)
+
+Clase estática que contiene estructuras relacionadas con las operaciones del PLC.
+
+ [Logger](PLCs.Logger.md)
+
+Clase que proporciona funcionalidades para configurar y gestionar un sistema de registro.
+
+ [PLCLegacy.PLCData](PLCs.PLCLegacy.PLCData.md)
+
+Clase que alberga todas las variables del PLC.
+
+ [PLCLegacy](PLCs.PLCLegacy.md)
+
+Gestiona la comunicación con un PLC legado.
+
+**Structs**
+
+ [EstructurasPLC.DatosPLC](PLCs.EstructurasPLC.DatosPLC.md)
+
+Estructura que representa los datos del PLC.
+
+**Enums**
+
+ [PLCLegacy.TipoDato](PLCs.PLCLegacy.TipoDato.md)
+
+Tipo de dato aceptado por el PLC.
+
+ [EstructurasPLC.TipoOperacion](PLCs.EstructurasPLC.TipoOperacion.md)
+
+Enumeración que define los tipos de operación para el PLC.
+
+
+
+## <a id="PLCs_EstructurasPLC_DatosPLC"></a> Struct EstructurasPLC.DatosPLC
+
+Namespace: [PLCs](PLCs.md)  
+Assembly: PLC.dll  
+
+Estructura que representa los datos del PLC.
+
+```csharp
+public struct EstructurasPLC.DatosPLC
+```
+
+<Details>
+<Summary><strong>Implements</strong></Summary>
+
+[object.ToString\(\)](https://learn.microsoft.com/dotnet/api/system.object.tostring), 
+[object.Equals\(object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\)), 
+[object.Equals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.equals\#system\-object\-equals\(system\-object\-system\-object\)), 
+[object.ReferenceEquals\(object, object\)](https://learn.microsoft.com/dotnet/api/system.object.referenceequals), 
+[object.GetHashCode\(\)](https://learn.microsoft.com/dotnet/api/system.object.gethashcode), 
+[object.GetType\(\)](https://learn.microsoft.com/dotnet/api/system.object.gettype)
+</Details>
+
+
+**Remarks**
+
+Contiene propiedades para la zona, la dirección, el tipo de operación, el valor y la fecha asociados a los datos del PLC.
+
+**Properties**
+
+***<a id="PLCs_EstructurasPLC_DatosPLC_Address"></a> Address***
+
+Dirección asociada a los datos del PLC.
+
+```csharp
+public string Address { get; set; }
+```
+
+**Property Value**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+**Remarks**
+
+Propiedad que representa la dirección en la estructura de datos del PLC.
+
+***<a id="PLCs_EstructurasPLC_DatosPLC_Date"></a> Date***
+
+Fecha asociada a los datos del PLC.
+
+```csharp
+public string Date { get; set; }
+```
+
+**Property Value**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+**Remarks**
+
+Propiedad que representa la fecha en la estructura de datos del PLC.
+
+***<a id="PLCs_EstructurasPLC_DatosPLC_TipoOperacion"></a> TipoOperacion***
+
+Tipo de operación asociada a los datos del PLC.
+
+```csharp
+public EstructurasPLC.TipoOperacion TipoOperacion { get; set; }
+```
+
+**Property Value**
+
+ [EstructurasPLC](PLCs.EstructurasPLC.md).[TipoOperacion](PLCs.EstructurasPLC.TipoOperacion.md)
+
+**Remarks**
+
+Propiedad que representa el tipo de operación en la estructura de datos del PLC.
+
+***<a id="PLCs_EstructurasPLC_DatosPLC_Value"></a> Value***
+
+Valor asociado a los datos del PLC.
+
+```csharp
+public int Value { get; set; }
+```
+
+**Property Value**
+
+ [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+**Remarks**
+
+Propiedad que representa el valor en la estructura de datos del PLC.
+
+***<a id="PLCs_EstructurasPLC_DatosPLC_Zona"></a> Zona***
+
+Número de la zona asociada a los datos del PLC.
+
+```csharp
+public int Zona { get; set; }
+```
+
+**Property Value**
+
+ [int](https://learn.microsoft.com/dotnet/api/system.int32)
+
+**Remarks**
+
+Propiedad que representa el número de la zona en la estructura de datos del PLC.
+
+
+
+## <a id="PLCs_EstructurasPLC_TipoOperacion"></a> Enum EstructurasPLC.TipoOperacion
+
+Namespace: [PLCs](PLCs.md)  
+Assembly: PLC.dll  
+
+Enumeración que define los tipos de operación para el PLC.
+
+```csharp
+public enum EstructurasPLC.TipoOperacion
+```
+
+**Fields**
+
+`GET = 1` 
+
+`PUT = 0` 
+
+**Remarks**
+
+Define los tipos de operación como "PUT" y "GET" con valores numéricos asociados.
+
+
+
+## <a id="PLCs_EstructurasPLC"></a> Class EstructurasPLC
+
+Namespace: [PLCs](PLCs.md)  
+Assembly: PLC.dll  
+
+Clase estática que contiene estructuras relacionadas con las operaciones del PLC.
+
+```csharp
+public static class EstructurasPLC
+```
+
+<Details>
+<Summary><strong>Inheritance</strong></Summary>
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[EstructurasPLC](PLCs.EstructurasPLC.md)
+
+</Details><br>
+
+
+**Remarks**
+
+Define una enumeración para los tipos de operación y una estructura para los datos del PLC.
+
+
+
+## <a id="PLCs_Logger"></a> Class Logger
+
+Namespace: [PLCs](PLCs.md)  
+Assembly: PLC.dll  
+
+Clase que proporciona funcionalidades para configurar y gestionar un sistema de registro.
+
+```csharp
+public class Logger
+```
+
+<Details>
+<Summary><strong>Inheritance</strong></Summary>
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[Logger](PLCs.Logger.md)
+
+</Details><br>
+
+
+**Remarks**
+
+Permite agregar un dispositivo de registro, configurar opciones de trazado y archivo, y crear instancias de registro.
+
+**Constructors
+
+***<a id="PLCs_Logger__ctor"></a> Logger\(\)***
+
+Constructor de la clase Logger.
+
+```csharp
+public Logger()
+```
+
+**Remarks**
+
+Inicializa una nueva instancia del logger estableciendo el patrón de conversión al patrón predeterminado y activando las opciones del diseño.
+
+**Properties**
+
+***<a id="PLCs_Logger_DefaultLayout"></a> DefaultLayout***
+
+Diseño predeterminado utilizado para el registro.
+
+```csharp
+public PatternLayout DefaultLayout { get; }
+```
+
+**Property Value**
+
+ PatternLayout
+
+**Remarks**
+
+Propiedad que devuelve el diseño predeterminado utilizado en el registro de eventos.
+
+***<a id="PLCs_Logger_DefaultPattern"></a> DefaultPattern***
+
+Patrón predeterminado utilizado para el registro.
+
+```csharp
+public string DefaultPattern { get; }
+```
+
+**Property Value**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+#### Remarks
+
+Propiedad que devuelve el patrón predeterminado utilizado en el registro de eventos.
+
+**Methods**
+
+***<a id="PLCs_Logger_AddAppender_IAppender_"></a> AddAppender\(IAppender\)***
+
+Agrega un dispositivo de registro al sistema de registro.
+
+```csharp
+public void AddAppender(IAppender appender)
+```
+
+**Parameters**
+
+`appender` IAppender
+
+Dispositivo de registro a agregar.
+
+**Remarks**
+
+Método que agrega un dispositivo de registro al sistema de registro actual.
+
+***<a id="PLCs_Logger_Create"></a> Create\(\)***
+
+Crea una instancia de registro.
+
+```csharp
+public static ILog Create()
+```
+
+**Returns**
+
+ ILog
+
+Instancia de registro.
+
+**Remarks**
+
+Método estático que devuelve una instancia de registro con el nombre "PLC_Debug".
+
+
+## <a id="PLCs_PLCLegacy_PLCData"></a> Class PLCLegacy.PLCData
+
+Namespace: [PLCs](PLCs.md)  
+Assembly: PLC.dll  
+
+Clase que alberga todas las variables del PLC.
+
+```csharp
+public class PLCLegacy.PLCData
+```
+
+<Details>
+<Summary><strong>Inheritance</strong></Summary>
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[PLCLegacy.PLCData](PLCs.PLCLegacy.PLCData.md)
+
+</Details><br>
+
+
+**Properties**
+
+***<a id="PLCs_PLCLegacy_PLCData_EstadoLinea"></a> EstadoLinea***
+
+Estado de la línea.
+
+```csharp
+public object EstadoLinea { get; set; }
+```
+
+**Property Value**
+
+ [object](https://learn.microsoft.com/dotnet/api/system.object)
+
+***<a id="PLCs_PLCLegacy_PLCData_FotocelulaFinalActiva"></a> FotocelulaFinalActiva***
+
+Indica si la fotocélula final está activa.
+
+```csharp
+public bool FotocelulaFinalActiva { get; set; }
+```
+
+**Property Value**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+***<a id="PLCs_PLCLegacy_PLCData_ListoParaPesar"></a> ListoParaPesar***
+
+Indica si está listo para pesar.
+
+```csharp
+public bool ListoParaPesar { get; set; }
+```
+
+**Property Value**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+***<a id="PLCs_PLCLegacy_PLCData_PesadoCorrectamente"></a> PesadoCorrectamente***
+
+Indica si el pesaje se ha realizado correctamente.
+
+```csharp
+public bool PesadoCorrectamente { get; set; }
+```
+
+**Property Value**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+***<a id="PLCs_PLCLegacy_PLCData_TransponderLeido"></a> TransponderLeido***
+
+Indica si el transpondedor ha sido leído.
+
+```csharp
+public bool TransponderLeido { get; set; }
+```
+
+**Property Value**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
