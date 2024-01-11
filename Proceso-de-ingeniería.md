@@ -116,6 +116,7 @@ Es una herramienta para representar la estructura y organización del software, 
 _Diagrama de arquitectura_
 
 ![diag-arch-soft](https://github.com/yoelc745/Documentacion/assets/150778531/82151677-9b45-47d7-8e9e-4bbe1d358b49)
+![image](https://github.com/yoelc745/Documentacion/assets/150778531/efe6de86-4027-491c-82dc-02985720a611)
 
 
 ### Diagrama de casos de uso 
