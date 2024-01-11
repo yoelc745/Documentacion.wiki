@@ -1904,3 +1904,420 @@ public TestDataset.IdentificacionesRow Row { get; }
 **Property Value**
 
  [TestDataset](HavanaApp.TestDataset.md).[IdentificacionesRow](HavanaApp.TestDataset.IdentificacionesRow.md)
+
+
+## <a id="HavanaApp_TestDataset_IdentificacionesRowChangeEventHandler"></a> Delegate TestDataset.IdentificacionesRowChangeEventHandler
+
+Namespace: [HavanaApp](HavanaApp.md)  
+Assembly: HavanaApp.dll  
+
+```csharp
+public delegate void TestDataset.IdentificacionesRowChangeEventHandler(object sender, TestDataset.IdentificacionesRowChangeEvent e)
+```
+
+**Parameters**
+
+`sender` [object](https://learn.microsoft.com/dotnet/api/system.object)
+
+`e` [TestDataset](HavanaApp.TestDataset.md).[IdentificacionesRowChangeEvent](HavanaApp.TestDataset.IdentificacionesRowChangeEvent.md)
+
+
+
+## <a id="HavanaApp_TestDataset"></a> Class TestDataset
+
+Namespace: [HavanaApp](HavanaApp.md)  
+Assembly: HavanaApp.dll  
+
+Represents a strongly typed in-memory cache of data.
+
+```csharp
+[Serializable]
+public class TestDataset : DataSet, IComponent, IDisposable, IServiceProvider, IListSource, IXmlSerializable, ISupportInitializeNotification, ISupportInitialize, ISerializable
+```
+
+<Details>
+<Summary><strong>Inheritance</strong></Summary>
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[MarshalByValueComponent](https://learn.microsoft.com/dotnet/api/system.componentmodel.marshalbyvaluecomponent) ← 
+[DataSet](https://learn.microsoft.com/dotnet/api/system.data.dataset) ← 
+[TestDataset](HavanaApp.TestDataset.md)
+
+</Details><br>
+
+<Details>
+<Summary><strong>Implements</strong></Summary>
+
+[IComponent](https://learn.microsoft.com/dotnet/api/system.componentmodel.icomponent), 
+[IDisposable](https://learn.microsoft.com/dotnet/api/system.idisposable), 
+[IServiceProvider](https://learn.microsoft.com/dotnet/api/system.iserviceprovider), 
+[IListSource](https://learn.microsoft.com/dotnet/api/system.componentmodel.ilistsource), 
+[IXmlSerializable](https://learn.microsoft.com/dotnet/api/system.xml.serialization.ixmlserializable), 
+[ISupportInitializeNotification](https://learn.microsoft.com/dotnet/api/system.componentmodel.isupportinitializenotification), 
+[ISupportInitialize](https://learn.microsoft.com/dotnet/api/system.componentmodel.isupportinitialize), 
+[ISerializable](https://learn.microsoft.com/dotnet/api/system.runtime.serialization.iserializable)
+
+</Details><br>
+
+**Constructors**
+
+***<a id="HavanaApp_TestDataset__ctor"></a> TestDataset\(\)***
+
+```csharp
+public TestDataset()
+```
+
+***<a id="HavanaApp_TestDataset__ctor_System_Runtime_Serialization_SerializationInfo_System_Runtime_Serialization_StreamingContext_"></a> TestDataset\(SerializationInfo, StreamingContext\)***
+
+```csharp
+protected TestDataset(SerializationInfo info, StreamingContext context)
+```
+
+**Parameters**
+
+`info` [SerializationInfo](https://learn.microsoft.com/dotnet/api/system.runtime.serialization.serializationinfo)
+
+`context` [StreamingContext](https://learn.microsoft.com/dotnet/api/system.runtime.serialization.streamingcontext)
+
+**Properties**
+
+***<a id="HavanaApp_TestDataset_DataTable1"></a> DataTable1***
+
+```csharp
+[Browsable(false)]
+public TestDataset.DataTable1DataTable DataTable1 { get; }
+```
+
+**Property Value**
+
+ [TestDataset](HavanaApp.TestDataset.md).[DataTable1DataTable](HavanaApp.TestDataset.DataTable1DataTable.md)
+
+***<a id="HavanaApp_TestDataset_Identificaciones"></a> Identificaciones***
+
+```csharp
+[Browsable(false)]
+public TestDataset.IdentificacionesDataTable Identificaciones { get; }
+```
+
+**Property Value**
+
+ [TestDataset](HavanaApp.TestDataset.md).[IdentificacionesDataTable](HavanaApp.TestDataset.IdentificacionesDataTable.md)
+
+***<a id="HavanaApp_TestDataset_Relations"></a> Relations***
+
+```csharp
+public DataRelationCollection Relations { get; }
+```
+
+**Property Value**
+
+ [DataRelationCollection](https://learn.microsoft.com/dotnet/api/system.data.datarelationcollection)
+
+***<a id="HavanaApp_TestDataset_SchemaSerializationMode"></a> SchemaSerializationMode***
+
+Gets or sets a <xref href="System.Data.SchemaSerializationMode" data-throw-if-not-resolved="false"></xref> for a <xref href="System.Data.DataSet" data-throw-if-not-resolved="false"></xref>.
+
+```csharp
+[Browsable(true)]
+public override SchemaSerializationMode SchemaSerializationMode { get; set; }
+```
+
+**Property Value**
+
+ [SchemaSerializationMode](https://learn.microsoft.com/dotnet/api/system.data.schemaserializationmode)
+
+***<a id="HavanaApp_TestDataset_Tables"></a> Tables***
+
+```csharp
+public DataTableCollection Tables { get; }
+```
+
+**Property Value**
+
+ [DataTableCollection](https://learn.microsoft.com/dotnet/api/system.data.datatablecollection)
+
+**Methods**
+
+***<a id="HavanaApp_TestDataset_Clone"></a> Clone\(\)***
+
+Copies the structure of the <xref href="System.Data.DataSet" data-throw-if-not-resolved="false"></xref>, including all <xref href="System.Data.DataTable" data-throw-if-not-resolved="false"></xref> schemas, relations, and constraints. Does not copy any data.
+
+```csharp
+public override DataSet Clone()
+```
+
+**Returns**
+
+ [DataSet](https://learn.microsoft.com/dotnet/api/system.data.dataset)
+
+A new <xref href="System.Data.DataSet" data-throw-if-not-resolved="false"></xref> with the same schema as the current <xref href="System.Data.DataSet" data-throw-if-not-resolved="false"></xref>, but none of the data.
+
+***<a id="HavanaApp_TestDataset_GetSchemaSerializable"></a> GetSchemaSerializable\(\)***
+
+Returns a serializable <xref href="System.Xml.Schema.XmlSchema" data-throw-if-not-resolved="false"></xref> instance.
+
+```csharp
+protected override XmlSchema GetSchemaSerializable()
+```
+
+**Returns**
+
+ [XmlSchema](https://learn.microsoft.com/dotnet/api/system.xml.schema.xmlschema)
+
+The <xref href="System.Xml.Schema.XmlSchema" data-throw-if-not-resolved="false"></xref> instance.
+
+***<a id="HavanaApp_TestDataset_GetTypedDataSetSchema_System_Xml_Schema_XmlSchemaSet_"></a> GetTypedDataSetSchema\(XmlSchemaSet\)***
+
+```csharp
+public static XmlSchemaComplexType GetTypedDataSetSchema(XmlSchemaSet xs)
+```
+
+**Parameters**
+
+`xs` [XmlSchemaSet](https://learn.microsoft.com/dotnet/api/system.xml.schema.xmlschemaset)
+
+**Returns**
+
+ [XmlSchemaComplexType](https://learn.microsoft.com/dotnet/api/system.xml.schema.xmlschemacomplextype)
+
+***<a id="HavanaApp_TestDataset_InitializeDerivedDataSet"></a> InitializeDerivedDataSet\(\)***
+
+Deserialize all of the tables data of the DataSet from the binary or XML stream.
+
+```csharp
+protected override void InitializeDerivedDataSet()
+```
+
+***<a id="HavanaApp_TestDataset_ReadXmlSerializable_System_Xml_XmlReader_"></a> ReadXmlSerializable\(XmlReader\)***
+
+Ignores attributes and returns an empty DataSet.
+
+```csharp
+protected override void ReadXmlSerializable(XmlReader reader)
+```
+
+**Parameters**
+
+`reader` [XmlReader](https://learn.microsoft.com/dotnet/api/system.xml.xmlreader)
+
+The specified XML reader.
+
+***<a id="HavanaApp_TestDataset_ShouldSerializeRelations"></a> ShouldSerializeRelations\(\)***
+
+Gets a value indicating whether <xref href="System.Data.DataSet.Relations" data-throw-if-not-resolved="false"></xref> property should be persisted.
+
+```csharp
+protected override bool ShouldSerializeRelations()
+```
+
+**Returns**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+<a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">true</a> if the property value has been changed from its default; otherwise, <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">false</a>.
+
+***<a id="HavanaApp_TestDataset_ShouldSerializeTables"></a> ShouldSerializeTables\(\)***
+
+Gets a value indicating whether <xref href="System.Data.DataSet.Tables" data-throw-if-not-resolved="false"></xref> property should be persisted.
+
+```csharp
+protected override bool ShouldSerializeTables()
+```
+
+**Returns**
+
+ [bool](https://learn.microsoft.com/dotnet/api/system.boolean)
+
+<a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">true</a> if the property value has been changed from its default; otherwise, <a href="https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/bool">false</a>.
+
+
+
+## <a id="HavanaApp_Trabajo"></a> Class Trabajo
+
+Namespace: [HavanaApp](HavanaApp.md)  
+Assembly: HavanaApp.dll  
+
+Clase parcial que extiende la funcionalidad de la ventana en la aplicación. Gestiona las zonas de trabajo, los registros de producción, y controla los eventos y la interacción con los PLCs.
+
+```csharp
+public class Trabajo : Window, IAnimatable, IFrameworkInputElement, IInputElement, ISupportInitialize, IQueryAmbient, IAddChild
+```
+
+<Details>
+<Summary><strong>Inheritance</strong></Summary>
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[DispatcherObject](https://learn.microsoft.com/dotnet/api/system.windows.threading.dispatcherobject) ← 
+[DependencyObject](https://learn.microsoft.com/dotnet/api/system.windows.dependencyobject) ← 
+[Visual](https://learn.microsoft.com/dotnet/api/system.windows.media.visual) ← 
+[UIElement](https://learn.microsoft.com/dotnet/api/system.windows.uielement) ← 
+[FrameworkElement](https://learn.microsoft.com/dotnet/api/system.windows.frameworkelement) ← 
+[Control](https://learn.microsoft.com/dotnet/api/system.windows.controls.control) ← 
+[ContentControl](https://learn.microsoft.com/dotnet/api/system.windows.controls.contentcontrol) ← 
+[Window](https://learn.microsoft.com/dotnet/api/system.windows.window) ← 
+[Trabajo](HavanaApp.Trabajo.md)
+
+</Details><br>
+
+<Details>
+<Summary><strong>Implements</strong></Summary>
+
+[IAnimatable](https://learn.microsoft.com/dotnet/api/system.windows.media.animation.ianimatable), 
+[IFrameworkInputElement](https://learn.microsoft.com/dotnet/api/system.windows.iframeworkinputelement), 
+[IInputElement](https://learn.microsoft.com/dotnet/api/system.windows.iinputelement), 
+[ISupportInitialize](https://learn.microsoft.com/dotnet/api/system.componentmodel.isupportinitialize), 
+[IQueryAmbient](https://learn.microsoft.com/dotnet/api/system.windows.markup.iqueryambient), 
+[IAddChild](https://learn.microsoft.com/dotnet/api/system.windows.markup.iaddchild)
+
+</Details><br>
+
+
+**Constructors**
+
+***<a id="HavanaApp_Trabajo__ctor"></a> Trabajo\(\)***
+
+Constructor de la clase Trabajo que inicializa la ventana, configura variables y renderiza zonas.
+
+```csharp
+public Trabajo()
+```
+
+**Remarks**
+
+Realiza la inicialización de componentes, configuración de variables, conexión a la base de datos,
+establece el tamaño de la ventana y configura las zonas.
+
+**Fields**
+
+***<a id="HavanaApp_Trabajo_ListaRegistroBarricas"></a> ListaRegistroBarricas***
+
+Lista de registros de barricas.
+
+```csharp
+public List<RegistroBarrica> ListaRegistroBarricas
+```
+
+**Field Value**
+
+ [List](https://learn.microsoft.com/dotnet/api/system.collections.generic.list\-1)<RegistroBarrica\>
+
+***<a id="HavanaApp_Trabajo_ListadoGrid"></a> ListadoGrid***
+
+Lista para almacenar registros de barricas utilizada para representar datos en una cuadrícula.
+
+```csharp
+public List<RegistroBarrica> ListadoGrid
+```
+
+**Field Value**
+
+ [List](https://learn.microsoft.com/dotnet/api/system.collections.generic.list\-1)<RegistroBarrica\>
+
+***<a id="HavanaApp_Trabajo_TipoParte"></a> TipoParte***
+
+Representa el tipo de parte.
+
+```csharp
+public Parte TipoParte
+```
+
+**Field Value**
+
+ Parte
+
+**Properties**
+
+***<a id="HavanaApp_Trabajo_tipoParte"></a> tipoParte***
+
+Tipo de parte en formato de cadena.
+
+```csharp
+public string tipoParte { get; set; }
+```
+
+**Property Value**
+
+ [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+**Methods**
+
+***<a id="HavanaApp_Trabajo_IniciarParte_System_String_SQLHandler_ParteTrabajo_"></a> IniciarParte\(string, ParteTrabajo\)***
+
+Carga las zonas necesarias dependiendo del tipo de parte que sea.
+
+```csharp
+public void IniciarParte(string tipoParte, ParteTrabajo DatosParte)
+```
+
+**Parameters**
+
+`tipoParte` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+`DatosParte` ParteTrabajo
+
+***<a id="HavanaApp_Trabajo_LogAndConsole_ILog_ControlConsola_Consola_System_String_"></a> LogAndConsole\(ILog, Consola, string\)***
+
+Función que loguea y envía al control de la consola el mensaje.
+
+```csharp
+public static void LogAndConsole(ILog Logger, Consola Consola, string Message)
+```
+
+**Parameters**
+
+`Logger` ILog
+
+`Consola` Consola
+
+`Message` [string](https://learn.microsoft.com/dotnet/api/system.string)
+
+
+# <a id="HavanaApp_Trazabilidad"></a> Class Trazabilidad
+
+Namespace: [HavanaApp](HavanaApp.md)  
+Assembly: HavanaApp.dll  
+
+Ventana para mostrar la trazabilidad de los transpondedores, mostrando datos y permitiendo buscar historiales.
+
+```csharp
+public class Trazabilidad : Window, IAnimatable, IFrameworkInputElement, IInputElement, ISupportInitialize, IQueryAmbient, IAddChild
+```
+
+<Details>
+<Summary><strong>Inheritance</strong></Summary>
+
+[object](https://learn.microsoft.com/dotnet/api/system.object) ← 
+[DispatcherObject](https://learn.microsoft.com/dotnet/api/system.windows.threading.dispatcherobject) ← 
+[DependencyObject](https://learn.microsoft.com/dotnet/api/system.windows.dependencyobject) ← 
+[Visual](https://learn.microsoft.com/dotnet/api/system.windows.media.visual) ← 
+[UIElement](https://learn.microsoft.com/dotnet/api/system.windows.uielement) ← 
+[FrameworkElement](https://learn.microsoft.com/dotnet/api/system.windows.frameworkelement) ← 
+[Control](https://learn.microsoft.com/dotnet/api/system.windows.controls.control) ← 
+[ContentControl](https://learn.microsoft.com/dotnet/api/system.windows.controls.contentcontrol) ← 
+[Window](https://learn.microsoft.com/dotnet/api/system.windows.window) ← 
+[Trazabilidad](HavanaApp.Trazabilidad.md)
+
+</Details><br>
+
+<Details>
+<Summary><strong>Implements</strong></Summary>
+
+[IAnimatable](https://learn.microsoft.com/dotnet/api/system.windows.media.animation.ianimatable), 
+[IFrameworkInputElement](https://learn.microsoft.com/dotnet/api/system.windows.iframeworkinputelement), 
+[IInputElement](https://learn.microsoft.com/dotnet/api/system.windows.iinputelement), 
+[ISupportInitialize](https://learn.microsoft.com/dotnet/api/system.componentmodel.isupportinitialize), 
+[IQueryAmbient](https://learn.microsoft.com/dotnet/api/system.windows.markup.iqueryambient), 
+[IAddChild](https://learn.microsoft.com/dotnet/api/system.windows.markup.iaddchild)
+
+</Details><br>
+
+
+**Constructors**
+
+***<a id="HavanaApp_Trazabilidad__ctor"></a> Trazabilidad\(\)***
+
+Constructor de la ventana de trazabilidad, inicializa componentes y establece el manejador de eventos del teclado virtual.
+
+```csharp
+public Trazabilidad()
+```
