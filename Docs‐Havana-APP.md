@@ -2780,7 +2780,7 @@ public string DefaultPattern { get; }
 
  [string](https://learn.microsoft.com/dotnet/api/system.string)
 
-#### Remarks
+**Remarks**
 
 Propiedad que devuelve el patrón predeterminado utilizado en el registro de eventos.
 
