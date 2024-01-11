@@ -1,18 +1,16 @@
-# Documentación del proyecto Havana_Club_International SJ
+# Documentación del proyecto Havana Club International
 
-
-## 1. Propósito
 
 El propósito de este informe es documentar los aspectos técnicos referidos a las herramientas utilizadas en la implementación de la aplicación  y   registrar los diferentes diagramas que componen el proceso de la línea de llenado y vaciado de barriles de la empresa Havana Club de La Habana. La aplicación desarrollada por el proveedor Ekinsa, tiene como objetivo principal, captar de forma automática en una base de datos la información asociada al pesaje de las paletas que intervienen en el proceso.
 
 
-## 2. Dependencias del sistema
+## Dependencias del sistema
 
-Framework 
+### Framework 
 
 - .NetFramework 4.8: Es un entorno de ejecución administrado para Windows que proporciona diversos servicios a las aplicaciones en ejecución. Consta de dos componentes principales: Common Language Runtime (CLR), que es el motor de ejecución que controla las aplicaciones en ejecución, y la biblioteca de clases de .NET Framework, que proporciona una biblioteca de código probado y reutilizable al que pueden llamar los desarrolladores desde sus propias aplicaciones. 
 
-Bibliotecas de terceros
+### Bibliotecas de terceros
 
 - DevExpress: Es una herramienta que ofrece a los desarrolladores de aplicaciones una de las suites más completas de componentes de interfaz de usuario (UI) en todas las plataformas. NET tales como Windows Forms, MVC, ASP.NET, Silverlight y Windows XAML.
 
@@ -34,26 +32,26 @@ Bibliotecas de terceros
 |    BrotliSharpLib     |       0.3.3       |              Lector FEIGCOM               |
 |  SqlDataReaderMapper  |       1.0.5       |                SQLHandler                 |
 
-## 2.2 Herramientas Utilizadas
+## Herramientas Utilizadas
 
-### 2.2.1 Edición y revisión de código
+### Edición y revisión de código
 
 Para la edición e identificación del código se utilizó Visual Studio 2022.
 Las principales características de Visual Studio son su multiplataforma, lenguajes de programación, integración con herramientas de desarrollo, depuración avanzada, diseño visual, pruebas automatizadas e integración con la nube.
 
-### 2.2.2 Modelado de datos
+### Modelado de datos
 
 Para la generación de diagramas se utilizaron herramientas como Altova UModel Enterprise Edition versión 2024, Visual Studio Ultimate 2022, Visual Parading versión web, Draw.io versión colaborativa.
 
 En resumen, el objetivo principal de las herramientas de diseño UML es proporcionar una forma estandarizada y visualmente clara de representar modelos de software, lo que ayuda a los equipos de desarrollo a trabajar en conjunto, acelerar el proceso de desarrollo, reducir errores y diseñar software fácil de entender, mantener y modificar en el futuro.
 
-## 2.3 Diagramas 
+## Diagramas 
 
-### Diagrama de clases 
+### Diagramas de clases 
 
 El objetivo principal de los diagramas de clase es representar la estructura estática de un sistema orientado a objetos. Estos diagramas muestran las clases que componen el sistema, sus atributos, métodos y las relaciones entre ellas. El objetivo es proporcionar una visión general del sistema y ayudar a los desarrolladores a comprender cómo las diferentes clases interactúan entre sí. Además, los diagramas de clase también pueden ser utilizados para documentar el diseño del sistema y para comunicar ideas entre los miembros del equipo de desarrollo.
 
-_Diagramas de clases/ Havana App_
+#### _Havana App_
 
 ![APp](https://github.com/yoelc745/Documentacion/assets/150778531/6772099d-4977-46f8-9e6c-af9535704e2f)
 
@@ -117,7 +115,7 @@ _Diagrama de arquitectura_
 
 ![diag-arch-soft](https://github.com/yoelc745/Documentacion/assets/150778531/82151677-9b45-47d7-8e9e-4bbe1d358b49)
 
-_Diagrama de atumatización primaria_
+_Diagrama de automatización primaria_
 
 ![image](https://github.com/yoelc745/Documentacion/assets/150778531/ddbdbff2-4f7e-425b-9a26-38b22f7d19c3)
 
@@ -193,7 +191,7 @@ https://github.com/yoelc745/Documentacion/tree/main/docs/tablet
 https://github.com/yoelc745/Documentacion/tree/main/docs/linea
 
 
-## 4. Aspectos relevantes
+## 4. Informe Técnico y Resultados
 
 ### 4.1 Mejoras identificadas
 
@@ -261,7 +259,9 @@ El proyecto está implementado usando la versión 4.8 del .NET Framework. El est
 
 - Resolución de no conformidades existentes.
 
-El proyecto tiene definidas actualmente un grupo de no conformidades que atentan contra el buen funcionamiento del proceso de adquisición y almacenamiento de datos. La resolución puntual de éstas no conformidades constituye una mejora potencial. Dichas resoluciones pueden variar en complejidad, pudiendo requerir grandes modificaciones a la arquitectura del proyecto. La evaluación de dichas complejidades se escapa al ámbito de este documento, y deben ser valoradas puntalmente.
+El proyecto tiene definidas actualmente un grupo de no conformidades que atentan contra el buen funcionamiento del proceso de adquisición y almacenamiento de datos. La resolución puntual de éstas no conformidades constituye una mejora potencial. Dichas resoluciones pueden variar en complejidad, pudiendo requerir grandes modificaciones a la arquitectura del proyecto. La evaluación de dichas complejidades se escapa al ámbito de este documento, y deben ser valoradas puntualmente.
+
+-  Implementación de una arquitectura de roles y permisos.
 
 ### 4.2 Problemas identificados
 
@@ -280,5 +280,7 @@ Luego de la revisión y pruebas de la aplicación HavanaTablet se detectaron un 
 Luego de la revisión y pruebas de la aplicación App Línea de Llenado Vaciado se detectaron un conjunto de no conformidades que no fueron cubiertas por sus desarrolladores (EKINSA) y que en gran medida atentan contra el correcto funcionamiento del flujo y el almacenamiento de los datos. A continuación, se relacionan estas no conformidades:
 
 - Cuando la aplicación luego de iniciada y en funcionamiento pierde la conexión con la base de datos, la línea continúa su funcionamiento y la aplicación no muestra un mensaje indicando lo sucedido. Actualmente solamente se guardan en los ficheros de logs un conjunto de excepciones correspondientes a los intentos de conexión con la base de datos. Los registros correspondientes a los pallets se pierden (no son registrados en la base de datos).
+
 - Existe la posibilidad de duplicidad de registros. Aunque se ha definido un margen de 50 kg de diferencia entre los registros de un pallet para que este no se registre de forma duplicada se puede dar el caso de que un pallet se atraviese en la línea y que el sistema realice varias pesadas que superan los 50kg de diferencia entre ellas y por ende ese pallet se registra de forma reiterada en la base de datos.
+
 - Cuando la electricidad en la planta de llenado / vaciado falla, ocurre una desincronización entre la línea (pesas y PLC) y la aplicación de la línea (App desarrollada por EKINSA). Luego de restablecida la electricidad se requiere de la acción manual de los operarios para reiniciar las pesas, el PLC y la aplicación de la línea. En ocasiones este procedimiento puede tardar algunos minutos, pues es necesario realizarlo varias veces si no se logra una sincronización correcta. Es necesario analizar este proceso de sincronización de los artefactos presentes en aras de conseguir una optimización del proceso y la posibilidad de simplificarlo.
