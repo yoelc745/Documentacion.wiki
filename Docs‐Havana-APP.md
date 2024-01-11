@@ -2272,7 +2272,7 @@ public static void LogAndConsole(ILog Logger, Consola Consola, string Message)
 `Message` [string](https://learn.microsoft.com/dotnet/api/system.string)
 
 
-# <a id="HavanaApp_Trazabilidad"></a> Class Trazabilidad
+## <a id="HavanaApp_Trazabilidad"></a> Class Trazabilidad
 
 Namespace: [HavanaApp](HavanaApp.md)  
 Assembly: HavanaApp.dll  
