@@ -6,7 +6,7 @@
 El propósito de este informe es documentar los aspectos técnicos referidos a las herramientas utilizadas en la implementación de la aplicación  y   registrar los diferentes diagramas que componen el proceso de la línea de llenado y vaciado de barriles de la empresa Havana Club de La Habana. La aplicación desarrollada por el proveedor Ekinsa, tiene como objetivo principal, captar de forma automática en una base de datos la información asociada al pesaje de las paletas que intervienen en el proceso.
 
 
-## Dependencias del sistema
+## 2. Dependencias del sistema
 
 Framework 
 
@@ -116,7 +116,11 @@ Es una herramienta para representar la estructura y organización del software, 
 _Diagrama de arquitectura_
 
 ![diag-arch-soft](https://github.com/yoelc745/Documentacion/assets/150778531/82151677-9b45-47d7-8e9e-4bbe1d358b49)
-![image](https://github.com/yoelc745/Documentacion/assets/150778531/efe6de86-4027-491c-82dc-02985720a611)
+
+_Diagrama de atumatización primaria_
+
+![image](https://github.com/yoelc745/Documentacion/assets/150778531/ddbdbff2-4f7e-425b-9a26-38b22f7d19c3)
+
 
 
 ### Diagrama de casos de uso 
