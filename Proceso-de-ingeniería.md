@@ -21,21 +21,21 @@ Bibliotecas de terceros
 
 - Nuget.org: Es el administrador de paquetes para .NET. Permite a los desarrolladores crear, compartir y consumir archivos útiles. Bibliotecas NET. Las herramientas cliente de NuGet brindan la capacidad de producir y consumir estas bibliotecas como "paquetes".
 
-| Biblioteca | Versión utilizada | Proyecto en el que se utiliza |
-| :--------: | :---------------: | :---------------------------: |
-| DbDataReaderMapper| 1.1.0    |   SQLHandler |
-| DevExpress.Wpf  | 22.1.5   |   Zonas |
-| log4net | 22.0.12   |   HavanaApp, PLC, SQLHandler, Zonas, Utiles |
-| MaiKit  | 2.11.1   |   SMTPClient |
-| MimeKit  | 2.11.0   |   SMTPClient |
-| OxyPlot.Core  | 2.0.0   |   Zonas |
-| OxyPlot.WPF  | 2.0.0   |   Zonas |
-| Portable.BouncyCastle | 1.8.10   |   SMTPClient |
-| S7netplus | 0.13.0  |   PLC |
-| Sharp7 | 1.1.75   |   PLC |
-| SonarAnalyzer.CSharp | 8.55.0.65544   |   Lector FEIGCOM, ControlConsola |
-| BrotliSharpLib | 0.3.3  |   Lector FEIGCOM |
-| SqlDataReaderMapper | 1.0.5  |   SQLHandler |
+|      Biblioteca       | Versión utilizada |       Proyecto en el que se utiliza       |
+|:---------------------:|:-----------------:|:-----------------------------------------:|
+|  DbDataReaderMapper   |       1.1.0       |                SQLHandler                 |
+|    DevExpress.Wpf     |      22.1.5       |                   Zonas                   |
+|        log4net        |      22.0.12      | HavanaApp, PLC, SQLHandler, Zonas, Utiles |
+|        MaiKit         |      2.11.1       |                SMTPClient                 |
+|        MimeKit        |      2.11.0       |                SMTPClient                 |
+|     OxyPlot.Core      |       2.0.0       |                   Zonas                   |
+|      OxyPlot.WPF      |       2.0.0       |                   Zonas                   |
+| Portable.BouncyCastle |      1.8.10       |                SMTPClient                 |
+|       S7netplus       |      0.13.0       |                    PLC                    |
+|        Sharp7         |      1.1.75       |                    PLC                    |
+| SonarAnalyzer.CSharp  |   8.55.0.65544    |      Lector FEIGCOM, ControlConsola       |
+|    BrotliSharpLib     |       0.3.3       |              Lector FEIGCOM               |
+|  SqlDataReaderMapper  |       1.0.5       |                SQLHandler                 |
 
 ### 2.2 Herramientas Utilizadas
 
@@ -54,16 +54,25 @@ En resumen, el objetivo principal de las herramientas de diseño UML es proporci
 
 **Diagrama de clases:** El objetivo principal de los diagramas de clase es representar la estructura estática de un sistema orientado a objetos. Estos diagramas muestran las clases que componen el sistema, sus atributos, métodos y las relaciones entre ellas. El objetivo es proporcionar una visión general del sistema y ayudar a los desarrolladores a comprender cómo las diferentes clases interactúan entre sí. Además, los diagramas de clase también pueden ser utilizados para documentar el diseño del sistema y para comunicar ideas entre los miembros del equipo de desarrollo.
 
+#### _Diagramas de clases/ Havana App_
+
 ![APp](https://github.com/yoelc745/Documentacion/assets/150778531/6772099d-4977-46f8-9e6c-af9535704e2f)
-_Diagramas de clases/ Havana App_
+
+#### _Diagramas de clases/ Zonas_
 
 ![Zona](https://github.com/yoelc745/Documentacion/assets/150778531/33eda5e8-0989-4f37-85f0-c8351d8995d4)
-_Diagramas de clases/ Zonas_
+
+#### _Diagramas de clases/ Visor_
 
 ![Visor](https://github.com/yoelc745/Documentacion/assets/150778531/1144f0b9-c5a4-4555-b1ae-ade47e3387cd)
 
-_Diagramas de clases/ Visor_
+#### _HavanaTablet_
 
+<div style="width: 100%; display: flex; justify-content: center;">
+
+![HabanaAPP](https://github.com/yoelc745/Documentacion/assets/150778531/192ef5a4-f77d-4ade-b42a-612d6bf1dceb)
+
+</div>
 
 **Diagrama de flujo:** El objetivo principal de los diagramas de flujo es representar gráficamente el flujo de un proceso o procedimiento. Estos diagramas se utilizan para modelar la secuencia de pasos en un proceso, desde el inicio hasta el fin. Los diagramas de flujo permiten identificar los diferentes pasos que se deben seguir en un proceso, así como los posibles caminos alternativos y las decisiones que se deben tomar en cada etapa. Además, los diagramas de flujo también pueden ser utilizados para documentar un proceso y para comunicar ideas entre los miembros del equipo de trabajo. En resumen, el objetivo principal de los diagramas de flujo es proporcionar una vista clara y detallada del proceso y su secuencia de pasos, lo que ayuda a los usuarios a entender cómo funciona el proceso y cómo se deben realizar las diferentes tareas.
 
@@ -86,6 +95,21 @@ En resumen, el objetivo principal de los diagramas de componentes es proporciona
 
 ![Coponentes drawio](https://github.com/yoelc745/Documentacion/assets/150778531/08c63023-d53f-4685-8357-57bec727f70a)
 _HCI Componentes_
+
+
+### Diagrama de arquitectura  
+
+Es una herramienta para representar la estructura y organización del software, mostrando los componentes que lo conforman y cómo se relacionan entre sí. 
+
+*Objetivos principales:*
+- Ayuda a identificar problemas de diseño antes de que se conviertan en problemas mayores en el desarrollo.
+- Ayuda a los equipos a tomar decisiones informadas sobre cómo diseñar y desarrollar el software.
+
+<div style="width: 100%; display: flex; justify-content: center;">
+
+![diag-arch-soft](https://github.com/yoelc745/Documentacion/assets/150778531/82151677-9b45-47d7-8e9e-4bbe1d358b49)
+
+</div>
 
 **Diagrama de casos de uso:** El objetivo principal de los diagramas de casos de uso es representar gráficamente los diferentes actores que interactúan con un sistema y los diferentes escenarios de uso que se pueden presentar. Estos diagramas se utilizan para modelar la funcionalidad del sistema desde el punto de vista del usuario, es decir, para identificar las diferentes tareas que se pueden realizar con el sistema y cómo se relacionan entre sí. Los diagramas de casos de uso permiten definir los requisitos funcionales del sistema y establecer una base para el diseño y la implementación del mismo. Además, los diagramas de casos de uso también pueden ser utilizados para documentar el comportamiento del sistema y para comunicar ideas entre los miembros del equipo de trabajo. 
 En resumen, el objetivo principal de los diagramas de casos de uso es proporcionar una vista clara y detallada de la funcionalidad del sistema y cómo se relaciona con los usuarios, lo que ayuda a los usuarios a entender cómo utilizar el sistema y cómo se deben realizar las diferentes tareas.
