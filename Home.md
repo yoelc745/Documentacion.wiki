@@ -1,4 +1,4 @@
-# Documentación del proyecto Havana_Club_International SJ
+# Documentación del proyecto Havana Club International
 
 El presente documento constituye la documentación técnica de los proyectos de la línea de llenado y vaciado de Havana Club International. Este proyecto abarca la documentación detallada del código correspondiente a tres proyectos fundamentales dentro de la línea de llenado y vaciado de la empresa.
 
