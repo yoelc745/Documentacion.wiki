@@ -180,15 +180,15 @@ La documentación técnica de un proyecto tiene varios objetivos importantes:
 
 ### Especificación API
 
-https://github.com/yoelc745/Documentacion/tree/main/docs/libs
+https://github.com/yoelc745/Documentacion/wiki/Librer%C3%ADas-compartidas
 
 ### Havana Tablet
 
-https://github.com/yoelc745/Documentacion/tree/main/docs/tablet
+https://github.com/yoelc745/Documentacion/wiki/Docs%E2%80%90HAVANA-TABLET
 
 ### Havana App
 
-https://github.com/yoelc745/Documentacion/tree/main/docs/linea
+https://github.com/yoelc745/Documentacion/wiki/Docs%E2%80%90Havana-APP
 
 
 ## 4. Informe Técnico y Resultados
