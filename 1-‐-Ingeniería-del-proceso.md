@@ -128,7 +128,8 @@ En resumen, el objetivo principal de los diagramas de casos de uso es proporcion
 
 _Diagrama de casos de uso_
 
-![Habana Club](https://github.com/yoelc745/Documentacion/assets/150778531/c005d9b0-1ed8-45b1-bc87-29792dc178a3)
+![Habana Club](https://github.com/yoelc745/Documentacion/assets/150778531/70935ecb-6f25-4366-a1cc-0ae752767914)
+
 
 
 ### Diagrama de secuencia 
