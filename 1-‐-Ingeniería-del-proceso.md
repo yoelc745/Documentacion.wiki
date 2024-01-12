@@ -115,7 +115,7 @@ _Diagrama de arquitectura_
 
 ![diag-arch-soft](https://github.com/yoelc745/Documentacion/assets/150778531/82151677-9b45-47d7-8e9e-4bbe1d358b49)
 
-_Piramide de automatización_
+_Pirámide de automatización_
 
 ![image](https://github.com/yoelc745/Documentacion/assets/150778531/ddbdbff2-4f7e-425b-9a26-38b22f7d19c3)
 
